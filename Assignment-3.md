@@ -24,8 +24,8 @@ In your Assignment 2, you have completed an Andersen point-to analysis function 
 src() is the source function in the target test bc files.
 sink() is the sink function in the target test bc files.
 ```
-Your final output result will be all reachable paths between the source and sink node.
-```
+You need to output "tainted" if the source data will/may be tainted. Otherwise, output "No Taint" in the terminal.
+
 
 ## 3. Build and submit your solution
 Your submission requests 2 components which are your solution codes and the executable file of your solution.   
