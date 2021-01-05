@@ -26,10 +26,7 @@ sink() is the sink function in the target test bc files.
 ```
 Your final output result will be all reachable paths between the source and sink node.
 ```
-\\Example output
--->16-->17-->20-->22-->24-->25-->13-->14-->15-->18
--->16-->1-->2-->3-->17-->20-->22-->24-->25-->13-->14-->15-->18
-```
+
 ## 3. Build and submit your solution
 Your submission requests 2 components which are your solution codes and the executable file of your solution.   
 
