@@ -5,9 +5,10 @@ This assignment requested the supports of the svf library. To compile the execut
 
 
 <summary> Install svf-lib using npm (tested on both Ubuntu and MacOS)</summary>
-```
+
+```  
 npm i --silent svf-lib --prefix ${HOME}
-```
+```  
 
 
 After the svf-lib has been installed, you can run the **env. sh** script which is in your assignment folder to set up the environment.
@@ -36,4 +37,4 @@ git push
 ```
 *Note: It is important to submit the executable file. Otherwise, your submission will not be marked by the system.*
 
-After the submission, your work will be automatically marked by the system and you are able to check your mark at the assignment GitHub repository.
+After the submission, your work will be automatically marked by the system and you can check your mark at the assignment GitHub repository.
