@@ -1,4 +1,4 @@
-In this assignment, you are requested to complete a function which will output the path between the source node and sink node.
+In this assignment, you are requested to complete a function which will analyze the point-to set of the given bc file.
 
 ## 1. Setup the assignment environment 
 This assignment requested the supports of the svf library. To compile the executable, you need to set up the svf library on your device. 
