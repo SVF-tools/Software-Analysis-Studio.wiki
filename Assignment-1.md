@@ -4,7 +4,8 @@ In this assignment, you are requested to complete a function which will output t
 This assignment requested the supports of the svf library. To compile the executable, you need to setup the svf library on your device. 
 
 
-<summary> Install svf-lib using npm (tested on both Ubuntu and MacOS)</summary>
+<summary> Install svf-lib using npm (tested on both Ubuntu and MacOS)</summary>  
+
 ```
 npm i --silent svf-lib --prefix ${HOME}
 ```
