@@ -1,6 +1,6 @@
 
 ## Content
-|#|Target|video|Reading|Assignment|
+|#|Slides|Video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
 |0|[Configure SVF using VSCode](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode)| | | |
 |1|Introduction to Software Analysis| | | |
