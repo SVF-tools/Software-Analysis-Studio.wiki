@@ -2,7 +2,7 @@
 ## Contents
 |#|Slides|Video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
-|0|[Configure SVF using VSCode and Docker](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode-and-Docker)| | | |
+|0|[Configure SVF using VSCode and Docker](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| | | |
 |1|Introduction to Software Analysis| | | |
 |2|C++ Programming Practice and Graph Algorithms| | | |
 |3|LLVM compiler and Intermediate Representation| | | |
