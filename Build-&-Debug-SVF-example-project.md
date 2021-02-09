@@ -25,7 +25,7 @@
 # 2. Build and debug SVF-example in docker container
 ### Install/enable C/C++ extension in container
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
-Copy and Create file in `/SVF-example/.vscode/c_cpp_properties.json`
+### Copy and Create file in `/SVF-example/.vscode/c_cpp_properties.json`
 ```
 {
     "configurations": [
