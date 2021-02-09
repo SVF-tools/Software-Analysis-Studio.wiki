@@ -17,7 +17,7 @@
 [[ https://raw.githubusercontent.com/charles32110/svfpic/main/dockerfinshbuilt.png|width=800px]]
 #### (4) You can find the docker image in docker images bar
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/dockerimage.png|width=800px]]
-#### (5) Use terminal or cmd to create and run the container of svf-ex image:`docker run -it svf-ex:latest /bin/bash`
+#### (5) Create and run the container of svf-ex image:`docker run -it svf-ex:latest /bin/bash`
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/runinCLI.png|width=800px]]
 #### (6) You can find the docker container now is running
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/dockercontainer.png|width=800px]]
