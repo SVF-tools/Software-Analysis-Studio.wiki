@@ -54,7 +54,7 @@ Copy and Create file in `/SVF-example/.vscode/c_cpp_properties.json`
         {
             "label": "C/C++: cpp build active file",
             "type": "shell",
-            "command": "cmake -DCMAKE_BUILD_TYPE=Debug .. && make -j 8",
+            "command": "cmake -DCMAKE_BUILD_TYPE=Debug .. && make",
             "options": {
                 "cwd": "${workspaceFolder}/src"
             },
