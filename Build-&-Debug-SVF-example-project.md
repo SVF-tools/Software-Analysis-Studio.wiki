@@ -1,4 +1,4 @@
-# 1. Build the SVF-example docker image
+# 1. Obtain docker image of the SVF-example project
 ### Method 1: Pull the image in docker hub
 1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
 1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
