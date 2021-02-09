@@ -3,7 +3,7 @@ https://www.docker.com/get-started
 
 For further understanding docker, you can have useful following links - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
 
-# 2. Install VS Code
+# 2. Install VSCode
 https://code.visualstudio.com/download
 
 For further using and learning VScode resources link - [Learn with VS Code](https://code.visualstudio.com/learn)
