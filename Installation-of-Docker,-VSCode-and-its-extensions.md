@@ -8,9 +8,9 @@ https://code.visualstudio.com/download
 
 For further using and learning VScode resources link - [Learn with VS Code](https://code.visualstudio.com/learn)
 
-# 3. Download and enable the docker extension on vscode
+## 2.1 Install docker extension in VSCode
 ![Install the Docker extension](https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png)
-# 4. Download and enable Remote-Containers extension
+## 2.2 Install the Remote-Containers extension in VSCode
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
 
 
