@@ -3,7 +3,7 @@
 |#|Target|video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
 |0|[Configure SVF using VSCode](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode)| | | |
-|1|Software Analysis Introduction| | | |
+|1|Introduction to Software Analysis| | | |
 |2|C++ Programming Practice and Graph Algorithms| | | |
 |3|LLVM compiler and Intermediate Representation| | | |
 |4|Graph Repressentation of Code||||
