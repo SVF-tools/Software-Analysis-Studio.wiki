@@ -1,5 +1,5 @@
 
-## Contents
+## Content
 |#|Target|video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
 |0|[Configure SVF using VSCode](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode)| | | |
