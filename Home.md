@@ -2,7 +2,7 @@
 ## Schedule
 |#|Target|video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
-|0|Configure SVF using VSCode| | | |
+|0|[Configure SVF using VSCode](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode)| | | |
 |1|Software Analysis Introduction| | | |
 |2|C++ Programming| | | |
 |3|LLVM Compiler and Intermediate Compiler| | | |
