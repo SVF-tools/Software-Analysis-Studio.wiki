@@ -1,5 +1,5 @@
 
-## Content
+## Contents
 |#|Slides|Video|Reading|Assignment|
 |-|------|------------------------------------------|-------|--------|
 |0|[Configure SVF using VSCode and Docker](https://github.com/SVF-tools/SVF-Teaching/wiki/Configure-SVF-using-VSCode)| | | |
