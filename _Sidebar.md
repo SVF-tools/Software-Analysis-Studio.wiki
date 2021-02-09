@@ -1,6 +1,6 @@
 * [Home](https://github.com/SVF-tools/SVF-Teaching/wiki)
 # Configure SVF using VSCode and Docker
-  * [Installations](https://github.com/SVF-tools/SVF-Teaching/wiki/Installations）
+  * [Installations](https://github.com/SVF-tools/SVF-Teaching/wiki/Installations)
   * [Docker-project-configurations](https://github.com/SVF-tools/SVF-Teaching/wiki/Docker-project-configurations)
   * [Connect-docker-container-in-VS-code](https://github.com/SVF-tools/SVF-Teaching/wiki/Connect-docker-container-in-VS-code)
   * [Build-&-Debug-SVF-example-project](https://github.com/SVF-tools/SVF-Teaching/wiki/Build-&-Debug-SVF-example-project)
