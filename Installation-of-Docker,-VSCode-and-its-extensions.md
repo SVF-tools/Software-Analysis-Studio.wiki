@@ -14,4 +14,15 @@ For further using and learning VSCode resources link - [Learn with VSCode](https
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
 
 
-## Next step: [Build-&-Debug-SVF-example-project](https://github.com/SVF-tools/SVF-Teaching/wiki/Build-&-Debug-SVF-example-project)
+## 3. Obtain docker image of the SVF-example project
+### 3.1 Pull the image in docker hub
+1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
+1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
+##### [* Two other ways to build docker image of the SVF-example project]()
+
+### 3.2 Build, run and debug SVF-example in docker container
+#### Install/enable C/C++ extension in container
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
+#### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](), [c_cpp_properties.json]() and [launch.json]()
+#### Set breakpoints and start your debugging
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockerdb10.jpeg)
