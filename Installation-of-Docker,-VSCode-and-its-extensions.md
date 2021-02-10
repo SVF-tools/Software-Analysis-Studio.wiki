@@ -14,7 +14,7 @@ For further using and learning VSCode resources link - [Learn with VSCode](https
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
 
 
-## 3. Obtain docker image of the SVF-example project
+## 3. Working on the docker image of the SVF-example project
 ### 3.1 Pull the image in docker hub
 1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
 1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
