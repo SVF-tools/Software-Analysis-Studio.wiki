@@ -18,7 +18,7 @@ For further using and learning VSCode resources link - [Learn with VSCode](https
 ### 3.1 Pull the image in docker hub
 1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
 1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
-![](https://raw.githubusercontent.com/charles32110/svfpic/main/rundocker.png)
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/rundocker.png|width=800px]]
 
 - You can use short key "contrl+ ~" to redirect to the terminal in VSCode
 ##### For further reading and using docker: [other ways to build docker image of the SVF-example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) / [using docker tips]()
