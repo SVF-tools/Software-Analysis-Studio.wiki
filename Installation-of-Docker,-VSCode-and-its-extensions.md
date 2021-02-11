@@ -20,7 +20,7 @@ For further using and learning VSCode resources link - [Learn with VSCode](https
 1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
 
 
-- You can briefly press "contrl+ ~" to call out terminal in VS Code and enter the instructions
+- You can use short key "contrl+ ~" to redirect to the terminal in VSCode
 ##### For further reading and using docker: [other ways to build docker image of the SVF-example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) / [using docker tips]()
 
 ### 3.2 Build, run and debug SVF-example in docker container
