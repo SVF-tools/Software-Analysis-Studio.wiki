@@ -21,7 +21,7 @@ For further using and learning VSCode resources link - [Learn with VSCode](https
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/runinCLI.png|width=800px]]
 
 - You can briefly press "contrl+ ~" to call out terminal in VS Code and enter the instructions
-##### [* Other ways to build docker image of the SVF-example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project)
+##### For further reading and using docker: [other ways to build docker image of the SVF-example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) / [using docker tips]()
 
 ### 3.2 Build, run and debug SVF-example in docker container
 #### Install/enable C/C++ extension in container
