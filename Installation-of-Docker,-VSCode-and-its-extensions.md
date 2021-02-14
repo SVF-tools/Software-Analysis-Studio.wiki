@@ -11,7 +11,7 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 ## 2.1 Install Docker extension in VSCode
 ![Install the Docker extension](https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png)
 ## 2.2 Install the Remote-Containers extension in VSCode
-![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
+
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=800px]]
 
 ## 3. Working on the Docker image of the SVF-Teaching project
