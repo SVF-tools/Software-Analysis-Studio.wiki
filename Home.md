@@ -15,7 +15,7 @@
 
 -----
 ## Related Materials 
-- [SVF: Static Value-Flow Analysis Framework for Source Code](https://github.com/SVF-tools/SVF)
+- [SVF: Static Value-Flow Analysis Framework for Source Code](https://github.com/SVF-tools/SVF) and its [doxygen](https://svf-tools.github.io/SVF-doxygen/html)
 - [Compilers: Principles, Techniques, and Tools Hardcover](https://www.amazon.com.au/Compilers-Alfred-V-Aho/dp/0321486811)
 - [LLVM Compiler](https://llvm.org/)
 - Anders Møller and Michael I. Schwartzbach, [Static Program Analysis](https://cs.au.dk/~amoeller/spa/spa.pdf)
