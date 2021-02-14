@@ -6,7 +6,7 @@ For further understanding docker, you can have useful following links - [12 mins
 # 2. Install VSCode
 https://code.visualstudio.com/download
 
-For further using and learning VSCode resources link - [Learn with VSCode](https://code.visualstudio.com/learn)
+For further using and learning VSCode resources link - [Learn to code with VSCode](https://code.visualstudio.com/learn)
 
 ## 2.1 Install docker extension in VSCode
 ![Install the Docker extension](https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png)
