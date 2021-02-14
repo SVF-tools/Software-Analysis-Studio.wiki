@@ -25,10 +25,7 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 ### 3.2 Open Docker in VSCode 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect4.jpg|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect5.jpg|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect6.png|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect7.jpg|width=800px]]
+
 
 ### 3.3 Build, run and debug SVF-Teaching in Docker container
 #### Install/enable C/C++ extension in container
