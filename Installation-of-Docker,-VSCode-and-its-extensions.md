@@ -21,11 +21,11 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=800px]]
 
 - You can use short key "contrl+ ~" to redirect to the terminal in VSCode
-##### For further reading and using docker: [other ways to build docker image of the SVF-Teaching project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) / [using docker tips]()
+##### For further reading and using docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
 ### 3.2 Build, run and debug SVF-Teaching in docker container
 #### Install/enable C/C++ extension in container
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
-#### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations#copy-and-create-file-in-svf-examplevscodetaskjson), [c_cpp_properties.json](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations#copy-and-create-file-in-svf-examplevscodec_cpp_propertiesjson) and [launch.json](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations#copy-and-create-file-in-svf-examplevscodelaunchjson)
+#### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/tasks.json), [c_cpp_properties.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/c_cpp_properties.json) and [launch.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/launch.json)
 #### Set breakpoints and start your debugging
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockerdb10.jpeg)
