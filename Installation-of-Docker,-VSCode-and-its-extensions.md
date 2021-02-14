@@ -8,13 +8,13 @@ https://code.visualstudio.com/download
 
 For further using and learning VSCode resources link - [Learn to code with VSCode](https://code.visualstudio.com/learn)
 
-## 2.1 Install docker extension in VSCode
+## 2.1 Install Docker extension in VSCode
 ![Install the Docker extension](https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png)
 ## 2.2 Install the Remote-Containers extension in VSCode
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=800px]]
 
-## 3. Working on the docker image of the SVF-Teaching project
+## 3. Working on the Docker image of the SVF-Teaching project
 ### 3.1 Pull the image in docker hub
 1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
 1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
