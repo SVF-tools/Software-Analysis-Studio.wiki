@@ -12,7 +12,7 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 ![Install the Docker extension](https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png)
 ## 2.2 Install the Remote-Containers extension in VSCode
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/installRCext.png)
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.png|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=800px]]
 
 ## 3. Working on the docker image of the SVF-Teaching project
 ### 3.1 Pull the image in docker hub
@@ -27,9 +27,11 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 
 
 ### 3.3 Create a project for SVF-Teaching inside a Docker container 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=800px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.jpg|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.jpg|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect4.jpg|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect5.jpg|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect6.jpg|width=800px]]
 ### 3.4 Build, run and debug SVF-Teaching in Docker container
 #### Install/enable C/C++ extension in container
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
