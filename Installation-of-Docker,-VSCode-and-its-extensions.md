@@ -22,17 +22,15 @@ For further using and learning VSCode resources link - [Learn to code with VSCod
 
 ##### For further reading and using docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
-### 3.2 Open Docker image in VSCode
-
-
-### 3.3 Create a project for SVF-Teaching inside a Docker container 
+### 3.2 Open Docker in VSCode 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect4.jpg|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect5.jpg|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect6.png|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect7.jpg|width=800px]]
-### 3.4 Build, run and debug SVF-Teaching in Docker container
+
+### 3.3 Build, run and debug SVF-Teaching in Docker container
 #### Install/enable C/C++ extension in container
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
 #### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/tasks.json), [c_cpp_properties.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/c_cpp_properties.json) and [launch.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/launch.json)
