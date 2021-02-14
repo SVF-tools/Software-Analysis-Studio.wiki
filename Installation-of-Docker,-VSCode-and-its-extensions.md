@@ -1,4 +1,4 @@
-# 1. Install docker
+# 1. Install Docker
 https://www.docker.com/get-started
 
 For further understanding docker, you can have useful following links - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
