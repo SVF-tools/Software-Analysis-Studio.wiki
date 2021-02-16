@@ -21,7 +21,8 @@ $tree Assignment-1
             "name": "(gdb) Launch",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/bin/assign-1", //may change to your working assignment target e.g. Assignment-1: assign-1
+            //may change to your working assignment target e.g. Assignment-1: assign-1
+            "program": "${workspaceFolder}/bin/assign-1",
             "args": [], // may give the test bc file
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
@@ -45,7 +46,17 @@ launch.json in order to run the executable file of assign-1
 
 #### *When you finish your code and run, the assertion triggered the abortion or stop then you need to inspect what's wrong with your program.
 
-## Testing
+#### Step1: Set the break point to the abortion test function in the beginning and Press the 'debug' button
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug1.png)
+#### Step2: 'Step over' /'Step in' / 'Step out' 
+- 'Step over' to the next step of the program
+- 'Step in' to the current line of the program
+- 'Step out' to main stream of the program where you stepped in before
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug2.png)
+
+#### Step3: Find something wrong and fix it up
+
+
 
 
 
