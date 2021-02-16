@@ -1,3 +1,7 @@
+
+--give c file for test case
+
+
 In this assignment, you are requested to complete a function which will analyze the point-to set of the given bc file.
 
 ## 1. Setup the assignment environment 
