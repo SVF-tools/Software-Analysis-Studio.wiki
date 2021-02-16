@@ -12,6 +12,7 @@
 * [Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)
 * [Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)
 * [Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)
+* [Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)
 # Other useful tool-box
 * [Other ways to build docker image of SVF example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project)
 * [VS Code Execution_&&_Debugging configurations](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations)
