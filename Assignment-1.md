@@ -13,7 +13,7 @@ $tree Assignment-1
 
 ## Configuration
 ### 1. launch.json
-```
+```json
 {
     "version": "0.2.0",
     "configurations": [
