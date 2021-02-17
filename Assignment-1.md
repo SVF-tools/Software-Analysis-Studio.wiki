@@ -1,4 +1,4 @@
-## Assignment-1 workspaceFolder
+## Assignment-1 folder layout
 ```
 $tree Assignment-1
 ├── Assignment-1.cpp
