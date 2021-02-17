@@ -6,10 +6,10 @@ $tree Assignment-1
 ├── Test1.h
 ├── CMakeLists.txt
 ```
-## Target
+## Finish the code task in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp)
 
-1. Finish the code task in Assignment-1.cpp/.h
-2. Pass three tests without any abortions validated by Test1.h
+1. Implement `printPath` and `DFS` methods of class `GraphTraversal`
+2. Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
 
 ## Configuration
 ### 1. [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
