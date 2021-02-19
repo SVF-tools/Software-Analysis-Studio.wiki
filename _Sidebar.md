@@ -15,7 +15,7 @@
 * [Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)
 # Other useful tool-box
 * [Other ways to build docker image of SVF example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project)
-* [VS Code Execution_&&_Debugging configurations](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations)
+* [VSCode Execution_&&_Debugging configurations](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations)
 # Related Materials
 * [SVF: Static Value-Flow Analysis Framework for Source Code](https://github.com/SVF-tools/SVF)
 * [Compilers: Principles, Techniques, and Tools Hardcover](https://www.amazon.com.au/Compilers-Alfred-V-Aho/dp/0321486811)
