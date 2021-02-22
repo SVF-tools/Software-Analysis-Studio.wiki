@@ -34,8 +34,16 @@ launch.json in order to run and debug
 #### Step3: Watch the value of an variable you are interested in. Dig it up and fix the bug.
 
 
+#### Requirements:
+- Compress the Assignment-1.cpp && Assignment-1.h in the current file
 
+``` tar -cvf Assignment-1.tar Assignment-1```
 
+- Fetch the compressed file from the docker container
+
+```docker cp $containerid:/home/SVF-tools/SVF-teaching/Assignment-1.tar $Your_local_dir ```
+
+- Post the file to canvas
 
 
 
