@@ -1,6 +1,18 @@
 # 1. Install Docker
 https://www.docker.com/get-started
-### windows system may have the problem to install, please try to enter the command `"C:\Program Files\Docker\Docker\DockerCli.exe" -SwitchDaemon` 
+### windows system may have the problem to install:
+- option 1: please try to enter the command `"C:\Program Files\Docker\Docker\DockerCli.exe" -SwitchDaemon` 
+- option 2:
+``` Open "Window Security"
+Open "App & Browser control"
+Click "Exploit protection settings" at the bottom
+Switch to "Program settings" tab
+Locate "C:\WINDOWS\System32\vmcompute.exe" in the list and expand it
+Click "Edit"
+Scroll down to "Code flow guard (CFG)" and uncheck "Override system settings"
+Start vmcompute from powershell "net start vmcompute"
+Then restart your system
+```
 For further understanding docker, you can have useful following links - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
 
 # 2. Install VSCode
