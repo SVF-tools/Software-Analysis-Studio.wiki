@@ -31,7 +31,7 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 #### 2. Enable the sub-system mode
 - give the cmd in powershell with admin: `dish.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all/ norestart
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/cmd.png)
-#### 3. Enable the sub-system mode
+#### 3. Install docker
 ##### 3.1 Please defaultly install docker with the wsl2 on your pc 
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/wsl.png)
 ##### 3.2 After installation of docker desktop, please restart your pc
