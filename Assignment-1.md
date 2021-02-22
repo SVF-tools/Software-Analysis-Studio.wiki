@@ -6,7 +6,7 @@ $tree Assignment-1
 ├── Test1.h
 ├── CMakeLists.txt
 ```
-### * Before coding, please use `git pull` in `$SVF-teaching` to make sure you have the latest version of our assignment and requirements
+#### * Before coding, please use `git pull` in `$SVF-teaching` to make sure you have the latest version of our assignment and requirements
 ## Finish the code task in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp)
 
 1. Implement `printPath` and `DFS` methods of class `GraphTraversal`
