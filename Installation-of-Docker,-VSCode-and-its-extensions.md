@@ -1,6 +1,6 @@
 # 1. Install Docker
 https://www.docker.com/get-started
-
+### windows system may have the problem to install, please try to enter the command `C:\Program Files\Docker\Docker\DockerCli.exe" -SwitchDaemon` 
 For further understanding docker, you can have useful following links - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
 
 # 2. Install VSCode
