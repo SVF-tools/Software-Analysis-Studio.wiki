@@ -12,7 +12,7 @@ $tree Assignment-2/
 
 ## ENV setup
 
-## VSCode Graphviz(dot) visualisation
+## VSCode Graphviz(dot) Preview extensions
 
 ## Debug in SVF
 
