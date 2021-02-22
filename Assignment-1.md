@@ -35,15 +35,15 @@ launch.json in order to run and debug
 
 
 #### Requirements:
-- Compress the Assignment-1.cpp && Assignment-1.h in the current file
+1. Compress the Assignment-1.cpp && Assignment-1.h in the current file
 
 ``` tar -cvf Assignment-1.tar Assignment-1```
 
-- Fetch the compressed file from the docker container
+1. Fetch the compressed file from the docker container
 
 ```docker cp $containerid:/home/SVF-tools/SVF-teaching/Assignment-1.tar $Your_local_dir ```
 
-- Post the file to canvas
+1. Post the file to canvas
 
 
 
