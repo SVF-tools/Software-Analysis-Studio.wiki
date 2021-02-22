@@ -9,3 +9,11 @@ $tree Assignment-2/
     ├── test1.c
     └── test2.c
 ```
+
+## ENV setup
+
+## VSCode Graphviz(dot) visualisation
+
+## Debug in SVF
+
+
