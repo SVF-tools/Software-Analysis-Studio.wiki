@@ -25,16 +25,18 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 ### Solution 1: please try to use the docker official installation [solutions](https://docs.docker.com/docker-for-windows/)
 
 #### 1. Please make sure you have updated the new window10 OS
-![](https://raw.githubusercontent.com/charles32110/svfpic/main/docker_sys_requirements.png)
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/docker_sys_requirement.png)
+
 #### 2. Please use the powershell on windows
 ##### [Powershell link](https://docs.microsoft.com/en-us/powershell/)
+
 #### 2. Enable the sub-system mode
 - give the cmd in powershell with admin: 
 `dish.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all/ norestart`
-![](https://raw.githubusercontent.com/charles32110/svfpic/main/cmd.png)
+- Or refer to [ms-official methods](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
 #### 3. Install docker
 ##### 3.1 Please defaultly install docker with the wsl2 on your pc 
-![](https://raw.githubusercontent.com/charles32110/svfpic/main/wsl.png)
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/wsl_1.png)
 ##### 3.2 After installation of docker desktop, please restart your pc
 #### 4. Install wsl 2 separately 
 - if you still failed to open or run docker, please install and update wsl 2 from https://aka.ms/wsl2kernel
