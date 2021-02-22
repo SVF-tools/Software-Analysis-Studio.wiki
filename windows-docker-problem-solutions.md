@@ -1,4 +1,4 @@
-- option 1: please try to enter the command `"C:\Program Files\Docker\Docker\DockerCli.exe" -SwitchDaemon` 
+- option 1: please try to use the docker official installation [solutions](https://docs.docker.com/docker-for-windows/)
 - option 2:
 ``` Open "Window Security"
 Open "App & Browser control"
