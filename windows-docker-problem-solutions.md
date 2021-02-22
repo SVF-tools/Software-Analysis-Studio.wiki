@@ -28,7 +28,7 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/docker_sys_requirement.png)
 
 #### 2. Please use the powershell on windows
-##### [Powershell link](https://docs.microsoft.com/en-us/powershell/)
+- [Install powershell](https://docs.microsoft.com/en-us/powershell/)
 
 #### 2. Enable the sub-system mode
 - give the cmd in powershell with admin: 
@@ -48,7 +48,7 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 #### 6. Verify docker with the docker default startup journey
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/verify_docker.png|width=1000px]]
 
-#### 7. pull our svftools/svf-teaching image
+#### 7. pull our svftools/svf-teaching image in powershell
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockercmd2.png)
 
 #### Solution 2: you may try many other solutions on [stack-over-flow](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows)
