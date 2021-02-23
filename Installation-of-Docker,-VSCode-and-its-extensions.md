@@ -1,7 +1,7 @@
 # 1. Install Docker
 https://www.docker.com/get-started
 
-#### *Windows system may have the problem to install. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation-solutions)
+#### *Windows system may have the problem to install. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation)
 
 To know more about Docker - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
 
