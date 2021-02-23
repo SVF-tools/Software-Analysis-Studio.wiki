@@ -24,7 +24,7 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 
 ### Solution 1: Try Docker's official installation guide on Windows [solutions](https://docs.docker.com/docker-for-windows/)
 
-#### 1. Update your Window10 OS
+#### 1. Update your Window OS
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/docker_sys_requirement.png)
 
 #### 2. Use the powershell on Windows
