@@ -6,14 +6,17 @@ $tree Assignment-1
 ├── Test1.h
 ├── CMakeLists.txt
 ```
+
+## 1. Get the latest assignment-1 code template
 #### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
-## Finish the code task in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp)
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
+## 2. Assignment 1 task
 
-1. Implement `printPath` and `DFS` methods of class `GraphTraversal`
-2. Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
-
-## Configuration
+- Implement `printPath` and `DFS` methods of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp)
+- Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
+- Post `Assignment-1.cpp` to canvas
+## 3. Configuration && Debugging 
 ### 1. [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
 You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/assign-1"` in
 launch.json in order to run and debug
@@ -36,17 +39,12 @@ launch.json in order to run and debug
 #### Step3: Watch the value of an variable you are interested in. Dig it up and fix the bug.
 
 
-#### Requirements:
+#### tips:
 
-1. Compress the Assignment-1.cpp && Assignment-1.h in the current file
+1. Fetch the file from the docker container
 
-``` tar -cvf Assignment-1.tar Assignment-1```
+```docker cp $containerid:/home/SVF-tools/SVF-teaching/Assignment-1.cpp $Your_local_dir ```
 
-2. Fetch the compressed file from the docker container
-
-```docker cp $containerid:/home/SVF-tools/SVF-teaching/Assignment-1.tar $Your_local_dir ```
-
-3. Post the file to canvas
 
 
 
