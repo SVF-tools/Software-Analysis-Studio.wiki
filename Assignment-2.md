@@ -1,3 +1,4 @@
+## Assignment-2 folder layout
 ```
 $tree Assignment-2
 ├── Assignment-2.cpp
@@ -15,20 +16,21 @@ $tree Assignment-2
         ├── test1.c
         └── test2.c
 ```
-## 0. Assignment-2 
-
-- You are required to finish the code in Assignment-2.cpp
-
-## 1. ENV setup
-- To make sure you have updated to the latest assignment-2 requirements: please input ` git pull` in container cmd under the SVF-teaching directory
+## 1. Get the latest assignment-2 code template
+#### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
-## 2. Dot file visualisation
-#### 2.1 VSCode Graphviz(dot) Interactive Preview extensions
+## 2. Assignment 2 task
+1. Implement `DFS` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp)
+2. Pass the test without any assertion by [`Test2.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.h)
+
+
+## 3. Debugging and visualize ICFG
+#### 3.1 VSCode Graphviz(dot) Interactive Preview extensions
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
-#### 2.2 Call out graph visualisation
+#### 3.2 Call out graph visualisation
 
 - Open the dot file in `/Assignment-2/testcase/dot/icfg_test1.dot` which is our ICFG and call out the command palette
 
