@@ -38,22 +38,3 @@ Or `docker run -itd svftools/svf-teaching:latest /bin/bash`
 #### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/tasks.json), [c_cpp_properties.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/c_cpp_properties.json) and [launch.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/launch.json)
 #### Set breakpoints and start your debugging
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockerdb10.jpeg)
-
-### 3.4 SVF-Teaching folder layout
-```
-$tree SVF-Teaching
-├── .vscode
-├── HelloWorld
-├── Assignment-1
-├── Assignment-2
-├── Assignment-3
-├── Assignment-4
-├── CMakeLists.txt
-├── Dockerfile
-├── LICENSE
-...
-```
-- In the future, you are required to finish Assignment-1 to Assignment-4
-- HelloWorld project gives you a hands-on opportunity to get familiar with using VSCode, you are free to try debugging and coding.
-
-#### Next chapter [Hello World](https://github.com/SVF-tools/SVF-Teaching/wiki/HelloWorld)
