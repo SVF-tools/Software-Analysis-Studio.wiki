@@ -35,10 +35,10 @@ Or `docker run -itd svftools/svf-teaching:latest /bin/bash`
 ### 3.3 Install/enable C/C++ extension in container
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
 
-## 4. Run and Debug your program
+## 4. Run and debug your program
 - VSCode's built-in debugger helps accelerate your edit, compile and debug loop.
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
-- More information about VSCode debugging [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
+- More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb.png|width=600px]]
 
