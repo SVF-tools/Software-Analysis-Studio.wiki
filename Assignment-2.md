@@ -16,11 +16,14 @@ $tree Assignment-2
         └── test2.c
 ```
 ## 0. Assignment-2 
+
 - You are required to finish the code in Assignment-2.cpp
 
 ## 1. ENV setup
 - To make sure you have updated to the latest assignment-2 requirements: please input ` git pull` in container cmd under the SVF-teaching directory
+
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
+
 ## 2. Dot file visualisation
 #### 2.1 VSCode Graphviz(dot) Interactive Preview extensions
 
