@@ -30,7 +30,7 @@ Or `docker run -itd svftools/svf-teaching:latest /bin/bash`
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=800px]]
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/start1.png|width=800px]]
 #### If you can't see the working directory, please select `file -> open ... ` then enter the `/home/SVF-tools/SVF-teaching`
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=800px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=600px]]
 
 ### 3.3 Build, run and debug SVF-Teaching in Docker container
 #### Install/enable C/C++ extension in container
