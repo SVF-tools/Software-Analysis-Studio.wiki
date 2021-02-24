@@ -21,6 +21,8 @@ $tree Assignment-1
 You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/assign-1"` in
 launch.json in order to run and debug
 
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
+
 ### 2. debug in your code
 
 #### *When you finish your code and run, there should not be any assertion triggered by `Test1.h`. If there is an abortion, you will need to debug your implementation and find any bugs.
