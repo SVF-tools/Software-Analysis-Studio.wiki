@@ -26,7 +26,7 @@ $tree Assignment-2
 2. Pass the test without any assertion by [`Test2.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.h)
 
 
-## 3. Debugging and visualize ICFG
+## 3. Debug and visualize ICFG
 #### 3.1 VSCode Graphviz(dot) Interactive Preview extensions
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
