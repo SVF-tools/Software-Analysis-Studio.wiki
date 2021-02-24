@@ -32,8 +32,14 @@ Or `docker run -itd svftools/svf-teaching:latest /bin/bash`
 #### If you can't see the working directory, please select `file -> open ... ` then enter the `/home/SVF-tools/SVF-teaching`
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=800px]]
 
+### 3.3 Build, run and debug SVF-Teaching in Docker container
+#### Install/enable C/C++ extension in container
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
+#### VS Code configurations have been prepared, for further learning and settings please refer to [tasks.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/tasks.json), [c_cpp_properties.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/c_cpp_properties.json) and [launch.json](https://github.com/SVF-tools/SVF-Teaching/blob/main/.vscode/launch.json)
+#### Set breakpoints and start your debugging
+![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockerdb10.jpeg)
 
-### 3.3 SVF-Teaching folder layout
+### 3.4 SVF-Teaching folder layout
 ```
 $tree SVF-Teaching
 ├── .vscode
