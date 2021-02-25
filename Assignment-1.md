@@ -13,7 +13,7 @@ $tree Assignment-1
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 ## 2. Assignment 1 task
 
-- Implement `printPath` and `DFS` methods of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). Do not modify other files under the Assignment-1 folder
+- Implement `printPath` and `DFS` methods of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). There is **NO** need to modify other files under the Assignment-1 folder
 - Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
 - Submit `Assignment-1.cpp` to canvas
 #### *please be noted that don't touch and change any other file in Assignment-1
