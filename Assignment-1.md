@@ -7,7 +7,7 @@ $tree Assignment-1
 ├── CMakeLists.txt
 ```
 
-## 1. Get the latest assignment-1 code template
+## 1. Get the latest code template
 #### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
