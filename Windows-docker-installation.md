@@ -43,6 +43,6 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 #### 4. Enter `docker -v` to check the docker's version then `docker pull svftools/svf-teaching:latest` 
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockercmd.png)
 
-#### Then if you want to run the docker container with `docker run -itd svftools/svf-teaching:latest`
+#### Then if you want to run the docker container, you can input `docker run -itd svftools/svf-teaching:latest`
 
 ### Solution 2: [Stack-over-flow](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows)
