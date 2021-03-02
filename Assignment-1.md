@@ -13,7 +13,7 @@ $tree Assignment-1
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 ## 2. Assignment 1 task
 
-- Implement `printPath` and `DFS` methods of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). 
+- Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). 
 - Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
 - Submit `Assignment-1.cpp` to canvas
 #### *You will be working on `Assignment-1.cpp` only and there is **NO** need to modify other files under the Assignment-1 folder
@@ -24,9 +24,9 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
 
-### 2. debug in your code
+### 2. Debug your code
 
-#### *When you finish your code and run, there should not be any assertion triggered by `Test1.h`. If there is an abortion, you will need to debug your implementation and find any bugs.
+#### *If there is an assertion or unexpected output, you will need to debug and find bugs.
 
 #### Step1: Set the break point to the abortion test function in the beginning and press the 'debug' button
 
@@ -39,14 +39,9 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug2.png|width=800px]]
 
-#### Step3: Watch the value of an variable you are interested in. Dig it up and fix the bug.
+#### Step3: Watch the value of a variable you are interested in. 
 
 
-#### tips:
-
-1. Fetch the file from the docker container
-
-```docker cp $containerid:/home/SVF-tools/SVF-teaching/Assignment-1.cpp $Your_local_dir ```
 
 
 
