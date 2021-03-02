@@ -27,12 +27,12 @@ $tree Assignment-2
 
 
 ## 3. Debug and visualize ICFG
-#### 3.1 VSCode Graphviz(dot) Interactive Preview extensions
+#### 3.1 VSCode Graphviz Interactive Preview extensions
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
-#### 3.2 Call out graph visualisation
+#### 3.2 Open the dot file and graph visualization
 
-- Open the dot file in `/Assignment-2/testcase/dot/icfg_test1.dot` which is our ICFG and call out the command palette
+- Open the dot file in `/Assignment-2/testcase/dot/icfg_test1.dot` which is the ICFG of the program and call out the command palette
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hviz_0.png|width=650px]]
 
