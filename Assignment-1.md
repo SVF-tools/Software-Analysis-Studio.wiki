@@ -28,18 +28,18 @@ launch.json in order to run and debug
 
 #### *If there is an assertion or unexpected output, you will need to debug and find bugs.
 
-#### Step1: Set the break point to the abortion test function in the beginning and press the 'debug' button
+#### Step 1: Set the breakpoint where you want to stop your program and press the 'debug' button
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug1.png|width=800px]]
 
-#### Step2: 'Step over' /'Step in' / 'Step out' 
+#### Step 2: 'Step over' /'Step in' / 'Step out' 
 - 'Step over' to the next step of your program
 - 'Step in' to the current line of your program
-- 'Step out' to main stream of your program where you stepped in before
+- 'Step out' to mainstream of your program where you stepped in before
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug2.png|width=800px]]
 
-#### Step3: Watch the value of a variable you are interested in. 
+#### Step 3: Watch the value of a variable you are interested in. 
 
 
 
