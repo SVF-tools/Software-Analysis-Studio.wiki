@@ -57,6 +57,6 @@
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb.png|width=400px]]
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb2.png|width=400px]] 
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new.png|width=400px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new2.png|width=400px]] 
 
