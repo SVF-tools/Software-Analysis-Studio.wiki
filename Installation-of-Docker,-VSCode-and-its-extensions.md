@@ -36,7 +36,7 @@
 - Windows: `docker run -itd svftools/svf-teaching:latest `
 #### For further reading and using docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
-### 3.4 Open Docker in VSCode 
+### 3.4 Connect Docker container in VSCode 
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=500px]]
 
@@ -47,15 +47,16 @@
 #### If you can't see the working directory, please select `file -> open ... ` then enter the `/home/SVF-tools/SVF-teaching`
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=500px]]
 
-### 3.3 Install/enable C/C++ extension in container
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=800px]]
+### 3.5 Install/enable C/C++ extension in container
+#### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
+#### - Search for `c/c++ ` to filter results and select Docker extension authored by Microsoft.
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=400px]]
 
 # 4. Run and debug your program
 - VSCode's built-in debugger helps accelerate your edit, compile and debug loop.
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb.png|width=600px]]
-
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb2.png|width=600px]] 
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb.png|width=400px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/hellodb2.png|width=400px]] 
 
