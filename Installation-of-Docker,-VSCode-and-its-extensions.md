@@ -38,14 +38,14 @@
 
 ### 3.4 Connect Docker container in VSCode 
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=500px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=400px]]
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=500px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=400px]]
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/start1.png|width=500px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/start1.png|width=400px]]
 
 #### If you can't see the working directory, please select `file -> open ... ` then enter the `/home/SVF-tools/SVF-teaching`
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=500px]]
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=400px]]
 
 ### 3.5 Install/enable C/C++ extension in container
 #### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
@@ -58,5 +58,6 @@
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new.png|width=400px]]
+
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new2.png|width=400px]] 
 
