@@ -20,7 +20,9 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=400px]]
 
 ### 3.3 Pull the image in docker hub
-#### Step1: Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
+#### Step1: Enter the command in cmd or terminal: 
+
+`docker pull svftools/svf-teaching:latest`
 
 #### Step2: Create and Run a container of the image: 
 
