@@ -23,7 +23,7 @@ $tree Assignment-2
 
 ## 2. Assignment 2 task
 1. Implement `DFS` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp)
-2. Pass the test without any assertion by [`Test2.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.h)
+2. Pass the test without any assertion by [`Test2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.cpp)
 
 
 ## 3. Debug and visualize ICFG
