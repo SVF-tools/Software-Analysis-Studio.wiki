@@ -45,9 +45,9 @@ docker cp standard ae9e5a5ee14a:/home
 /home/standard/gtest_mark/Test1.h:89: Failure
 Expected equality of these values:
   dfs->getPaths()
-    Which is: { "START: 1->2->4->5->END", "START: 1->3->4->5->END" }
+    Which is: { "START: 1->2->4->5->END", "START: 1->5->END" }
   expected
-    Which is: { "START: 1->3->4->5->END", "START: 1>2->4->5->END" }
+    Which is: { "START: 1->3->4->5->END", "START: 1->2->4->5->END" }
 ```
 #### To skip the current wrong exceptions press `F5` on keyboard or press continue
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/continue.png)
