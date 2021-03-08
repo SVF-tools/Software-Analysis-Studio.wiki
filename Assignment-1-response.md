@@ -18,8 +18,8 @@ tree standard
 ### 1.0 Check up your docker container ID in CLI `docker container ls`
 ```
 $ docker container ls                                                         
-CONTAINER ID   IMAGE                          COMMAND      CREATED         STATUS      PORTS     NAMES
-ae9e5a5ee14a   svftools/svf-teaching:latest   "/bin/bash"   40 hours ago   Up 2 hours             epic_ardinghelli
+CONTAINER ID   IMAGE                          COMMAND      CREATED         STATUS       NAMES
+ae9e5a5ee14a   svftools/svf-teaching:latest   "/bin/bash"   40 hours ago   Up 2 hours  epic_ardinghelli
 
 ```
 
