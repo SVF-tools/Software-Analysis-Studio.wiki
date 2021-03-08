@@ -52,4 +52,4 @@ Expected equality of these values:
 #### To skip the current wrong exceptions press `F5` on keyboard or press continue
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/continue.png)
 ## 2. Report or Arguments
-- If you are not content with the test or scoring, please further contact to Guanqin: Guanqin.Zhang@uts.edu.au
+- If you have questions about the test or scoring, please further contact to Guanqin: Guanqin.Zhang@uts.edu.au
