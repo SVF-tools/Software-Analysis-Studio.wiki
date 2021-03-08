@@ -2,6 +2,7 @@
 ## 0. standard folder layout
 ```
 tree standard
+├── .vscode
 ├── CMakeLists.txt
 ├── CMakeLists.txt.in
 ├── gtest_mark
