@@ -1,4 +1,4 @@
-# Assignment-1 response
+
 ## 0. standard folder layout
 ```
 tree standard
