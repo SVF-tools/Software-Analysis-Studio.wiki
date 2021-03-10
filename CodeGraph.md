@@ -23,7 +23,7 @@ opt -S -mem2reg swap.ll -o swap.ll
 #### 1. change the program allocation and parameters in launch.json and Run it.
 ```
 "program": "${workspaceFolder}/bin/CodeGraph",
-"args": ["/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll", "-name" ,"swap"], 
+"args": ["/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll"], 
 ```
 - "swap" followed by "-name" option gives you an chance to change the name of graph 
 - you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/graph` folder
