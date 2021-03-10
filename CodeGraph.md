@@ -20,12 +20,13 @@ opt -S -mem2reg swap.ll -o swap.ll
 ```
 ## Run CodeGraph to generate PAG & ICFG
 
-#### 1. change the program allocation and parameters in launch.json and Run it.
+#### 1. cd to the CodeGraph folder and run compile.sh
 ```
-"program": "${workspaceFolder}/bin/CodeGraph",
-"args": ["/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll"], 
+cd /home/SVF-tools/SVF-Teaching/CodeGraph
+./compile.sh src/swap.c
 ```
 - you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/src` folder
+- if you have wrong with `permission denied ` when `./compile.sh src/swap.c`, you can enter ` chmod a+x compile.sh`
 
 #### 2. Inspect the graph with extension
 
