@@ -6,7 +6,6 @@ CodeGraph/
 
 |-- CMakeLists.txt
 |-- CodeGraph.cpp
-|-- graph
 `-- src
     |-- swap.c
     `-- example.c
