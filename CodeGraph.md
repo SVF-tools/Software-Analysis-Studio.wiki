@@ -25,7 +25,7 @@ opt -S -mem2reg swap.ll -o swap.ll
 "program": "${workspaceFolder}/bin/CodeGraph",
 "args": ["/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll"], 
 ```
-- you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/graph` folder
+- you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/src` folder
 
 #### 2. Inspect the graph with extension
 
