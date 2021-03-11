@@ -31,7 +31,7 @@ cd /home/SVF-tools/SVF-Teaching/CodeGraph
 sh compile.sh src/swap.c
 ```
 
-The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph` folder
+The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph/src` folder
 
 
 ## 3. Run and Debug your CodeGraph 
