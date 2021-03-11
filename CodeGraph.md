@@ -24,11 +24,10 @@ opt -S -mem2reg swap.ll -o swap.ll
 #### Option 2:  Generate LLVM IR via `compile.sh`
 ```
 cd /home/SVF-tools/SVF-Teaching/CodeGraph
-./compile.sh src/swap.c
+sh compile.sh src/swap.c
 ```
 
 - you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/src` folder
-- if you have `permission denied ` when running `./compile.sh src/swap.c`, you can type ` chmod a+x compile.sh` in the terminal
 
 ## 2. Debug and visualize ICFG
 #### 2.1 VSCode Graphviz Interactive Preview extensions
