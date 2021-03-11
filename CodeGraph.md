@@ -52,7 +52,7 @@ launch.json in order to run and debug
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
 #### 4.2 Open the dot file and graph visualization
 
-- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll.icfg.dot` which is the ICFG of the program and call out the command palette
+- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/swap.ll.icfg.dot` which is the ICFG of the program and call out the command palette
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hviz_0.png|width=650px]]
 
