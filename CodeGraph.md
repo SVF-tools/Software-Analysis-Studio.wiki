@@ -11,13 +11,17 @@ CodeGraph/
     `-- example.c
     
 ```
+## 1. Get the latest code template
+#### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template.
 
-## 1. LLVM IR Generation
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
+
+## 2. LLVM IR Generation
 
 ### Option 1: Generate LLVM via the following command line
 ```
-cd ./CodeGraph/src
-clang -S -c -Xclang -disable-O0-optnone -fno-discard-value-names -emit-llvm swap.c -o swap.ll
+cd /home/SVF-tools/SVF-Teaching/CodeGraph
+clang -S -c -Xclang -disable-O0-optnone -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
 opt -S -mem2reg swap.ll -o swap.ll
 ```
 
@@ -27,15 +31,28 @@ cd /home/SVF-tools/SVF-Teaching/CodeGraph
 sh compile.sh src/swap.c
 ```
 
-- you can notice the dot files have been generated in `/home/SVF-tools/SVF-Teaching/CodeGraph/src` folder
+The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph` folder
 
-## 2. Debug and visualize ICFG
-#### 2.1 VSCode Graphviz Interactive Preview extensions
+
+## 3. Run and Debug your CodeGraph 
+3.1 [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
+You need to set the `"program" to be the executable file of CodeGraph, i.e., "${workspaceFolder}/bin/codegraph"` in
+launch.json in order to run and debug
+
+You need to set the `"args" to be the .ll file you have just generated, i.e., "${workspaceFolder}/CodeGraph/swap.ll"` in
+launch.json in order to run and debug
+
+3.2 Click the run button
+
+- The two dot files (i.e, `swap.ll.icfg.dot` and `swap.ll.pag.dot`) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph` folder
+
+## 4. Visualize ICFG and PAG
+#### 4.1 VSCode Graphviz Interactive Preview extensions
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
-#### 2.2 Open the dot file and graph visualization
+#### 4.2 Open the dot file and graph visualization
 
-- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/src` which is the ICFG of the program and call out the command palette
+- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/swap.ll.icfg.dot` which is the ICFG of the program and call out the command palette
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hviz_0.png|width=650px]]
 
@@ -46,5 +63,4 @@ sh compile.sh src/swap.c
 - You will see the ICFG on the right hand side
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hviz_2.png|width=650px]]
-
 
