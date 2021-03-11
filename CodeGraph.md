@@ -39,7 +39,7 @@ The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SV
 You need to set the `"program" to be the executable file of CodeGraph, i.e., "${workspaceFolder}/bin/codegraph"` in
 launch.json in order to run and debug
 
-You need to set the `"args" to be the .ll file you have just generated, i.e., "${workspaceFolder}/CodeGraph/swap.ll"` in
+You need to set the `"args" to be the .ll file you have just generated, i.e., "${workspaceFolder}/CodeGraph/src/swap.ll"` in
 launch.json in order to run and debug
 
 3.2 Click the run button
@@ -52,7 +52,7 @@ launch.json in order to run and debug
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
 #### 4.2 Open the dot file and graph visualization
 
-- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/swap.ll.icfg.dot` which is the ICFG of the program and call out the command palette
+- Open the dot file under, for example, `/home/SVF-tools/SVF-Teaching/CodeGraph/src/swap.ll.icfg.dot` which is the ICFG of the program and call out the command palette
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/hviz_0.png|width=650px]]
 
