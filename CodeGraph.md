@@ -1,4 +1,4 @@
-- CodeGraph is the demo program to dump PAG and ICFG
+- CodeGraph is the demo program sample to understand LLVM IR and their graph representations, i.e., ICFG and PAG 
 
 ## CodeGraph Layout
 ```
