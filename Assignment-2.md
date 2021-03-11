@@ -27,5 +27,5 @@ $tree Assignment-2
 
 
 ## 3. Debug and visualize ICFG
-Please refer to [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraph#2-debug-and-visualize-icfg)
+Please refer to [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraph#4-visualize-icfg-and-pag)
 
