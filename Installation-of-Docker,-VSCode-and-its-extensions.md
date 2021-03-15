@@ -3,9 +3,9 @@
      - To know more about Docker - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
      - *If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
-     - For further using and learning VSCode resources link - [Learn to code with VSCode](https://code.visualstudio.com/learn)
+     - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
 
-# 1. Working with VSCode in containers
+# 1. Working with VSCode in Docker containers
 
 ### 1.1 Install extensions in VSCode
 ##### *To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
@@ -21,10 +21,10 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=400px]]
 
 ----
-### 1.2 Pull the image in docker hub
+### 1.2 Pull the pre-built image in Docker hub
 #### Step1: Enter the command in cmd or terminal:  `docker pull svftools/svf-teaching:latest`
 
-#### Step2: Create and Run a container of the image: 
+#### Step2: Create and run a container of the image: 
 
 - Mac & Linux: `docker run -it svftools/svf-teaching:latest /bin/bash`
 
@@ -36,10 +36,11 @@
 - Mac & Linux: `docker run -itd svftools/svf-teaching:latest /bin/bash`
 
 - Windows: `docker run -itd svftools/svf-teaching:latest `
-#### For further reading and using docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
+
+#### For further reading and using Docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
 -----
-### 1.3 Connect Docker container in VSCode 
+### 1.3 Load Docker container in VSCode 
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=400px]]
 
@@ -51,7 +52,7 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=400px]]
 
 -----
-### 1.4 Install/enable C/C++ extension in container
+### 1.4 Install/Enable C/C++ extension in container
 #### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
 #### - Search for `c/c++ ` to filter results and select Docker extension authored by Microsoft.
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=400px]]
