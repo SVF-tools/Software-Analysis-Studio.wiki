@@ -18,7 +18,7 @@ CodeGraph/
 
 ## 2. LLVM IR Generation
 
-### Option 1: Generate LLVM via the following command line
+#### Option 1: Generate LLVM via the following command line
 ```
 cd /home/SVF-tools/SVF-Teaching/CodeGraph
 clang -S -c -Xclang -disable-O0-optnone -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
@@ -36,10 +36,10 @@ The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SV
 
 ## 3. Run and Debug your CodeGraph 
 #### 3.1 [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
-You need to set the `"program" to be the executable file of CodeGraph, i.e., "${workspaceFolder}/bin/codegraph"` in
+You need to set the `"program"` to be the executable file of CodeGraph, i.e., `"${workspaceFolder}/bin/codegraph"` in
 launch.json in order to run and debug
 
-You need to set the `"args" to be the .ll file you have just generated, i.e., "${workspaceFolder}/CodeGraph/swap.ll"` in
+You need to set the `"args"` to be the .ll file you have just generated, i.e., `"${workspaceFolder}/CodeGraph/swap.ll"` in
 launch.json in order to run and debug
 
 #### 3.2 Click the run button
