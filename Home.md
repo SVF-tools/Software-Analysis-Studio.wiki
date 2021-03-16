@@ -1,6 +1,6 @@
 
 ## Contents
-|#|Slides|Reading|Assignment|
+|#|Chapter|Slides|Assignment|
 |-|------|------------------------------------------|--------|
 |0|Configure Programming Environment using VSCode and Docker|[link](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions) | |
 |1|Introduction to Software Analysis| [link](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Intro2SA.pdf)| |
