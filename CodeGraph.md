@@ -18,7 +18,7 @@ CodeGraph/
 
 ## 2. LLVM IR Generation
 
-#### Option 1: Generate LLVM via the following command line
+#### Option 1: Generate LLVM via the following command line `control + ~`
 ```
 cd /home/SVF-tools/SVF-Teaching/CodeGraph
 clang -S -c -Xclang -disable-O0-optnone -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
