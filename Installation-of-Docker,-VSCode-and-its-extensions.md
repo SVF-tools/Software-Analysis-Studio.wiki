@@ -22,7 +22,9 @@
 
 ----
 ### 1.2 Pull the pre-built image in Docker hub
-#### Step1: Enter the command in cmd or terminal:  `docker pull svftools/svf-teaching:latest`
+#### Step1: Enter the command in cmd or terminal:  
+
+`docker pull svftools/svf-teaching:latest`
 
 #### Step2: Create and run a container of the image: 
 
