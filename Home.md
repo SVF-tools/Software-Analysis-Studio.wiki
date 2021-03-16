@@ -1,14 +1,14 @@
 
 ## Contents
-|#|Chapter|Slides|Assignment|
+|#|Chapter|-|Assignment|
 |-|------|------------------------------------------|--------|
-|0|Configure Programming Environment using VSCode and Docker|[link](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions) | |
-|1|Introduction to Software Analysis| [link](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Intro2SA.pdf)| |
-|2|C++ Programming Practice and Graph Algorithms| [link](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF-Teaching-Intro2cpp.pdf)| [Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)|
-|3|LLVM Compiler and Intermediate Representation| [link](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-LLVM&IR.pdf)| |
-|4|Graph Representation of Code| | |
-|5| Control Dependence | |[Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)|
-|6| Data Dependence | |[Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)|
+|0|[Configure Programming Environment using VSCode and Docker](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)|| |
+|1|[Introduction to Software Analysis](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Intro2SA.pdf)|  | |
+|2|[C++ Programming Practice and Graph Algorithms](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF-Teaching-Intro2cpp.pdf)| |[Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)| |
+|3|[LLVM Compiler and Intermediate Representation](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-LLVM&IR.pdf)| | |
+|4|[Graph Representation of Code](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Graph.pdf)| | |
+|5| [Control Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Control-Data-Dependence.pdf) | |[Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)|
+|6| [Data Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-data-dependence.pdf) | |[Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)|
 |7| Information Flow Tracking| |[Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)|
 
 
