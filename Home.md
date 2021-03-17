@@ -2,7 +2,7 @@
 ## Contents
 |#|Slides|Exercise|Assignment|
 |-|------|------------------------------------------|--------|
-|0|[Configure Programming Environment using VSCode and Docker](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)|| |
+|0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| |
 |1|[Introduction to Software Analysis](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Intro2SA.pdf)|  | |
 |2|[C++ Programming Practice and Graph Algorithms](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Intro2cpp.pdf)| |[Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)| |
 |3|[LLVM Compiler and Intermediate Representation](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-LLVM&IR.pdf)| | |
