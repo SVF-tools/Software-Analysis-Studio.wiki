@@ -24,5 +24,5 @@
    ```
    Debug-console results:
    ```
-   IntraBlockNode 21 : 
+   IntraBlockNode 21 : %a1 = call i32, @bar(i32 %call)
 
