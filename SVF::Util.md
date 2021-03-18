@@ -2,7 +2,7 @@
 |Members|Meanings|
 |------|------------------------------------------|
 |[SVF::SVFUtil::outs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilouts)|output stream that can only output to a stream|
-|[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilisa) instance of SVF object's "checking" operation |
+|[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilisa) |instance of SVF object's "checking" operation |
 |[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutilcast)| SVF object's "checked cast" operation |
 |[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutildyn_cast)| SVF object's checking cast" operation |
 |SVF::SVFUtil::getSourceLoc|get source code line number & file name|
