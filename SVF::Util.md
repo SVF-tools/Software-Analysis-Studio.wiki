@@ -19,10 +19,10 @@
 
     An `ICFGNode *inode` can be operated by `SVFUtil::outs() << inode << "\n"` to output the `inode` nodeID, its subclass name and instruction value
     ```
-    ICFGNode *inode;  // subclass object IntraBlockNode
+    ICFGNode *inode;  // subclass object CallBlockNode : %call = call i32 (...) @source(),
     SVFUtil::outs() << inode << "\n"
    ```
    Debug-console results:
    ```
-   IntraBlockNode 21 : %a1 = call i32, @bar(i32 %call)
+   IntraBlockNode 21 : %call = call i32 (...) @source()
    ```
