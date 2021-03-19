@@ -32,7 +32,7 @@
 
     For example,
     
-    `ICFGNode* inode` subclass object is `CallBlockNode` so that we can use SVFUtil:isa<CallBlockNode>(inode) to check inode is the `CallBlockNode`. And it will return true if the (inode)parameter to the template is an instance of the template type argument(`CallBlockNode`).  Used like this:
+    `ICFGNode* inode` subclass object is `CallBlockNode` so that we can use `SVFUtil:isa<CallBlockNode>(inode)` to check inode is the `CallBlockNode`. And it will return true if the (inode)parameter to the template is an instance of the template type argument(`CallBlockNode`).  Used like this:
     ```
     if (llvm::isa<Type>(myVal)) { ... }
     ```
