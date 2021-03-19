@@ -13,10 +13,10 @@
 
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF::ICFGNode::getPAGEdges|return the ICFGNode corresponding PAGEdges|
-|ICFGNode::toString|print out corresponding ICFGNode id, llvm instructions ...|
-|SVF::CallBlockNode::getCallSite | return LLVM callsite | 
-|SVF::RetBlockNode::getCallSite| return LLVM callsite |
+|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the ICFGNode corresponding PAGEdges|
+|[ICFGNode::toString](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#icfgnodetostring)|print out corresponding ICFGNode id, llvm instructions ...|
+|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-getcallsite-const) | return LLVM callsite | 
+|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-getcallsite-const-1)| return LLVM callsite |
 
 
 ## [ICFGEdge]()
@@ -127,7 +127,7 @@
 
 -----
 
-#### inline const Instruction* getCallSite() const
+#### inline const Instruction* CallBlockNode::getCallSite() const
 - return LLVM callsite
 
     Instruction type is llvm instruction callsite number
@@ -136,7 +136,7 @@
     
     `CallBlockNode` v is `%call = call i32 (...) ` has two instructions call site. So that each of the call site has one unique following callsite ID number which the type is `llvm::Instruction` 
 
-#### inline const Instruction* getCallSite() const
+#### inline const Instruction* RetBlockNode::getCallSite() const
 - return LLVM callsite
 
     Instruction type is llvm instruction callsite number
