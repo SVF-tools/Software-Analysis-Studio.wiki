@@ -9,6 +9,25 @@
 |[SVF::SVFUtil::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#const-instruction-svfutilgetcallsite) |return callsite ID |
 |[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#bool-svfsvfutilisirfileconst-stdstring-filename) |check the file is a LLVM IR file|
 
+## [ICFGNode]()
+
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::ICFGNode::getPAGEdges|return the ICFGNode corresponding PAGEdges|
+|ICFGNode::toString|print out corresponding ICFGNode id, llvm instructions ...|
+|SVF::CallBlockNode::getCallSite | return LLVM callsite | 
+|SVF::RetBlockNode::getCallSite| return LLVM callsite |
+
+
+## [ICFGEdge]()
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
+|SVF::ICFGEdge::isIntraCFGEdge| whether it is an Intra Edge|
+|SVF::ICFGEdge::isRetCFGEdge | whether it is a return Edge|
+
+
+
 ----
 #### SVF::SVFUtil::outs()
 - Output the SVF object while using object's "toString()" method 
@@ -84,5 +103,52 @@
 -----
 
 #### bool SVF::SVFUtil::isIRFile(const std::string &filename)
-- check the file is a LLVM IR file
+- check the file is a LLVM IR file and return bool value.
+
+-----
+
+#### inline const PAGEdgeList& getPAGEdges() const
+- return this ICFGNode corresponding PAGEdgeList, 
+
+     typedef std::list<const PAGEdge*> PAGEdgeList;
+    
+     For example, 
+
+     ICFGNode v `%0 = load i32, i32* %a, align 4` for collecting all it PAGEdges,  `PAGEdgeList paglist = v.getPAGEdges()`
+
+------
+
+#### ICFGNode::toString
+- print out ICFGNode corresponding details: NodeID , ICFGNode subclass type, llvm instruction and function location
+
+     Output Sample: 
+           `NodeID: 15\nIntraBlockNode ID: 15   store i32 1, i32* %a, align 4 \{fun: main\}}`
+
+
+-----
+
+#### inline const Instruction* getCallSite() const
+- return LLVM callsite
+
+    Instruction type is llvm instruction callsite number
+
+    For example, 
+    
+    `CallBlockNode` v is `%call = call i32 (...) ` has two instructions call site. So that each of the call site has one unique following callsite ID number which the type is `llvm::Instruction` 
+
+|SVF::RetBlockNode::getCallSite| return LLVM callsite |
+- return LLVM callsite
+
+    Instruction type is llvm instruction callsite number
+
+    Same with `CallBlockNode`, when the one basic block function finished, `RetBlockNode` closed this current block and connect to the FunExitBlockNode. The callsite will be exactly same with the beginning of the CallBlockNode's call site for corresponding with the same function label and standing out of others.
+
+-----
+
+#### SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
+|SVF::ICFGEdge::isIntraCFGEdge| whether it is an Intra Edge|
+|SVF::ICFGEdge::isRetCFGEdge | whether it is a return Edge|
+
+
+
 
