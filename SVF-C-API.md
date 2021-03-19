@@ -15,8 +15,8 @@
 |------|------------------------------------------|
 |[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the ICFGNode corresponding PAGEdges|
 |[ICFGNode::toString](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#icfgnodetostring)|print out corresponding ICFGNode id, llvm instructions ...|
-|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-getcallsite-const) | return LLVM callsite | 
-|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-getcallsite-const-1)| return LLVM callsite |
+|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return LLVM callsite | 
+|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return LLVM callsite |
 
 
 ## [ICFGEdge]()
