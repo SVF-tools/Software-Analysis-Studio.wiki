@@ -145,9 +145,12 @@
 
 -----
 
-#### SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
-|SVF::ICFGEdge::isIntraCFGEdge| whether it is an Intra Edge|
-|SVF::ICFGEdge::isRetCFGEdge | whether it is a return Edge|
+#### bool SVF::ICFGEdge::isCallCFGEdge()
+- whether it is a Call Edge and return with the bool value 
+#### bool SVF::ICFGEdge::isIntraCFGEdge()
+- whether it is an Intra Edge and return with the bool value 
+#### bool SVF::ICFGEdge::isRetCFGEdge()
+- whether it is a return Edge and return with the bool value 
 
 
 
