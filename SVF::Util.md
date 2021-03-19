@@ -6,8 +6,7 @@
 |[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutilcast)| SVF object's "checked cast" operation |
 |[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutildyn_cast)| SVF object's checking cast" operation |
 |SVF::SVFUtil::getSourceLoc|get source code line number & file name|
-|SVF::SVFUtil::isCallSite |check an instruction is a call or invoke type  |
-|SVF::SVFUtil::isExtCall|check an instruction is a return type |
+|SVF::SVFUtil::getCallSite |return callsite ID |
 |SVF::SVFUtil::isIRFile |check the file is a LLVM IR file|
 |SVF::SVFUtil::isReturn|check an instruction is a return type|
 
@@ -59,12 +58,20 @@
 
 #### std::string SVFUtil::getSourceLoc(const Value* val)
 - get source code line number & file name
-#### SVF::SVFUtil::isCallSite 
-- check an instruction is a call or invoke type 
-#### SVF::SVFUtil::isExtCall
-- check an instruction is a return type 
+    
+    For example, 
+    
+    Instruction v is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(v)` to navigate the instruction v's location in the source code
+    
+#### const Instruction* SVFUtil::getCallSite()
+- return callsite ID
+   
+    For example, 
+    
+    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `SVFUtil::getCallSite() ` to fetch its following callsite.
 
-#### SVF::SVFUtil::isIRFile
+
+
+#### bool SVF::SVFUtil::isIRFile(const std::string &filename)
 - check the file is a LLVM IR file
-#### SVF::SVFUtil::isReturn
-- check an instruction is a return type|
+
