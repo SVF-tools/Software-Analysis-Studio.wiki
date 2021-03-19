@@ -1,7 +1,7 @@
 
 |Members|Meanings|
 |------|------------------------------------------|
-|[SVF::SVFUtil]()|SVF utilities |
+|[SVF::SVFUtil](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util)|SVF utilities |
 |[SVF::ICFG]()| Intra-procedural Control Flow Graph|
 |[SVF::PAG]()| Program Assignment Graph|
 
