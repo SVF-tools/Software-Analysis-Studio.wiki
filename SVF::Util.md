@@ -5,10 +5,10 @@
 |[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilisa) |instance of SVF object's "checking" operation |
 |[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutilcast)| SVF object's "checked cast" operation |
 |[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutildyn_cast)| SVF object's checking cast" operation |
-|SVF::SVFUtil::getSourceLoc|get source code line number & file name|
-|SVF::SVFUtil::getCallSite |return callsite ID |
-|SVF::SVFUtil::isIRFile |check the file is a LLVM IR file|
-|SVF::SVFUtil::isReturn|check an instruction is a return type|
+|[SVF::SVFUtil::getSourceLoc](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#stdstring-svfutilgetsourcelocconst-value-val)|get source code line number & file name|
+|[SVF::SVFUtil::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#const-instruction-svfutilgetcallsite) |return callsite ID |
+|[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#bool-svfsvfutilisirfileconst-stdstring-filename) |check the file is a LLVM IR file|
+
 
 #### SVF::SVFUtil::outs()
 - Output the SVF object while using object's "toString()" method 
