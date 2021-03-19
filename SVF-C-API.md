@@ -22,10 +22,11 @@
 ## [ICFGEdge]()
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
 |SVF::ICFGEdge::isIntraCFGEdge| whether it is an Intra Edge|
+|SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
 |SVF::ICFGEdge::isRetCFGEdge | whether it is a return Edge|
-
+|SVF::CallCFGEdge::getCallSite| return its llvm instruction callsite|
+|SVF::RetCFGEdge::getCallSite| return its llvm instruction callsite|
 
 
 ----
@@ -151,7 +152,10 @@
 - whether it is an Intra Edge and return with the bool value 
 #### bool SVF::ICFGEdge::isRetCFGEdge()
 - whether it is a return Edge and return with the bool value 
+#### inline const Instruction* CallCFGEdge::getCallSite
+- return its corresponding CallBlockNode's call edge llvm instruction callsite
 
-
+#### inline const Instruction* RetCFGEdge::getCallSite
+- return its corresponding RetBlockNode's return edge llvm instruction callsite
 
 
