@@ -19,7 +19,7 @@ $tree Assignment-2
 ## 1. Get the latest assignment-2 code template
 #### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
-##### If `git pull` fails due to the conflict with your local changes, type `git stash` to store your code then type `git pull ` again. If you want to retrieve your code back, type `git stash pop`
+##### If `git pull` fails due to the conflict with your local changes, type `git stash` to store your current code in a temporal branch and type `git pull ` again. If you want to retrieve your code back, type `git stash pop`.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
