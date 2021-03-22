@@ -61,10 +61,8 @@
     For example,
 
     ```
-    cast<Instruction>(myVal)->getParent()
+    cast<CallBlockNode>(inode)->getParent()
     ```
-    Note that you should not use an isa<> test followed by a cast<>, for that use the dyn_cast<> operator.
-
 -----
 
 #### SVFUtil::dyn_cast<>()
