@@ -56,7 +56,7 @@
 -----
 
 #### SVFUtil::cast<>()
-- SVF object's "checked cast" operation. Return the argument parameter cast to the specified type.  This casting operator asserts that the type is correct, so it does not return null on failure. It does not allow a null argument (use cast_or_null for that).
+- Casting a pointer or reference to an instance of a specified class. This casting fails and abort the program if the object or reference is not the specified class at runtime.
     
     For example,
 
