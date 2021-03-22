@@ -66,16 +66,16 @@
 -----
 
 #### SVFUtil::dyn_cast<>()
-- The dyn_cast<> operator is a "checking cast" operation. It checks to see if the operand is of the specified type, and if so, returns a pointer to it (this operator does not work with references). If the operand is not of the correct type, a null pointer is returned. Thus, this works very much like the dynamic_cast<> operator in C++, and should be used in the same circumstances. Typically, the dyn_cast<> operator is used in an if statement or some other flow control statement.
+- The dyn_cast<> operator is a "checking cast" operation. It checks to see if the operand is of the specified type, and if so, returns a pointer to it (this operator does not work with references). If the operand is not of the correct type, a null pointer is returned. Thus, this works very much like the dynamic_cast<> operator in C++, and should be used in the same circumstances. 
 
     For example, 
 
     ```
-    if (RetCFGEdge* retEdge = dyn_cast<ICFGEdge>(Val)) {
+    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<ICFGEdge>(Val)) {
     // ...
     }
     ```
-    This form of the if statement effectively combines together a call to isa<> and a call to cast<> into one statement, which is very convenient.
+    This form of the if statement effectively combines isa<> and cast<>, which is more compact.
 
 -----
 
