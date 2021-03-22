@@ -71,7 +71,7 @@
     For example, 
 
     ```
-    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<RetCFGEdge>(Val)) {
+    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<RetCFGEdge>(edge)) {
     // ...
     }
     ```
@@ -84,18 +84,9 @@
     
     For example, 
     
-    Assuming an Instruction `v` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(v)` to navigate the instruction v's location in the source code
+    Assuming an Instruction `val` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(val)` to navigate the instruction v's location in the source code
     
 ----
-
-#### const Instruction* SVFUtil::getCallSite()
-- return LLVM's call instruction
-   
-    For example, 
-    
-    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `SVFUtil::getCallSite() ` to fetch its LLVM call instruction.
-
------
 
 #### bool SVF::SVFUtil::isIRFile(const std::string &filename)
 - return true if a file is a LLVM IR file
@@ -126,7 +117,7 @@
 
     For example, 
     
-    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `CallBlockNode::getCallSite() ` to fetch its LLVM call instruction.
+    Assuming that `CallBlockNode*` `v` is `%call = call i32 (...) @sink()`, you can use `v->getCallSite() ` to fetch its LLVM call instruction.
 
 #### inline const Instruction* RetBlockNode::getCallSite() const
 - return the LLVM call instruction, similar as that of `CallBlockNode`.
