@@ -80,26 +80,25 @@
 -----
 
 #### std::string SVFUtil::getSourceLoc(const Value* val)
-- get source code line number & file name
+- return line number & file name of the original C/CPP source code
     
     For example, 
     
-    Instruction v is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(v)` to navigate the instruction v's location in the source code
+    Assuming an Instruction `v` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(v)` to navigate the instruction v's location in the source code
     
 ----
 
 #### const Instruction* SVFUtil::getCallSite()
-- return callsite ID
+- return LLVM's call instruction
    
     For example, 
     
-    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `SVFUtil::getCallSite() ` to fetch its following callsite.
-
+    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `SVFUtil::getCallSite() ` to fetch its LLVM call instruction.
 
 -----
 
 #### bool SVF::SVFUtil::isIRFile(const std::string &filename)
-- check the file is a LLVM IR file and return bool value.
+- return true if a file is a LLVM IR file
 
 -----
 
@@ -114,43 +113,27 @@
 
 ------
 
-#### ICFGNode::toString
-- print out ICFGNode corresponding details: NodeID , ICFGNode subclass type, llvm instruction and function location
+#### ICFGNode::toString()
+- return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions and its containing function
 
      Output Sample: 
            `NodeID: 15\nIntraBlockNode ID: 15   store i32 1, i32* %a, align 4 \{fun: main\}}`
 
-
 -----
 
 #### inline const Instruction* CallBlockNode::getCallSite() const
-- return LLVM callsite
-
-    Instruction type is llvm instruction callsite number
+- return the LLVM call instruction 
 
     For example, 
     
-    `CallBlockNode` v is `%call = call i32 (...) ` has two instructions call site. So that each of the call site has one unique following callsite ID number which the type is `llvm::Instruction` 
+    `CallBlockNode` v is `%call = call i32 (...) @sink()`, you can use `CallBlockNode::getCallSite() ` to fetch its LLVM call instruction.
 
 #### inline const Instruction* RetBlockNode::getCallSite() const
-- return LLVM callsite
-
-    Instruction type is llvm instruction callsite number
-
-    Same with `CallBlockNode`, when the one basic block function finished, `RetBlockNode` closed this current block and connect to the FunExitBlockNode. The callsite will be exactly same with the beginning of the CallBlockNode's call site for corresponding with the same function label and standing out of others.
+- return the LLVM call instruction, similar as that of `CallBlockNode`.
 
 -----
 
-#### bool SVF::ICFGEdge::isCallCFGEdge()
-- whether it is a Call Edge and return with the bool value 
-#### bool SVF::ICFGEdge::isIntraCFGEdge()
-- whether it is an Intra Edge and return with the bool value 
-#### bool SVF::ICFGEdge::isRetCFGEdge()
-- whether it is a return Edge and return with the bool value 
-#### inline const Instruction* CallCFGEdge::getCallSite
-- return its corresponding CallBlockNode's call edge llvm instruction callsite
-
 #### inline const Instruction* RetCFGEdge::getCallSite
-- return its corresponding RetBlockNode's return edge llvm instruction callsite
+- return its corresponding llvm call instruction 
 
 
