@@ -45,7 +45,7 @@
 ----- 
 
 #### SVF::SVFUtil::isa<>()
-- The isa<> operator works similar to Java's “instanceof” operator. It returns true or false depending on whether a reference or pointer points to an instance of the specified class. 
+- The `isa<>` operator works similar to Java's “instanceof” operator. It returns true or false depending on whether a reference or pointer points to an instance of the specified class. 
 
     For example,
     
@@ -66,7 +66,7 @@
 -----
 
 #### SVFUtil::dyn_cast<>()
-- The dyn_cast<> operator is a "checking cast" operation. It checks to see if the operand is of the specified type, and if so, returns a pointer to it (this operator does not work with references). If the operand is not of the correct type, a null pointer is returned. Thus, this works very much like the dynamic_cast<> operator in C++, and should be used in the same circumstances. 
+- The `dyn_cast<>` operator is a "checking cast" operation. It checks to see if the operand is of the specified type, and if so, returns a pointer to it (this operator does not work with references). If the operand is not of the correct type, a null pointer is returned. Thus, this works very much like the dynamic_cast<> operator in C++, and should be used in the same circumstances. 
 
     For example, 
 
@@ -105,7 +105,7 @@
 #### inline const PAGEdgeList& getPAGEdges() const
 - return this ICFGNode corresponding PAGEdgeList, 
 
-     typedef std::list<const PAGEdge*> PAGEdgeList;
+     `typedef std::list<const PAGEdge*> PAGEdgeList;`
     
      For example, 
 
