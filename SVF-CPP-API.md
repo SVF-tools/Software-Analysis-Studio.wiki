@@ -100,7 +100,7 @@
     
      For example, 
 
-     ICFGNode v `%0 = load i32, i32* %a, align 4` for collecting all it PAGEdges,  `PAGEdgeList paglist = v.getPAGEdges()`
+     Assuming that an `ICFGNode*` `v` `%0 = load i32, i32* %a, align 4` for collecting all it PAGEdges,  `PAGEdgeList paglist = v.getPAGEdges()`
 
 ------
 
