@@ -30,7 +30,7 @@ $tree Assignment-2
 
 
 #### *You will be working on `Assignment-2.cpp` only and there is **NO** need to modify other files under the Assignment-2 folder
-#### *  Some useful [SVF CPP API](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API)
+#### *  Some useful [SVF CPP API](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API) you can refer to.
 ## 3. Debug and visualize ICFG
 Please refer to [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraph#4-visualize-icfg-and-pag)
 
