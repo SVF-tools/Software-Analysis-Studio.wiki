@@ -71,7 +71,7 @@
     For example, 
 
     ```
-    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<ICFGEdge>(Val)) {
+    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<RetCFGEdge>(Val)) {
     // ...
     }
     ```
