@@ -13,48 +13,45 @@
 
 |Members|Meanings|
 |------|------------------------------------------|
-|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the ICFGNode corresponding PAGEdges|
-|[ICFGNode::toString](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#icfgnodetostring)|print out corresponding ICFGNode id, llvm instructions ...|
-|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return LLVM callsite | 
-|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return LLVM callsite |
+|[ICFGNode::toString](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#icfgnodetostring)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
+|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the  PAGEdges residing in this ICFGNode|
+|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return the LLVM callsite | 
+|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return the LLVM callsite |
 
 
 ## [ICFGEdge]()
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF::ICFGEdge::isIntraCFGEdge| whether it is an Intra Edge|
-|SVF::ICFGEdge::isCallCFGEdge| whether it is a Call Edge|
-|SVF::ICFGEdge::isRetCFGEdge | whether it is a return Edge|
-|SVF::CallCFGEdge::getCallSite| return its llvm instruction callsite|
-|SVF::RetCFGEdge::getCallSite| return its llvm instruction callsite|
+|SVF::ICFGEdge::isIntraCFGEdge| return true if it is an intra-procedural edge|
+|SVF::ICFGEdge::isCallCFGEdge| return true if it is a call edge|
+|SVF::ICFGEdge::isRetCFGEdge | return true if it is a return edge|
+|SVF::CallCFGEdge::getCallSite| return its corresponding llvm call instruction|
+|SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
 
 
 ----
 #### SVF::SVFUtil::outs()
-- Output the SVF object while using object's "toString()" method 
+- Output the content of a node on ICFG
 
     For example,
 
-    An `ICFGNode *inode` can be operated by `SVFUtil::outs() << inode << "\n"` to output the `inode` nodeID, its subclass name and instruction value
-    ```
-    ICFGNode *inode;  // subclass object CallBlockNode : %call = call i32 (...) @source(),
-    SVFUtil::outs() << inode << "\n"
    ```
-   Debug-console results:
+    ICFGNode *inode = ...;  // subclass object CallBlockNode : %call = call i32 (...) @source(),
+    SVFUtil::outs() << *inode << "\n"
+    SVFUtil::outs() << inode->toString() << "\n"
    ```
-   IntraBlockNode 21 : %call = call i32 (...) @source()
-   ```
+    The output is ``IntraBlockNode 21 : %call = call i32 (...) @source()`` using one of the following two:
 
 ----- 
 
 #### SVF::SVFUtil::isa<>()
-- The isa<> operator works exactly like the Java “instanceof” operator. It returns true or false depending on whether a reference or pointer points to an instance of the specified class. This can be very useful for constraint checking of various sorts
+- The isa<> operator works similar to Java's “instanceof” operator. It returns true or false depending on whether a reference or pointer points to an instance of the specified class. 
 
     For example,
     
-    `ICFGNode* inode` subclass object is `CallBlockNode` so that we can use `SVFUtil:isa<CallBlockNode>(inode)` to check inode is the `CallBlockNode`. And it will return true if the (inode)parameter to the template is an instance of the template type argument(`CallBlockNode`).  Used like this:
+    `ICFGNode* inode` subclass object is `CallBlockNode` so that we can use the following to check whether inode is of type`CallBlockNode`:
     ```
-    if (llvm::isa<Type>(myVal)) { ... }
+    if (SVFUtil::isa<CallBlockNode>(inode)) { ... }
     ```
 -----
 
