@@ -4,7 +4,7 @@ $tree Assignment-2
 ├── Assignment-2.cpp
 ├── Assignment-2.h
 ├── CMakeLists.txt
-├── Test2.h
+├── Test2.cpp
 └── testcase
     ├── bc
     │   ├── test1.ll
@@ -35,5 +35,5 @@ SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-t
 ## 3. Debug and visualize ICFG
 Visualize ICFG by following [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraph#4-visualize-icfg-and-pag)
 
-We have also provided two test cases `test1.c` and `test2.c` and their corresponding LLVM bc files. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+We have also provided two test cases `testcase/src/test1.c` and `testcase/src/test2.c` and their corresponding LLVM bc files. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
