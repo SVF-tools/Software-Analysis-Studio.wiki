@@ -42,6 +42,7 @@ launch.json in order to run and debug
 #### Step 3: Watch the value of a variable you are interested in. 
 
 
+We have also provided one test case in `Test1.h` and `test2.c`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 
 
