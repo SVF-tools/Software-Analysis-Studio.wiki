@@ -22,9 +22,8 @@ $tree Assignment-3
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
 ## 2. Assignment 3 task
-1. Implement `SolveWorklist` methods of class `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
-2. Finish the uncompleted code fragments in `processAllAddr` in  [`Assignment-3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
-3. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Test3.h)
-4. Submit `Assignment-3.cpp` to canvas
+1. Implement the `SolveWorklist` and `processAllAddr` methods of class `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
+2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Test3.h)
+3. Submit `Assignment-3.cpp` to canvas
 
 #### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
