@@ -27,3 +27,12 @@ $tree Assignment-3
 3. Submit `Assignment-3.cpp` to canvas
 
 #### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
+
+## 3. Debugging and test cases.
+We provided [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-3/testcase). 
+
+You are encouraged to write more test cases by writing your own C programs. Similar to our test cases, a C program you write will need to use `MAYALIAS` or `NOALIAS` methods to indicate the ground truth (oracle) of a correct analysis. Once after executing Andersen's analysis, SVF will automatically check the points-to results from Andersen against the ground truth you provided (via `MAYALIAS` or `NOALIAS`).
+
+
+
+ 
