@@ -1,1 +1,30 @@
-TBA
+## Assignment-4 folder layout
+```
+$tree Assignment-4
+|-- Assignment-4.cpp
+|-- Assignment-4.h
+|-- CMakeLists.txt
+|-- Test4.cpp
+`-- testcase
+    |-- bc
+    |   |-- test1.ll
+    `-- src
+        |-- test1.c
+```
+## 1. Get the latest Assignment-4 code template
+#### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
+
+
+##### If `git pull` fails due to the conflict with your local changes, type `git stash` to store your current code in a temporal branch and type `git pull ` again. If you want to retrieve your code back, type `git stash pop`.
+
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
+
+## 2. Assignment 4 task
+1. Implement the `readSrcSnkFormFile` of class `TaintGraphTraversal` in [`Assignment-4.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
+2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Test4.cpp)
+3. Submit `Assignment-4.cpp` to canvas
+
+#### *You will be working on `Assignment-4.cpp` only and there is **NO** need to modify other files under the Assignment-4 folder
+
+## 3. Debugging and test cases.
+We provided [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-4/testcase). 
