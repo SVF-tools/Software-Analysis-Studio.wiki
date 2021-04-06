@@ -17,6 +17,7 @@
 |[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the  PAGEdges residing in this ICFGNode|
 |[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return the LLVM callsite | 
 |[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return the LLVM callsite |
+|classof | Methods for support type inquiry through isa, cast, and dyn_cast|
 
 
 ## [ICFGEdge]()
