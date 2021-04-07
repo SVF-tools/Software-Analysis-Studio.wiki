@@ -24,6 +24,8 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
 
+We have also provided one test case in `Test1.h` and `test2.c`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+
 ### 2. Debug your code
 
 #### *If there is an assertion or unexpected output, you will need to debug and find bugs.
@@ -42,10 +44,15 @@ launch.json in order to run and debug
 #### Step 3: Watch the value of a variable you are interested in. 
 
 
-We have also provided one test case in `Test1.h` and `test2.c`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 
+-------
 
+#### *Browse more information about C++: free tutorial that runs C++ code in exercises
 
-
+- https://www.learn-cpp.org
+- https://www.w3schools.com/cpp/ 
+- https://www.learncpp.com
+- https://www.programiz.com/cpp-programming 
+- https://www.tutorialspoint.com/cplusplus/
 
