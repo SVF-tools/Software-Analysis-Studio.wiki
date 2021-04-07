@@ -24,7 +24,7 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
 
-We have also provided one test case in `Test1.h` and `test2.c`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+We have also provided one test case in `Test1.h`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 ### 2. Debug your code
 
@@ -48,7 +48,7 @@ We have also provided one test case in `Test1.h` and `test2.c`. You are encourag
 
 -------
 
-#### *Browse more information about C++: free tutorial that runs C++ code in exercises
+#### More information about C++
 
 - https://www.learn-cpp.org
 - https://www.w3schools.com/cpp/ 
