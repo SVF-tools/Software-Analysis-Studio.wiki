@@ -33,14 +33,20 @@
 ## [ConstraintGraph](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsG.h), [ConstraintNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGNode.h) and [ConstraintEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGEdge.h)
 |Members|Meanings|
 |------|------------------------------------------|
-|SVF::ConstraintNode::getAddrInEdges| return all the incoming address constraint edges (AddrCGEdge) of this node|
-|SVF::ConstraintNode::getAddrOutEdges| return all the outgoing address constraint edges (AddrCGEdge) of this node|
-|SVF::ConstraintNode::getStoreInEdges| return all the incoming store constraint edges (StoreCGEdge) of this node|
-|SVF::ConstraintNode::getStoreOutEdges| return all the outgoing store constraint edges (StoreCGEdge) of this node|
-|SVF::ConstraintNode::getLoadInEdges| return all the incoming load constraint edges (LoadCGEdge) of this node|
-|SVF::ConstraintNode::getLoadOutEdges| return all the outgoing load constraint edges (LoadCGEdge) of this node|
-|SVF::ConstraintNode::getDirectInEdges | return all the incoming copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
-|SVF::ConstraintNode::getDirectOutEdges| return all the outgoing copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
+|SVF::ConstraintGraph::getConstraintNode(Node Id)| return the ConstraintNode* based on its identifier|
+|SVF::ConstraintNode::getAddrInEdges()| return all the incoming address constraint edges (AddrCGEdge) of this node|
+|SVF::ConstraintNode::getAddrOutEdges()| return all the outgoing address constraint edges (AddrCGEdge) of this node|
+|SVF::ConstraintNode::getStoreInEdges()| return all the incoming store constraint edges (StoreCGEdge) of this node|
+|SVF::ConstraintNode::getStoreOutEdges()| return all the outgoing store constraint edges (StoreCGEdge) of this node|
+|SVF::ConstraintNode::getLoadInEdges()| return all the incoming load constraint edges (LoadCGEdge) of this node|
+|SVF::ConstraintNode::getLoadOutEdges()| return all the outgoing load constraint edges (LoadCGEdge) of this node|
+|SVF::ConstraintNode::getDirectInEdges() | return all the incoming copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
+|SVF::ConstraintNode::getDirectOutEdges()| return all the outgoing copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
+|SVF::ConstraintEdge::getSrcID()| return all the source node id of this edge|
+|SVF::ConstraintEdge::getDstID()| return all the target node id of this edge|
+|SVF::ConstraintEdge::getSrcNode()| return all the source node of this edge|
+|SVF::ConstraintEdge::getDstNode()| return all the target node of this edge|
+
 
 
 ## [Points-to set operations]() 
