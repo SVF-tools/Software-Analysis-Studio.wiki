@@ -66,6 +66,8 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
 |SVF::ConstraintEdge::getDstID()| return all the target node id of this edge|
 |SVF::ConstraintEdge::getSrcNode()| return all the source node of this edge|
 |SVF::ConstraintEdge::getDstNode()| return all the target node of this edge|
+|SVF::AndersenPTA::addCopyEdge(NodeID src, NodeID dst)| add a copy constraint edge (CopyCGEdge) from a source to a target node; return true if added successfully|
+|SVF::ConstraintGraph::addCopyCGEdge(NodeID src, NodeID dst)| add a copy constraint edge (CopyCGEdge) from a source to a target node; return true if added successfully|
 
 
 ----
