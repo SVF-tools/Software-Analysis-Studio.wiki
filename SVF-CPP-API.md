@@ -9,7 +9,7 @@
 |[SVF::CallBlockNode::isCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#inline-const-instruction-callblocknodegetcallsite-const) |return true if an LLVM instruction is a call instruction |
 |[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#bool-svfsvfutilisirfileconst-stdstring-filename) |return true if the file is a LLVM IR file|
 
-## [ICFGNode]()
+## [ICFGNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGNode.h)
 
 |Members|Meanings|
 |------|------------------------------------------|
@@ -20,7 +20,7 @@
 |classof | Methods for support type inquiry through isa, cast, and dyn_cast|
 
 
-## [ICFGEdge]()
+## [ICFGEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGEdge.h)
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF::ICFGEdge::isIntraCFGEdge| return true if it is an intra-procedural edge|
@@ -30,10 +30,23 @@
 |SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
 
 
+## [ConstraintGraph](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsG.h), [ConstraintNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGNode.h) and [ConstraintEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGEdge.h)
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::ConstraintNode::getAddrInEdges| return all the incoming address constraint edges (AddrCGEdge) of this node|
+|SVF::ConstraintNode::getAddrOutEdges| return all the outgoing address constraint edges (AddrCGEdge) of this node|
+|SVF::ConstraintNode::getStoreInEdges| return all the incoming store constraint edges (StoreCGEdge) of this node|
+|SVF::ConstraintNode::getStoreOutEdges| return all the outgoing store constraint edges (StoreCGEdge) of this node|
+|SVF::ConstraintNode::getLoadInEdges| return all the incoming load constraint edges (LoadCGEdge) of this node|
+|SVF::ConstraintNode::getLoadOutEdges| return all the outgoing load constraint edges (LoadCGEdge) of this node|
+|SVF::ConstraintNode::getDirectInEdges | return all the incoming copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
+|SVF::ConstraintNode::getDirectOutEdges| return all the outgoing copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
+
+
 ## [Points-to set operations]() 
 The following operations can be used for every pointer analysis implementation (e.g., AndersenPTA)
 
-A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing object identifiers that `ptr` points to.
+A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing objects that `ptr` points to. Note that both the `ptr` and the objects are referred to as identifiers (`NodeID` type)
 
 |Members|Meanings|
 |------|------------------------------------------|
