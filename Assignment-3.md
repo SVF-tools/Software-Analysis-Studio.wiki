@@ -29,7 +29,7 @@ $tree Assignment-3
 #### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
 
 ## 3. Debugging and test cases.
-Please follow [SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#points-to-set-operations) to manipulate points-to sets (e.g., union/add operations) in your Andersen's analysis implementation. Retrieving the attributes of classes [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in SVF. 
+Please follow SVF APIs including [worlist operations](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#worklist-operations),  [points-to sets operations](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#points-to-set-operations) (e.g., union/add operations), retrieving the attributes of [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in your Andersen's analysis implementation. 
 
 We provided [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-3/testcase). 
 
