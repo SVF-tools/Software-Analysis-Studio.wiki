@@ -37,6 +37,19 @@
 |SVF::AndersenBase::popFromWorklist()| return a node identifier from the worklist and remove it from the worklist|
 |SVF::AndersenBase::pushIntoWorklist(NodeID id) | push/add a node into worklist|
 
+
+## [Points-to set operations]() 
+The following operations can be used for every pointer analysis implementation (e.g., AndersenPTA)
+
+A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing objects that `ptr` points to. Note that both the `ptr` and the objects are referred to as identifiers (`NodeID` type)
+
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::BVDataPTAImpl::addPts(NodeID ptr, NodeID obj)| add `obj` into the points-to set of `ptr`|
+|SVF::BVDataPTAImpl::unionPts(NodeID ptr1, NodeID ptr2)| union the points-to set of `ptr2` into that of `ptr1`|
+|SVF::BVDataPTAImpl::getPts(NodeID ptr) | return the points-to set of `ptr`|
+
+
 ## [ConstraintGraph](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsG.h), [ConstraintNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGNode.h) and [ConstraintEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGEdge.h)
 |Members|Meanings|
 |------|------------------------------------------|
@@ -53,20 +66,6 @@
 |SVF::ConstraintEdge::getDstID()| return all the target node id of this edge|
 |SVF::ConstraintEdge::getSrcNode()| return all the source node of this edge|
 |SVF::ConstraintEdge::getDstNode()| return all the target node of this edge|
-
-
-## [Points-to set operations]() 
-The following operations can be used for every pointer analysis implementation (e.g., AndersenPTA)
-
-A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing objects that `ptr` points to. Note that both the `ptr` and the objects are referred to as identifiers (`NodeID` type)
-
-|Members|Meanings|
-|------|------------------------------------------|
-|SVF::BVDataPTAImpl::addPts(NodeID ptr, NodeID obj)| add `obj` into the points-to set of `ptr`|
-|SVF::BVDataPTAImpl::unionPts(NodeID ptr1, NodeID ptr2)| union the points-to set of `ptr2` into that of `ptr1`|
-|SVF::BVDataPTAImpl::getPts(NodeID ptr) | return the points-to set of `ptr`|
-
-
 
 
 ----
