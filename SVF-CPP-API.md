@@ -30,6 +30,13 @@
 |SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
 
 
+## [Worklist operations]()
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::AndersenBase::isWorklistEmpty()| return true if the worklist is empty|
+|SVF::AndersenBase::popFromWorklist()| return a node identifier from the worklist and remove it from the worklist|
+|SVF::AndersenBase::pushIntoWorklist(NodeID id) | push/add a node into worklist|
+
 ## [ConstraintGraph](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsG.h), [ConstraintNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGNode.h) and [ConstraintEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGEdge.h)
 |Members|Meanings|
 |------|------------------------------------------|
@@ -46,7 +53,6 @@
 |SVF::ConstraintEdge::getDstID()| return all the target node id of this edge|
 |SVF::ConstraintEdge::getSrcNode()| return all the source node of this edge|
 |SVF::ConstraintEdge::getDstNode()| return all the target node of this edge|
-
 
 
 ## [Points-to set operations]() 
