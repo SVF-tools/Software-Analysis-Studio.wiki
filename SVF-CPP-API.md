@@ -30,6 +30,20 @@
 |SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
 
 
+## [Points-to set operations]() 
+The following operations can be used for every pointer analysis implementation (e.g., AndersenPTA)
+
+A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing object identifiers that `ptr` points to.
+
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::BVDataPTAImpl::addPts(NodeID ptr, NodeID obj)| add `obj` into the points-to set of `ptr`|
+|SVF::BVDataPTAImpl::unionPts(NodeID ptr1, NodeID ptr2)| union the points-to set of `ptr2` into that of `ptr1`|
+|SVF::BVDataPTAImpl::getPts(NodeID ptr) | return the points-to set of `ptr`|
+
+
+
+
 ----
 #### SVF::SVFUtil::outs()
 - Output the content of a node on ICFG
