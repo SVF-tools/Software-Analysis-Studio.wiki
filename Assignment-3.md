@@ -31,7 +31,7 @@ $tree Assignment-3
 ## 3. Debugging and test cases.
 Please follow SVF APIs including [worklist operations](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#worklist-operations),  [points-to sets operations](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#points-to-set-operations) (e.g., union/add operations), retrieving the attributes of [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in your Andersen's analysis implementation. 
 
-We provided [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-3/testcase). 
+We provide [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-3/testcase). 
 
 You are encouraged to write more test cases by writing your own C programs. Similar to our test cases, a C program you write will need to use `MAYALIAS` or `NOALIAS` methods to indicate the ground truth or oracle of a correct analysis (see [here](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/testcase/src/CI-local.c#L6)). Once after executing Andersen's analysis, SVF will automatically check the points-to results from Andersen against the ground truth you provided (via `MAYALIAS` or `NOALIAS`).
 
