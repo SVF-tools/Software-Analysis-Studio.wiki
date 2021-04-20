@@ -112,7 +112,7 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
     For example, 
 
     ```
-    if (RetCFGEdge* retEdge = SVFUtil::dyn_cast<RetCFGEdge>(edge)) {
+    if (CallBlockNode* callNode = SVFUtil::dyn_cast<CallBlockNode>(inode)) {
     // ...
     }
     ```
