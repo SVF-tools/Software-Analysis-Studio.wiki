@@ -102,7 +102,7 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
     For example,
 
     ```
-    cast<CallBlockNode>(inode)->getParent()
+    SVFUtil::cast<CallBlockNode>(inode)->getParent()
     ```
 -----
 
@@ -116,10 +116,10 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
     // ...
     }
     ```
-    This form of `dyn_cast<>` is an effective combination of isa<> and cast<> as below:
+    This form of `dyn_cast<>` is an effective combination of `isa<>` and `cast<>` as below:
     ```
     if (SVFUtil::isa<CallBlockNode>(inode)) { 
-         CallBlockNode* callNode =  cast<CallBlockNode>(inode);
+         CallBlockNode* callNode =  SVFUtil::cast<CallBlockNode>(inode);
     }
     ```
 -----
