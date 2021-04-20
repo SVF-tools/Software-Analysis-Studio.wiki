@@ -116,8 +116,12 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
     // ...
     }
     ```
-    This form of the if statement effectively combines isa<> and cast<>, which is more compact.
-
+    This form of `dyn_cast<>` is an effective combination of isa<> and cast<> as below:
+    ```
+    if (SVFUtil::isa<CallBlockNode>(inode)) { 
+         CallBlockNode* callNode =  cast<CallBlockNode>(inode);
+    }
+    ```
 -----
 
 #### std::string SVFUtil::getSourceLoc(const Value* val)
