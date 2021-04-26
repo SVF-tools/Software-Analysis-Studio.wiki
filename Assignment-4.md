@@ -32,3 +32,4 @@ SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-t
 ## 3. Debugging and test cases.
 We provided [two test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/SVF-Teaching/tree/main/Assignment-4/testcase).
 
+Make sure you previously implemented [Assignment-2.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp) and [Assignment-3.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp) are in place. Class `TaintGraphTraversal` is a child class of `ICFGTraversal` and will use the [DFS](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Assignment-4.cpp#L88) method implemented in Assignment 2 for control-flow traversal. Andersen's analysis implemented in Assignment 3 will also be used for [checking aliases](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Assignment-4.cpp#L87) between two pointers. 
