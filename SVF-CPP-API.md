@@ -54,6 +54,7 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF::ConstraintGraph::getConstraintNode(Node Id)| return the ConstraintNode* based on its identifier|
+|SVF::ConstraintGraph::hasEdge(ConstraintNode* src, ConstraintNode* dst, ConstraintEdge::ConstraintEdgeK kind)| return true if the edge exists on the constraint graph, e.g., `hasEdge(src,dst,ConstraintEdge::Copy)`|
 |SVF::ConstraintNode::getAddrInEdges()| return all the incoming address constraint edges (AddrCGEdge) of this node|
 |SVF::ConstraintNode::getAddrOutEdges()| return all the outgoing address constraint edges (AddrCGEdge) of this node|
 |SVF::ConstraintNode::getStoreInEdges()| return all the incoming store constraint edges (StoreCGEdge) of this node|
