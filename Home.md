@@ -9,7 +9,7 @@
 |4|[Graph Representation of Code](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Graph.pdf)| [CodeGraphs](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraphs)| |
 |5| [Control Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Control-Data-Dependence.pdf) | [SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API)|[Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)|
 |6| [Data Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Data-Dependence.pdf)|[SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API) |[Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)|
-|7| Information Flow Tracking| |[Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)|
+|7| [Information Flow Tracking](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/SVF_Teaching-Taint-analysis.pdf)| |[Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)|
 |8| ..| ||
 
 
