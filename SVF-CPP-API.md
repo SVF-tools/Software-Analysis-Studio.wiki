@@ -17,7 +17,9 @@
 |[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the  PAGEdges residing in this ICFGNode|
 |[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return the LLVM callsite | 
 |[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return the LLVM callsite |
-|classof | Methods for support type inquiry through isa, cast, and dyn_cast|
+|[SVF::CallBlockNode::getRetBlockNode](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Given a CallBlockNode, return its corresponding RetBlockNode |
+|[SVF::RetBlockNode::getActualRet](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Get the PAGNode (return variable variable) of this RetBlockNode |
+|[SVF::CallBlockNode::getActualParms](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Get all the actual parameters of this CallBlockNode |
 
 
 ## [ICFGEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGEdge.h)
@@ -48,6 +50,12 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
 |SVF::BVDataPTAImpl::addPts(NodeID ptr, NodeID obj)| add `obj` into the points-to set of `ptr`; return true if the points-to set of `ptr` is changed|
 |SVF::BVDataPTAImpl::unionPts(NodeID ptr1, NodeID ptr2)| union the points-to set of `ptr2` into that of `ptr1`; return true if the points-to set of `ptr1` is changed after the union|
 |SVF::BVDataPTAImpl::getPts(NodeID ptr) | return the points-to set of `ptr`|
+
+## [Alias Relations]() 
+Two pointers (PAGNodes) are aliases if their points-to sets share common object(s) determined by points-to analysis (e.g., AndersenPTA)
+|Members|Meanings|
+|------|------------------------------------------|
+|SVF::BVDataPTAImpl::alias(NodeID ptr1, NodeID ptr2)| Return true if the two pointers `ptr1` and `ptr2` are aliases|
 
 
 ## [ConstraintGraph](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsG.h), [ConstraintNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGNode.h) and [ConstraintEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ConsGEdge.h)
