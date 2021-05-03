@@ -13,13 +13,13 @@
 
 |Members|Meanings|
 |------|------------------------------------------|
-|[ICFGNode::toString](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#icfgnodetostring)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
-|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-pagedgelist-getpagedges-const)|return the  PAGEdges residing in this ICFGNode|
-|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-callblocknodegetcallsite-const) | return the LLVM callsite | 
-|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| return the LLVM callsite |
-|[SVF::CallBlockNode::getRetBlockNode](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Given a CallBlockNode, return its corresponding RetBlockNode |
-|[SVF::RetBlockNode::getActualRet](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Get the PAGNode (return variable variable) of this RetBlockNode |
-|[SVF::CallBlockNode::getActualParms](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-C-API#inline-const-instruction-retblocknodegetcallsite-const)| Get all the actual parameters of this CallBlockNode |
+|[ICFGNode::toString](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L127)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
+|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L121)|return the  PAGEdges residing in this ICFGNode|
+|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L381) | return the LLVM callsite | 
+|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L475)| return the LLVM callsite |
+|[SVF::CallBlockNode::getRetBlockNode](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L387)| Given a CallBlockNode, return its corresponding RetBlockNode |
+|[SVF::RetBlockNode::getActualRet](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L485)| Get the PAGNode (return variable variable) of this RetBlockNode |
+|[SVF::CallBlockNode::getActualParms](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L418)| Get all the actual parameters of this CallBlockNode |
 
 
 ## [ICFGEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGEdge.h)
