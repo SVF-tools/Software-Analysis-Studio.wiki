@@ -1,13 +1,13 @@
 ## [SVFUtil](https://github.com/SVF-tools/SVF/tree/master/include/Util)
 |Members|Meanings|
 |------|------------------------------------------|
-|[SVF::SVFUtil::outs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilouts)|output stream similar to std::outs|
-|[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfsvfutilisa) |instance of a class |
-|[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutilcast)| casting from a parent class to a child class |
-|[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#svfutildyn_cast)| dynamic casting from a parent class to a child class, return null if not successful |
-|[SVF::SVFUtil::getSourceLoc](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#stdstring-svfutilgetsourcelocconst-value-val)| give an LLVM value and return the source code line number & file name of a C/CPP file|
-|[SVF::CallBlockNode::isCallSite](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#inline-const-instruction-callblocknodegetcallsite-const) |return true if an LLVM instruction is a call instruction |
-|[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF::Util#bool-svfsvfutilisirfileconst-stdstring-filename) |return true if the file is a LLVM IR file|
+|[SVF::SVFUtil::outs](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFUtil.h#L47)|output stream similar to std::outs|
+|[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L184) |instance of a class |
+|[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L294)| casting from a parent class to a child class |
+|[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L339)| dynamic casting from a parent class to a child class, return null if not successful |
+|[SVF::SVFUtil::getSourceLoc](https://github.com/SVF-tools/SVF/blob/master/lib/Util/SVFUtil.cpp#L259)| give an LLVM value and return the source code line number & file name of a C/CPP file|
+|[SVF::CallBlockNode::isCallSite](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFUtil.h#L157) |return true if an LLVM instruction is a call instruction |
+|[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF/blob/master/include/SVF-FE/LLVMUtil.h#L622) |return true if the file is a LLVM IR file|
 
 ## [ICFGNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGNode.h)
 
