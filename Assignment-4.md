@@ -34,9 +34,9 @@ We provided [two test cases with their corresponding LLVM bc files](https://gith
 
 Make sure you previously implemented [Assignment-2.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp) and [Assignment-3.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp) are in place. Class `TaintGraphTraversal` is a child class of `ICFGTraversal` and will use the [DFS](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Assignment-4.cpp#L88) method implemented in Assignment 2 for control-flow traversal. Andersen's analysis implemented in Assignment 3 will also be used for [checking aliases](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Assignment-4.cpp#L87) between two pointers. 
 
-* `readSrcSnkFromFile`: general C++ file reading [link1](https://www.tutorialspoint.com/cplusplus/cpp\_files\_streams.htm), 
+* `readSrcSnkFromFile`: general C++ file reading [link1](https://www.tutorialspoint.com/cplusplus/cpp\_files\_streams.htm),
     [link2](https://www.cplusplus.com/doc/tutorial/files/),
-    [link3](https://linuxhint.com/cplusplus_read_write/),
+    [link3](https://linuxhint.com/cplusplus_read_write/) or
     [link4](https://opensource.com/article/21/3/ccc-input-output).
 * `printICFGPath` : similar to `printICFGPath` in Assignments 2 and 3.
-* `aliasCheck`: please follow the SVF APIs [here](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API/_edit#icfgnode)
+* `aliasCheck`: please follow the SVF APIs [link1](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API/_edit#icfgnode) and [link2](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#alias-relations)
