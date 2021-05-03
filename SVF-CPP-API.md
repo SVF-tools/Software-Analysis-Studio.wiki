@@ -43,7 +43,7 @@
 ## [Points-to set operations]() 
 The following operations can be used for every pointer analysis implementation (e.g., AndersenPTA)
 
-A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L64), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing objects that `ptr` points to. Note that both the `ptr` and the objects are referred to as identifiers (`NodeID` type)
+A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFBasicTypes.h#L88), denoted as `pts(ptr)`, in SVF is a mapping from pointer `ptr` to a set containing objects that `ptr` points to. Note that both the `ptr` and the objects are referred to as identifiers (`NodeID` type)
 
 |Members|Meanings|
 |------|------------------------------------------|
