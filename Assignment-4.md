@@ -39,4 +39,4 @@ Make sure you previously implemented [Assignment-2.cpp](https://github.com/SVF-t
     [link3](https://linuxhint.com/cplusplus_read_write/) or
     [link4](https://opensource.com/article/21/3/ccc-input-output).
 * `printICFGPath` : similar to `printICFGPath` in Assignments 2 and 3.
-* `aliasCheck`: please follow the SVF APIs [link1](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API/_edit#icfgnode), [link2](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#alias-relations), and [link3](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-Cpp-API#svfutil)
+* `aliasCheck`: please follow the SVF APIs [link1](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#icfgnode), [link2](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#alias-relations), and [link3](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-Cpp-API#svfutil)
