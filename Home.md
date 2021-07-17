@@ -3,13 +3,13 @@
 |#|Slides|Exercise/Reading|Assignment|
 |-|------|------------------------------------------|--------|
 |0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| |
-|1|[Introduction to Software Analysis](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%201%20Introduction%20to%20Software%20Analysis.pdf)|  | |
-|2|[C++ Programming Practice and Graph Algorithms](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%202%20Introduction%20to%20C%2B%2B%20Programming.pdf)| |[Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)| |
-|3|[LLVM Compiler and Intermediate Representation](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%204%20LLVM%20Compiler%20and%20Its%20Intermediate%20Representation.pdf)| | |
-|4|[Graph Representation of Code](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%204%20Graph%20Representation%20of%20Code.pdf)| [CodeGraphs](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraphs)| |
-|5| [Control Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%205%20Control-%20and%20Data-Dependence.pdf) | [SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API)|[Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)|
-|6| [Data Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%207%20Data-Dependence.pdf)|[SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API) |[Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)|
-|7| [Information Flow Tracking](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Week%2010%20Information%20Flow%20Tracking.pdf)| |[Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)|
+|1|[Introduction to Software Analysis](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Introduction%20to%20Software%20Analysis.pdf)|  | |
+|2|[C++ Programming Practice and Graph Algorithms](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Introduction%20to%20C%2B%2B%20Programming.pdf)| |[Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)| |
+|3|[LLVM Compiler and Intermediate Representation](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/LLVM%20Compiler%20and%20Its%20Intermediate%20Representation.pdf)| | |
+|4|[Graph Representation of Code](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Graph%20Representation%20of%20Code.pdf)| [CodeGraphs](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraphs)| |
+|5| [Control Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Control-%20and%20Data-Dependence.pdf) | [SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API)|[Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)|
+|6| [Data Dependence](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Data-Dependence.pdf)|[SVF APIs](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API) |[Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)|
+|7| [Information Flow Tracking](https://github.com/SVF-tools/SVF-Teaching/blob/slides/slides/Information%20Flow%20Tracking.pdf)| |[Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)|
 |8| ..| ||
 
 
