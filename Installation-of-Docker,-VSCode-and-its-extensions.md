@@ -28,16 +28,12 @@
 
 #### Step2: Create and run a container of the image: 
 
-- Mac & Linux: `docker run -it svftools/svf-teaching:latest /bin/bash`
-
-- Windows: `docker run -it svftools/svf-teaching:latest `
-
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=400px]]
-
-#### You can also use `-itd` option to run the docker container in background process alternatively
 - Mac & Linux: `docker run -itd svftools/svf-teaching:latest /bin/bash`
 
 - Windows: `docker run -itd svftools/svf-teaching:latest `
+
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=400px]]
+
 
 #### For further reading and using Docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
