@@ -116,7 +116,7 @@ $ make
 
 Congratulations! All built.
 
-5 - Running and debugging your assignments
+## 5 - Running and debugging your assignments
 
 If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the code graph program. To run the hello world program for example, you can
 ```
