@@ -4,7 +4,7 @@
      - *If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
      - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
-
+- If you are using M1-chip machine and need debug/step-in your machine, please refer to [M1-chip](https://github.com/SVF-tools/SVF-Teaching/wiki/Supplements-for-students-who-use-M1-chip) then follow this wiki later.
 # 1. Working with VSCode in Docker containers
 
 ### 1.1 Install extensions in VSCode
