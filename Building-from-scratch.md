@@ -68,6 +68,10 @@ Finally, move back a level.
 $ cd ..
 ```
 
+(Optional.) Delete sources to save disk space. We've built what we need from them.
+```
+rm -r llvm.tar.xz llvm-12.0.0.src
+```
 
 ## 3 - Build SVF
 
