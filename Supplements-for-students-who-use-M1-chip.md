@@ -15,9 +15,9 @@
 [[https://github.com/charles32110/svfpic/blob/main/createInstance.png|width=400px]]
 ----
 #### 3.Config Server
-- select Sydney server location
-- CPU series
-- select Memory (The more memory you deployed, the more money you will pay, but it run faster)
+- Choose a Sydney server location
+- Choose the **E2** CPU series
+- Choose memory capacity under machine type (the more memory you deploy, the more money you will pay from your trial amount, but it will run faster)
 
 [[https://github.com/charles32110/svfpic/blob/main/configVM.png|width=400px]]
 
