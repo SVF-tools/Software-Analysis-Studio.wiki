@@ -63,5 +63,9 @@
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new.png|width=400px]]
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new2.png|width=400px]] 
+[[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new2.png|width=400px]]
+
+## 2.1 Switching programs
+
+When working on different assignments, change the `"program"` field in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) (line 9). Values can be `assign-1` for Assignment 1, `assign-2` for Assignment 2, `assign-3` for Assignment 3, `assign-4` for Assignment 4, and `hello` for the hello world program.
 
