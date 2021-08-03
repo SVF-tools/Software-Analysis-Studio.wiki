@@ -46,7 +46,7 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/M1host.png|width=400px]]
 
-- double click the folder icon and enter the passwd you have set
+- double click the folder icon and enter the password you have set
 
 [[https://github.com/charles32110/svfpic/blob/main/M1login.png|width=400px]]
 ----
