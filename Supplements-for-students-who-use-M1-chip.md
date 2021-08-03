@@ -21,7 +21,7 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/configVM.png|width=400px]]
 
-- select ubuntuOS 18.04 and more than 10GB disk volume
+- Select UbuntuOS 18.04 and at least 10GB disk volume
 
 [[https://github.com/charles32110/svfpic/blob/main/selectUbuntu.png|width=800px]]
 ----
