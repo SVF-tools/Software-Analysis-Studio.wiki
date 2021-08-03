@@ -4,7 +4,7 @@
     - Follow the instructions below to debug your assignments.
 
 
-## Deploy GCP start from here
+## Deploy GCP
 
 #### 1.Register in [GCP](https://cloud.google.com/) and open the GCP console
 [[https://github.com/charles32110/svfpic/blob/main/M1goConsole.png|width=400px]]
