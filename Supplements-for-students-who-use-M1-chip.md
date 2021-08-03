@@ -17,7 +17,7 @@
 #### 3.Config Server
 - Choose a Sydney server location
 - Choose the **E2** CPU series
-- Choose memory capacity under machine type (the more memory you deploy, the more money you will pay from your trial amount, but it will run faster)
+- Choose memory capacity under machine type (the more memory you deploy, the more money you will pay from your trial amount)
 
 [[https://github.com/charles32110/svfpic/blob/main/configVM.png|width=400px]]
 
@@ -25,24 +25,30 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/selectUbuntu.png|width=800px]]
 ----
-#### 4.Online ssh link
-- Select **open in browser window** and remember the external IP
+#### 4.Config in browser
+- Select **open in browser window** and remember the external IP which will be used in step 6
 
 [[https://github.com/charles32110/svfpic/blob/main/sshIP.png|width=400px]]
 ----
 #### 5.Set the remote login permission
 
 [[https://github.com/charles32110/svfpic/blob/main/onlineConfig.png|width=400px]]
-- login to root ```sudo -i```
-- change passwd and input twice ```passwd```
-- config remote login
+- Login to root ```sudo -i```
+- Change passwd and input twice ```passwd```
+- Config remote login
 
    ```sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/g' /etc/ssh/sshd_config```
 
    ```sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/g' /etc/ssh/sshd_config```
 ----
 #### 6.Open the local VSCode
-- select remote-ssh you have installed and config it with your external IP in GCP 
+- Install Remote - SSH & Remote - SSH:editing
+
+[[https://github.com/charles32110/svfpic/blob/main/M1RemoteSSH.png|width=400px]]
+
+[[https://github.com/charles32110/svfpic/blob/main/M1RemoteSSH-edit.png|width=400px]]
+
+- Select remote-ssh you have installed and config it with your external IP in GCP 
 
 [[https://github.com/charles32110/svfpic/blob/main/M1host.png|width=400px]]
 
