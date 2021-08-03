@@ -46,8 +46,8 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/M1host.png|width=400px]]
 
-- double click the folder icon and enter the password you have set
+- Double click the folder icon and enter the password you have set
 
 [[https://github.com/charles32110/svfpic/blob/main/M1login.png|width=400px]]
 ----
-#### *Now you have all set with the GCP virtual machine, then you can follow the [Configure IDE](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions) in the same way to debug.
+#### *Now you should be all set with the GCP virtual machine, then you can follow the [Configure IDE](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions) in the same way to debug.
