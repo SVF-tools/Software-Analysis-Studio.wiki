@@ -26,7 +26,7 @@
 [[https://github.com/charles32110/svfpic/blob/main/selectUbuntu.png|width=800px]]
 ----
 #### 4.Online ssh link
-- select open in browser window and remember the external IP
+- Select **open in browser window** and remember the external IP
 
 [[https://github.com/charles32110/svfpic/blob/main/sshIP.png|width=400px]]
 ----
