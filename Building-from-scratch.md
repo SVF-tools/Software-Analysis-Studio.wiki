@@ -22,7 +22,7 @@ $ brew install cmake
 $ port install cmake
 ```
 
-If you run into an error around permissions, prefix the command with `sudo`, e.g. `sudo apt-get install cmake`.
+If you run into an error about permissions, prefix the command with `sudo`, e.g. `sudo apt-get install cmake`.
 
 Alternatively, install CMake according to the [CMake website](https://cmake.org/install/).
 
