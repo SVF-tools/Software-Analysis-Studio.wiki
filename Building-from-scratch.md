@@ -1,4 +1,4 @@
-These are instructions for building LLVM, SVF, and the assignments (SVF-Teaching) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker or VSCode (M1 Macs currently do).
+These are instructions for building LLVM, SVF, and the assignments (SVF-Teaching) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker, the image, or VSCode (M1 Macs currently do).
 
 ## 0 - Pre-requisites
 
