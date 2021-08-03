@@ -63,7 +63,7 @@ Save the full path to our LLVM build in a variable (which will be used to build 
 $ export LLVM_DIR=$(pwd)
 ```
 
-Finally, move back a level.
+Finally, move up a level.
 ```
 $ cd ..
 ```
@@ -91,7 +91,7 @@ Save the full path to our SVF build in a variable (which will be used to build S
 $ export SVF_DIR=$(pwd)
 ```
 
-Finally, move back a level.
+Finally, move up a level.
 ```
 $ cd ..
 ```
