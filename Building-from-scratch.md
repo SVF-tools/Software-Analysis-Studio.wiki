@@ -36,7 +36,7 @@ $ cd ses1b
 
 ## 2 - Build LLVM
 
-Retrieve LLVM sources and extract them.
+Retrieve the LLVM sources and extract them.
 ```
 $ curl -L https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/llvm-12.0.0.src.tar.xz > llvm.tar.xz
 $ tar -xvf llvm.tar.xz
@@ -68,14 +68,14 @@ Finally, move up a level.
 $ cd ..
 ```
 
-(Optional.) Delete sources to save disk space. We've built what we need from them.
+(Optional.) Delete the sources to save disk space. We've built what we need from them.
 ```
 rm -r llvm.tar.xz llvm-12.0.0.src
 ```
 
 ## 3 - Build SVF
 
-Grab SVF sources.
+Grab the SVF sources.
 ```
 $ git clone https://github.com/SVF-Tools/SVF.git
 $ cd SVF
@@ -98,7 +98,7 @@ $ cd ..
 
 ## 4 - Build SVF-Teaching
 
-Grab SVF-Teaching sources.
+Grab the SVF-Teaching sources.
 ```
 $ git clone https://github.com/SVF-tools/SVF-Teaching
 $ cd SVF-Teaching
