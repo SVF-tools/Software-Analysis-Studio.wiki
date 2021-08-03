@@ -1,7 +1,7 @@
-## *Notice: Cannot debug/step-in program with M1 chip. 
+## Problem: debugging with the M1 chip does not work 
 - The solution is to use [Google Computer Platform (GCP)](https://cloud.google.com/)
     - Students can freely register and gain $300 credit for the first time.
-    - Follow the instructions below to debug in SVF-teaching program
+    - Follow the instructions below to debug your assignments.
 
 
 ## Deploy GCP start from here
