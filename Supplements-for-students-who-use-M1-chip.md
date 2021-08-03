@@ -1,7 +1,5 @@
 ## *Notice: Cannot debug/step-in program with M1 chip. 
-- Some students report us some issues when deploying docker container of SVF-teaching materials in M1-chip machine. We are here to tell you that currently docker is still now in progress to solve these problems. 
-- You can still ```cmake ../ && make``` to compile it and then run it in ```cmd``` with each executable program e.g. ```./bin/hello```
-- The second solution is to use [Google Computer Platform (GCP)](https://cloud.google.com/)
+- The solution is to use [Google Computer Platform (GCP)](https://cloud.google.com/)
     - Students can freely register and gain $300 credit for the first time.
     - Follow the instructions below to debug in SVF-teaching program
 
