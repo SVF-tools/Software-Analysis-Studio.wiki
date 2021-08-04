@@ -2,7 +2,7 @@ These are instructions for building LLVM, SVF, and the assignments (SVF-Teaching
 
 ## 0 - Pre-requisites
 
-These instructions are for UNIX-y systems like Linux or macOS.
+These instructions are for UNIX-y systems like Linux or macOS. Windows Subsystem for Linux might do as well.
 
 ## 1 - Install CMake
 
