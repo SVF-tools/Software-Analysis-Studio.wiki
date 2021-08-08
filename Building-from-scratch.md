@@ -70,7 +70,7 @@ $ cd ..
 
 (Optional.) Delete the sources to save disk space. We've built what we need from them.
 ```
-rm -r llvm.tar.xz llvm-12.0.0.src
+rm -r llvm.tar.xz
 ```
 
 ## 3 - Build SVF
