@@ -26,7 +26,7 @@ If you run into an error about permissions, prefix the command with `sudo`, e.g.
 
 Alternatively, install CMake according to the [CMake website](https://cmake.org/install/) (make sure to update your `PATH` to include `cmake`).
 
-## 1 - Create a fresh directory
+## 2 - Create a fresh directory
 
 We will do everything in this directory.
 ```
@@ -34,7 +34,7 @@ $ mkdir ses1b
 $ cd ses1b
 ```
 
-## 2 - Build LLVM
+## 3 - Build LLVM
 
 Retrieve the LLVM sources and extract them.
 ```
@@ -73,7 +73,7 @@ $ cd ..
 rm -r llvm.tar.xz
 ```
 
-## 3 - Build SVF
+## 4 - Build SVF
 
 Grab the SVF sources.
 ```
@@ -96,7 +96,7 @@ Finally, move up a level.
 $ cd ..
 ```
 
-## 4 - Build SVF-Teaching
+## 5 - Build SVF-Teaching
 
 Grab the SVF-Teaching sources.
 ```
@@ -116,7 +116,7 @@ $ make
 
 Congratulations! All built.
 
-## 5 - Running and debugging your assignments
+## 6 - Running and debugging your assignments
 
 If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the code graph program. To run the hello world program for example, you can
 ```
