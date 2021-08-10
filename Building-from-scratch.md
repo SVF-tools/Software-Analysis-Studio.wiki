@@ -24,7 +24,7 @@ $ port install cmake
 
 If you run into an error about permissions, prefix the command with `sudo`, e.g. `sudo apt-get install cmake`.
 
-Alternatively, install CMake according to the [CMake website](https://cmake.org/install/).
+Alternatively, install CMake according to the [CMake website](https://cmake.org/install/) (make sure to update your `PATH` to include `cmake`).
 
 ## 1 - Create a fresh directory
 
