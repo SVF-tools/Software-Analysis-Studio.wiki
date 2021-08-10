@@ -138,6 +138,7 @@ Some resources on LLDB:
 ## 7 - Build and debug in VSCode on Apple M1 (optional)
 
 Install the **CodeLLDB** extension in VSCode. It looks like:
+
 [[https://i.imgur.com/RqAq0wx.png|width=500px]]
 
 Still in the same `SVF-Teaching` directory we created in Section 5, replace the contents of:
@@ -218,4 +219,5 @@ Still in the same `SVF-Teaching` directory we created in Section 5, replace the 
 Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
 
 **Note**: if an assertion is triggered, as is usually the case with failed test cases, the debugger will take you to some scary assembly (actually where the code stopped execution in some system library). Don't fret, you can still move around the call stack to someplace more familiar.
+
 [[https://i.imgur.com/2WpwXA6.png|width=500px]]
