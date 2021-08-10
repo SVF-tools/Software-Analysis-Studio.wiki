@@ -177,7 +177,6 @@ Still in the same `SVF-Teaching` directory we created in Section 5, replace the 
         {
             "label": "C/C++: cpp build active file",
             "type": "shell",
-            // if you run SVF-Teaching not in docker container, you need to change the LLVM_DIR and SVF_DIR
             "command": "make",
             "options": {
                 "cwd": "${workspaceFolder}"
