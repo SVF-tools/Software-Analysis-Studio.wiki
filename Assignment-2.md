@@ -33,7 +33,7 @@ If `git pull` fails due to the conflict with your local changes, type `git stash
 SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API).
 
 ## 3. Debug and visualize ICFG
-Visualize ICFG by following [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraph#4-visualize-icfg-and-pag)
+Visualize ICFG by following [here](https://github.com/SVF-tools/SVF-Teaching/wiki/CodeGraphs#4-visualize-icfg-and-pag)
 
 We have also provided two test cases `testcase/src/test1.c` and `testcase/src/test2.c` and their corresponding LLVM bc files. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
