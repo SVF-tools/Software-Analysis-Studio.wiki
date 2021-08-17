@@ -3,7 +3,7 @@
 $tree Assignment-1
 ├── Assignment-1.cpp
 ├── Assignment-1.h
-├── Test1.h
+├── Test1.cpp
 ├── CMakeLists.txt
 ```
 
@@ -14,7 +14,7 @@ $tree Assignment-1
 ## 2. Assignment 1 task
 
 - Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). 
-- Pass the test without any assertion by [`Test1.h`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.h)
+- Pass the test without any assertion by [`Test1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.cpp)
 - Submit `Assignment-1.cpp` to canvas
 #### *You will be working on `Assignment-1.cpp` only and there is **NO** need to modify other files under the Assignment-1 folder
 ## 3. Configuration && Debugging 
@@ -24,7 +24,7 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
 
-We have also provided one test case in `Test1.h`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided one test case in `Test1.h`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 ### 2. Debug your code
 
@@ -41,7 +41,7 @@ We have also provided one test case in `Test1.h`. You are encouraged to add more
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/ass-1debug2.png|width=800px]]
 
-#### Step 3: Watch the value of a variable you are interested in. 
+#### Step 3: During your debugging, you can also watch the value of a variable you are interested in. 
 
 
 
