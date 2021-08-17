@@ -17,7 +17,8 @@ $tree Assignment-1
 - Pass the test without any assertion by [`Test1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.cpp)
 - Submit `Assignment-1.cpp` to canvas
 #### *You will be working on `Assignment-1.cpp` only and there is **NO** need to modify other files under the Assignment-1 folder
-## 3. Configuration && Debugging 
+
+## 3. Configuration && debugging 
 ### 1. [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
 You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/assign-1"` in
 launch.json in order to run and debug
