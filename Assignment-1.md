@@ -11,7 +11,7 @@ $tree Assignment-1
 #### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
-## 2. Assignment 1 task
+## 2. Assignment 1 coding task
 
 - Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). 
 - Pass the test without any assertion by [`Test1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.cpp)
