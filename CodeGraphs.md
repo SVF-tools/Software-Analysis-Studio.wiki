@@ -21,7 +21,7 @@ CodeGraph/
 #### Option 1: Generate LLVM IR of `swap.c` via the following command line 
 ```
 cd /home/SVF-tools/SVF-Teaching/CodeGraph
-clang -S -c -Xclang -disable-O0-optnone -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
+clang -S -c -O0 -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
 opt -S -mem2reg swap.ll -o swap.ll
 ```
 
