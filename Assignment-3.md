@@ -24,7 +24,7 @@ $tree Assignment-3
 ## 2. Assignment 3 task
 1. Implement the `solveWorklist` method of class `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
 2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Test3.cpp)
-3. Submit `Assignment-3.cpp` to canvas
+3. Submit `Assignment-3.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided limited test cases in Test3.cpp. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 #### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
 
