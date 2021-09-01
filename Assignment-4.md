@@ -22,7 +22,7 @@ $tree Assignment-4
 ## 2. Assignment 4 task
 1. Implement `readSrcSnkFromFile`, `printICFGPath` and `aliasCheck` of class `TaintGraphTraversal` in [`Assignment-4.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Assignment-4.cpp)
 2. Pass the test without any assertion by [`Test4.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-4/Test4.cpp)
-3. Submit `Assignment-4.cpp` to canvas
+3. Submit `Assignment-4.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided limited test cases in `Test4.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API).
 
