@@ -21,6 +21,8 @@ $tree Assignment-3
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
+Make sure to [switch your program to `assign-3`](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+
 ## 2. Assignment 3 task
 1. Implement the `solveWorklist` method of class `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Assignment-3.cpp)
 2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-3/Test3.cpp)
