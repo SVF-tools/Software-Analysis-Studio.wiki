@@ -23,6 +23,8 @@ If `git pull` fails due to the conflict with your local changes, type `git stash
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
+Make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+
 ## 2. Assignment 2 task
 1. Implement `DFS` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp)
 2. Pass the test without any assertion by [`Test2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.cpp). 
