@@ -6,10 +6,11 @@ $tree Assignment-1
 ├── Test1.cpp
 ├── CMakeLists.txt
 ```
-Make sure to [switch your program to `assign-1`](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
 
 ## 1. Get the latest code template
 #### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
+
+Make sure to [switch your program to `assign-1`](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 ## 2. Assignment 1 coding task
