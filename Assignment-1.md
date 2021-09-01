@@ -15,7 +15,10 @@ $tree Assignment-1
 
 - Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Assignment-1.cpp). 
 - Pass the test without any assertion by [`Test1.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-1/Test1.cpp)
-- Submit `Assignment-1.cpp` to canvas
+- Submit `Assignment-1.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided one test case in `Test1.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+
+
+
 #### *You will be working on `Assignment-1.cpp` only and there is **NO** need to modify other files under the Assignment-1 folder
 
 ## 3. Configuration && debugging 
@@ -25,7 +28,6 @@ launch.json in order to run and debug
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
 
-Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided one test case in `Test1.h`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 ### 2. Debug your code
 
