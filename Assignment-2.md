@@ -26,7 +26,7 @@ If `git pull` fails due to the conflict with your local changes, type `git stash
 ## 2. Assignment 2 task
 1. Implement `DFS` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Assignment-2.cpp)
 2. Pass the test without any assertion by [`Test2.cpp`](https://github.com/SVF-tools/SVF-Teaching/blob/main/Assignment-2/Test2.cpp). 
-3. Submit `Assignment-2.cpp` to canvas.  Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided limited test cases in Test2.cpp. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+3. Submit `Assignment-2.cpp` to canvas.  Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided limited test cases in `Test2.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 
 #### *You will be working on `Assignment-2.cpp` only and there is **NO** need to modify other files under the Assignment-2 folder
