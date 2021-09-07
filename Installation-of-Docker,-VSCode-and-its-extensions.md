@@ -59,6 +59,7 @@
 # 2. Run and debug your program
 - VSCode's built-in debugger helps accelerate your edit, compile and debug loop.
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
+- Take a look at [this page](https://github.com/SVF-tools/SVF-Teaching/wiki/Troubleshooting-for-VSCode-configuration) which contains several  troubleshootings when you configure your VSCode debugging environment.
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new.png|width=400px]]
