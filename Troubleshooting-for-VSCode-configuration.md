@@ -1,10 +1,10 @@
-## Wrong working directory
+## Wrong Working Directory
 If you have the error message in the following image. Please make sure your VSCode is working under the correct folder. Click “File” -> “Folder”  then switch to  "/home/SVF-tools/SVF-Teaching/ “ as your current working directory.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/44681631013851_.pic.jpg|width=600px]]
 
 
-## M1 chip Mac
+## M1-chip Mac
 If you are using M1 chip Mac, you may not be able to debug using the default docker image. [This link](https://github.com/SVF-tools/SVF-Teaching/wiki/Building-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
 
 You can also set up SVF-Teaching using [Google Computing Platform](https://github.com/SVF-tools/SVF-Teaching/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
@@ -14,7 +14,7 @@ If everything else is working otherwise, you can ignore this. During source-leve
 
 We should be able to trust these system libraries and so we don't need to debug them for the rest of the world. :)
 
-## Squiggly lines
+## Squiggly Lines
 1) In the settings, set the C_Cpp Intelli Sense Engine field to Default (search for C_Cpp.intelliSenseEngine).
 2) In the file .vscode/c_cpp_properties.json, change
 line 10 to
