@@ -13,7 +13,7 @@ If everything else is working otherwise, you can ignore this. During source-leve
 
 We should be able to trust these system libraries and so we don't need to debug them for the rest of the world. :)
 
-## squiggly lines
+## Squiggly lines
 1) In the settings, set the C_Cpp Intelli Sense Engine field to Default (search for C_Cpp.intelliSenseEngine).
 2) In the file .vscode/c_cpp_properties.json, change
 line 10 to
