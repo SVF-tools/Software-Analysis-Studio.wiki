@@ -1,4 +1,4 @@
-## Debugging due to wrong working directory
+## Wrong working directory
 If you have the error message in the images. Please do make sure your VSCode is working under the correct folder. Click “File” -> “Folder”  then switch to  "/home/SVF-tools/SVF-Teaching/ “ as your current working directory.
 [[error-debugging.png|width=400px]]
 
