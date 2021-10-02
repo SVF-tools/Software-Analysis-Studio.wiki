@@ -71,10 +71,10 @@ Two pointers (PAGNodes) are aliases if their points-to sets share common object(
 |SVF::ConstraintNode::getLoadOutEdges()| return all the outgoing load constraint edges (LoadCGEdge) of this node|
 |SVF::ConstraintNode::getDirectInEdges() | return all the incoming copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
 |SVF::ConstraintNode::getDirectOutEdges()| return all the outgoing copy/gep constraint edges (CopyCGEdge/GepCGEdge) of this node|
-|SVF::ConstraintEdge::getSrcID()| return all the source node id of this edge|
-|SVF::ConstraintEdge::getDstID()| return all the target node id of this edge|
-|SVF::ConstraintEdge::getSrcNode()| return all the source node of this edge|
-|SVF::ConstraintEdge::getDstNode()| return all the target node of this edge|
+|SVF::ConstraintEdge::getSrcID()| return the source node id of this edge|
+|SVF::ConstraintEdge::getDstID()| return the target node id of this edge|
+|SVF::ConstraintEdge::getSrcNode()| return the source node of this edge|
+|SVF::ConstraintEdge::getDstNode()| return the target node of this edge|
 |SVF::AndersenPTA::addCopyEdge(NodeID src, NodeID dst)| add a copy constraint edge (CopyCGEdge) from a source to a target node; return true if added successfully|
 |SVF::ConstraintGraph::addCopyCGEdge(NodeID src, NodeID dst)| add a copy constraint edge (CopyCGEdge) from a source to a target node; return true if added successfully|
 
