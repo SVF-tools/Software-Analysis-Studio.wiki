@@ -138,7 +138,7 @@ Two pointers (PAGNodes) are aliases if their points-to sets share common object(
     
     For example, 
     
-    Assuming an Instruction `val` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(val)` to navigate the instruction v's location in the source code
+    Assuming an Instruction `val` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(val)` to navigate the instruction v's location in the source code. `PAGNode`s may have a value (check with `PAGNode::hasValue()` and retrieve with `PAGNode::getValue()`).
     
 ----
 
