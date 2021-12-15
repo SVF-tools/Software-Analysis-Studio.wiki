@@ -38,19 +38,19 @@ $ cd ses1b
 
 Retrieve the LLVM sources and extract them.
 ```
-$ curl -L https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/llvm-12.0.0.src.tar.xz > llvm.tar.xz
+$ curl -L https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/llvm-13.0.0.src.tar.xz > llvm.tar.xz
 $ tar -xvf llvm.tar.xz
 ```
 
 Create a directory to build LLVM in.
 ```
-$ mkdir llvm-12-build
-$ cd llvm-12-build
+$ mkdir llvm-13-build
+$ cd llvm-13-build
 ```
 
 Configure.
 ```
-$ cmake ../llvm-12.0.0.src/
+$ cmake ../llvm-13.0.0.src/
 ```
 
 Build. 8 can be replaced with the number of available CPU cores on your machine. On an 8GB M1 MacBook Air, this should take about 20 minutes.
