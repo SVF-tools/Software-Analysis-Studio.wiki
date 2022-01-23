@@ -1,25 +1,25 @@
 ## [SVFUtil](https://github.com/SVF-tools/SVF/tree/master/include/Util)
 |Members|Meanings|
 |------|------------------------------------------|
-|[SVF::SVFUtil::outs](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFUtil.h#L47)|output stream similar to std::outs|
-|[SVF::SVFUtil::isa](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L184) |instance of a class |
-|[SVF::SVFUtil::cast](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L294)| casting from a parent class to a child class |
-|[SVF::SVFUtil::dyn_cast](https://github.com/SVF-tools/SVF/blob/master/include/Util/Casting.h#L339)| dynamic casting from a parent class to a child class, return null if not successful |
-|[SVF::SVFUtil::getSourceLoc](https://github.com/SVF-tools/SVF/blob/master/lib/Util/SVFUtil.cpp#L259)| give an LLVM value and return the source code line number & file name of a C/CPP file|
-|[SVF::CallBlockNode::isCallSite](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFUtil.h#L157) |return true if an LLVM instruction is a call instruction |
-|[SVF::SVFUtil::isIRFile](https://github.com/SVF-tools/SVF/blob/master/include/SVF-FE/LLVMUtil.h#L622) |return true if the file is a LLVM IR file|
+|[SVF::SVFUtil::outs]()|output stream similar to std::outs|
+|[SVF::SVFUtil::isa]() |instance of a class |
+|[SVF::SVFUtil::cast]()| casting from a parent class to a child class |
+|[SVF::SVFUtil::dyn_cast]()| dynamic casting from a parent class to a child class, return null if not successful |
+|[SVF::SVFUtil::getSourceLoc]()| give an LLVM value and return the source code line number & file name of a C/CPP file|
+|[SVF::SVFUtil::isCallSite]() |return true if an LLVM instruction is a call instruction |
+|[SVF::SVFUtil::isIRFile]() |return true if the file is a LLVM IR file|
 
 ## [ICFGNode](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGNode.h)
 
 |Members|Meanings|
 |------|------------------------------------------|
 |[ICFGNode::toString](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L127)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
-|[SVF::ICFGNode::getPAGEdges](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L121)|return the  PAGEdges residing in this ICFGNode|
-|[SVF::CallBlockNode::getCallSite](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L381) | return the LLVM callsite | 
-|[SVF::RetBlockNode::getCallSite](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L475)| return the LLVM callsite |
-|[SVF::CallBlockNode::getRetBlockNode](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L387)| Given a CallBlockNode, return its corresponding RetBlockNode |
-|[SVF::RetBlockNode::getActualRet](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L485)| Get the PAGNode (return variable variable) of this RetBlockNode |
-|[SVF::CallBlockNode::getActualParms](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L418)| Get all the actual parameters of this CallBlockNode |
+|[SVF::ICFGNode::getSVFStmts]()|return a list of program statements residing in this ICFGNode|
+|[SVF::CallICFGNode::getCallSite]() | return the LLVM callsite | 
+|[SVF::RetICFGNode::getCallSite]()| return the LLVM callsite |
+|[SVF::CallICFGNode::getRetICFGNode]()| Given a CallICFGNode, return its corresponding RetICFGNode |
+|[SVF::RetICFGNode::getActualRet]()| Get the return variable (SVFVar) of this RetICFGNode |
+|[SVF::CallICFGNode::getActualParms]()| Get all the actual parameters of this CallICFGNode |
 
 
 ## [ICFGEdge](https://github.com/SVF-tools/SVF/blob/master/include/Graphs/ICFGEdge.h)
@@ -52,7 +52,7 @@ A [points-to set](https://github.com/SVF-tools/SVF/blob/master/include/Util/SVFB
 |SVF::BVDataPTAImpl::getPts(NodeID ptr) | return the points-to set of `ptr`|
 
 ## [Alias Relations]() 
-Two pointers (PAGNodes) are aliases if their points-to sets share common object(s) determined by points-to analysis (e.g., AndersenPTA)
+Two pointers (SVFVars) are aliases if their points-to sets share common object(s) determined by points-to analysis (e.g., AndersenPTA)
 |Members|Meanings|
 |------|------------------------------------------|
 |SVF::BVDataPTAImpl::alias(NodeID ptr1, NodeID ptr2)| Return true if the two pointers `ptr1` and `ptr2` are aliases|
@@ -138,7 +138,7 @@ Two pointers (PAGNodes) are aliases if their points-to sets share common object(
     
     For example, 
     
-    Assuming an Instruction `val` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(val)` to navigate the instruction v's location in the source code. `PAGNode`s may have a value (check with `PAGNode::hasValue()` and retrieve with `PAGNode::getValue()`).
+    Assuming an Instruction `val` is `%call = call i32 (...) @sink()` in line 6, and you can use `SVFUtil::getSourceLoc(val)` to navigate the instruction v's location in the source code. `SVFVar`s may have a value (check with `SVFVar::hasValue()` and retrieve with `SVFVar::getValue()`).
     
 ----
 
@@ -147,14 +147,14 @@ Two pointers (PAGNodes) are aliases if their points-to sets share common object(
 
 -----
 
-#### inline const PAGEdgeList& getPAGEdges() const
-- return this ICFGNode corresponding PAGEdgeList, 
+#### inline const SVFStmtList& getSVFStmts() const
+- return the corresponding SVFStmtList of this ICFGNode, 
 
-     `typedef std::list<const PAGEdge*> PAGEdgeList;`
+     `typedef std::list<const SVFStmt*> SVFStmtList;`
     
      For example, 
 
-     Assuming that an `ICFGNode*` `v` `%0 = load i32, i32* %a, align 4` for collecting all it PAGEdges,  `PAGEdgeList paglist = v.getPAGEdges()`
+     Assuming that an `ICFGNode*` `v` (`%0 = load i32, i32* %a, align 4`), to collect all its SVFStmts,  `SVFStmtList stmts = v->getSVFStmts()`
 
 ------
 
