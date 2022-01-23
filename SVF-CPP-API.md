@@ -86,7 +86,7 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
     For example,
 
    ```
-    ICFGNode *inode = ...;  // subclass object CallBlockNode : %call = call i32 (...) @source(),
+    ICFGNode *inode = ...;  // subclass object CallICFGNode : %call = call i32 (...) @source(),
     SVFUtil::outs() << *inode << "\n"
     SVFUtil::outs() << inode->toString() << "\n"
    ```
@@ -99,9 +99,9 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
 
     For example,
     
-    `ICFGNode* inode` subclass object is `CallBlockNode` so that we can use the following to check whether inode is of type`CallBlockNode`:
+    `ICFGNode* inode` subclass object is `CallICFGNode` so that we can use the following to check whether inode is of type`CallICFGNode`:
     ```
-    if (SVFUtil::isa<CallBlockNode>(inode)) { ... }
+    if (SVFUtil::isa<CallICFGNode>(inode)) { ... }
     ```
 -----
 
@@ -111,7 +111,7 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
     For example,
 
     ```
-    SVFUtil::cast<CallBlockNode>(inode)->getParent()
+    SVFUtil::cast<CallICFGNode>(inode)->getParent()
     ```
 -----
 
@@ -121,14 +121,14 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
     For example, 
 
     ```
-    if (CallBlockNode* callNode = SVFUtil::dyn_cast<CallBlockNode>(inode)) {
+    if (CallICFGNode* callNode = SVFUtil::dyn_cast<CallICFGNode>(inode)) {
     // ...
     }
     ```
     This form of `dyn_cast<>` is an effective combination of `isa<>` and `cast<>` as below:
     ```
-    if (SVFUtil::isa<CallBlockNode>(inode)) { 
-         CallBlockNode* callNode =  SVFUtil::cast<CallBlockNode>(inode);
+    if (SVFUtil::isa<CallICFGNode>(inode)) { 
+         CallICFGNode* callNode =  SVFUtil::cast<CallICFGNode>(inode);
     }
     ```
 -----
@@ -166,15 +166,15 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
 
 -----
 
-#### inline const Instruction* CallBlockNode::getCallSite() const
+#### inline const Instruction* CallICFGNode::getCallSite() const
 - return the LLVM call instruction 
 
     For example, 
     
-    Assuming that `CallBlockNode*` `v` is `%call = call i32 (...) @sink()`, you can use `v->getCallSite() ` to fetch its LLVM call instruction.
+    Assuming that `CallICFGNode*` `v` is `%call = call i32 (...) @sink()`, you can use `v->getCallSite() ` to fetch its LLVM call instruction.
 
-#### inline const Instruction* RetBlockNode::getCallSite() const
-- return the LLVM call instruction, similar as that of `CallBlockNode`.
+#### inline const Instruction* RetICFGNode::getCallSite() const
+- return the LLVM call instruction, similar as that of `CallICFGNode`.
 
 -----
 
