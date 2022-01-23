@@ -46,7 +46,7 @@ launch.json in order to run and debug
 
 - The two dot files (i.e, `swap.ll.icfg.dot` and `swap.ll.pag.dot`) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph` folder
 
-## 4. Visualize ICFG and PAG
+## 4. Visualize ICFG and PAG (SVFIR graph)
 #### 4.1 VSCode Graphviz Interactive Preview extensions
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/graphviz.png |width=650px]]
