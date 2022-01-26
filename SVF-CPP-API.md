@@ -13,7 +13,7 @@
 
 |Members|Meanings|
 |------|------------------------------------------|
-|[ICFGNode::toString](https://github.com/SVF-tools/SVF/blob/45460c79a7e8843f54bc0432e0f5bd6e5758e00e/include/Graphs/ICFGNode.h#L127)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
+|[ICFGNode::toString](https://github.com/SVF-tools/SVF/blob/671a1c62e0cfb1a835825a69ed7c9c88ea74e21c/include/Graphs/ICFGNode.h#L127)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
 |[SVF::ICFGNode::getSVFStmts]()|return a list of program statements residing in this ICFGNode|
 |[SVF::CallICFGNode::getCallSite]() | return the LLVM callsite | 
 |[SVF::RetICFGNode::getCallSite]()| return the LLVM callsite |
@@ -90,7 +90,7 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
     SVFUtil::outs() << *inode << "\n"
     SVFUtil::outs() << inode->toString() << "\n"
    ```
-    The output is ``IntraBlockNode 21 : %call = call i32 (...) @source()`` using one of the following two:
+    The output is ``IntraICFGNode 21 : %call = call i32 (...) @source()`` using one of the following two:
 
 ----- 
 
@@ -162,7 +162,7 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
 - return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions and its containing function
 
      Output Sample: 
-           `NodeID: 15\nIntraBlockNode ID: 15   store i32 1, i32* %a, align 4 \{fun: main\}}`
+           `NodeID: 15\nIntraICFGNode ID: 15   store i32 1, i32* %a, align 4 \{fun: main\}}`
 
 -----
 
