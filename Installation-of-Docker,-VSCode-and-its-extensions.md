@@ -35,7 +35,7 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=400px]]
 
 
-#### For further reading and using Docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
+#### For further reading and using Docker: [Build docker image of the Teaching-Software-Analysis project using Dockerfile](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
 -----
 ### 1.3 Load Docker container in VSCode 
