@@ -58,7 +58,7 @@ Build. 8 can be replaced with the number of available CPU cores on your machine.
 $ make -j8
 ```
 
-Save the full path to our LLVM build in a variable (which will be used to build SVF and SVF-Teaching later).
+Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Analysis later).
 ```
 $ export LLVM_DIR=$(pwd)
 ```
@@ -215,7 +215,7 @@ Still in the same `SVF-Teaching` directory we created in Section 5, replace the 
 }
 ```
 
-Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
+Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
 
 **Note**: if an assertion is triggered, as is usually the case with failed test cases, the debugger will take you to some scary assembly (actually where the code stopped execution in some system library). Don't fret, you can still move around the call stack to someplace more familiar.
 
