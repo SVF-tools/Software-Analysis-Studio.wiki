@@ -86,7 +86,7 @@ Build. This should take a few minutes.
 $ ./build.sh
 ```
 
-Save the full path to our SVF build in a variable (which will be used to build SVF-Teaching next).
+Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
 ```
 $ export SVF_DIR=$(pwd)
 ```
@@ -100,7 +100,7 @@ $ cd ..
 
 Grab the SVF-Teaching sources.
 ```
-$ git clone https://github.com/SVF-tools/SVF-Teaching
+$ git clone https://github.com/SVF-tools/Teaching-Software-Analysis
 $ cd SVF-Teaching
 ```
 
@@ -141,7 +141,7 @@ Install the **CodeLLDB** extension in VSCode. It looks like:
 
 [[https://i.imgur.com/RqAq0wx.png|width=500px]]
 
-Still in the same `SVF-Teaching` directory we created in Section 5, replace the contents of:
+Still in the same `Teaching-Software-Analysis` directory we created in Section 5, replace the contents of:
 * `.vscode/launch.json` with:
 ```
 {
