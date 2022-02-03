@@ -12,7 +12,7 @@ CodeGraph/
     
 ```
 ## 1. Get the latest code template
-#### * Before coding, please type `cd $HOME/SVF-Teaching` and `git pull` in your terminal to make sure you always have the latest version of the code template.
+#### * Before coding, please type `cd $HOME/Teaching-Software-Analysis` and `git pull` in your terminal to make sure you always have the latest version of the code template.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/update0.png|width=600px]]
 
@@ -20,22 +20,22 @@ CodeGraph/
 #### * Use `control + ~` to call out command line
 #### Option 1: Generate LLVM IR of `swap.c` via the following command line 
 ```
-cd /home/SVF-tools/SVF-Teaching/CodeGraph
+cd /home/SVF-tools/Teaching-Software-Analysis/CodeGraph
 clang -S -c -O0 -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
 opt -S -mem2reg swap.ll -o swap.ll
 ```
 
 #### Option 2:  Generate LLVM IR via `compile.sh`
 ```
-cd /home/SVF-tools/SVF-Teaching/CodeGraph
+cd /home/SVF-tools/Teaching-Software-Analysis/CodeGraph
 sh compile.sh src/swap.c
 ```
 
-The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/SVF-Teaching/CodeGraph` folder
+The two .ll file (i.e., swap.ll) will be generated under the `/home/SVF-tools/Teaching-Software-Analysis/CodeGraph` folder
 
 
 ## 3. Run and Debug your CodeGraph 
-#### 3.1 [launch.json](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json)
+#### 3.1 [launch.json](https://github.com/SVF-tools/Teaching-Software-Analysis/edit/main/.vscode/launch.json)
 You need to set the `"program"` to be the executable file of CodeGraph, i.e., `"${workspaceFolder}/bin/codegraph"` in
 launch.json in order to run and debug
 
