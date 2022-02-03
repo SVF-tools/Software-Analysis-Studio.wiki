@@ -1,6 +1,6 @@
-# [HOME](https://github.com/SVF-tools/SVF-Teaching/wiki)
+# [HOME](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki)
 # Configure SVF using VSCode and Docker
-1. [Installation-of-Docker,-VSCode-and-its-extensions](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions)
+1. [Installation-of-Docker,-VSCode-and-its-extensions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions)
 1. [Introduction to Software Analysis]()
 1. [C++ Programming Practice and Graph Algorithms]()
 1. [LLVM compiler and Intermediate Representation]()
@@ -9,15 +9,15 @@
 1. [Data Dependence]()
 1. [Information Flow Tracking]()
 # Assignments
-* [Assignment-1](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-1)
-* [Assignment-2](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-2)
-* [Assignment-3](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-3)
-* [Assignment-4](https://github.com/SVF-tools/SVF-Teaching/wiki/Assignment-4)
+* [Assignment-1](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-1)
+* [Assignment-2](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-2)
+* [Assignment-3](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-3)
+* [Assignment-4](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-4)
 # Other useful tool-box
-* [Other ways to build docker image of SVF example project](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project)
-* [VSCode Execution_&&_Debugging configurations](https://github.com/SVF-tools/SVF-Teaching/wiki/VS-Code-Execution_&&_Debugging-configurations)
-* [Building SVF-Teaching repo from scratch](https://github.com/SVF-tools/SVF-Teaching/wiki/Building-SVF-Teaching-Repo-from-scratch)
-* [Windows Docker installation](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation)
+* [Other ways to build docker image of SVF example project](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project)
+* [VSCode Execution_&&_Debugging configurations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/VS-Code-Execution_&&_Debugging-configurations)
+* [Building SVF-Teaching repo from scratch](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-SVF-Teaching-Repo-from-scratch)
+* [Windows Docker installation](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Windows-docker-installation)
 # Related Materials
 * [SVF: Static Value-Flow Analysis Framework for Source Code](https://github.com/SVF-tools/SVF)
 * [Compilers: Principles, Techniques, and Tools Hardcover](https://www.amazon.com.au/Compilers-Alfred-V-Aho/dp/0321486811)
