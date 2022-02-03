@@ -1,10 +1,10 @@
 # 0. Prerequisite: 
 - [Install Docker](https://docs.docker.com/get-docker/)  
      - To know more about Docker - [12 mins video to understand Docker](https://www.youtube.com/watch?v=YFl2mCHdv24)
-     - *If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/SVF-Teaching/wiki/Windows-docker-installation)
+     - *If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
      - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
-- If you are using M1-chip machine and need debug/step-in your machine, please refer to [M1-chip](https://github.com/SVF-tools/SVF-Teaching/wiki/Supplements-for-students-who-use-M1-chip) then follow this wiki later.
+- If you are using M1-chip machine and need debug/step-in your machine, please refer to [M1-chip](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Supplements-for-students-who-use-M1-chip) then follow this wiki later.
 # 1. Working with VSCode in Docker containers
 
 ### 1.1 Install extensions in VSCode
@@ -24,18 +24,18 @@
 ### 1.2 Pull the pre-built image in Docker hub
 #### Step1: Enter the command in cmd or terminal:  
 
-`docker pull svftools/svf-teaching:latest`
+`docker pull svftools/teaching-software-analysis:latest`
 
 #### Step2: Create and run a container of the image: 
 
-- Mac & Linux: `docker run -itd svftools/svf-teaching:latest /bin/bash`
+- Mac & Linux: `docker run -itd svftools/teaching-software-analysis:latest /bin/bash`
 
-- Windows: `docker run -itd svftools/svf-teaching:latest `
+- Windows: `docker run -itd svftools/teaching-software-analysis:latest `
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=400px]]
 
 
-#### For further reading and using Docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/SVF-Teaching/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
+#### For further reading and using Docker: [Build docker image of the SVF-Teaching project using Dockerfile](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
 
 -----
 ### 1.3 Load Docker container in VSCode 
@@ -46,7 +46,7 @@
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/start1.png|width=400px]]
 
-#### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/SVF-teaching`
+#### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/Teaching-Software-Analysis`
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=400px]]
 
 -----
@@ -59,7 +59,7 @@
 # 2. Run and debug your program
 - VSCode's built-in debugger helps your editing, compilation and debugging.
 - SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
-- Take a look at [this page](https://github.com/SVF-tools/SVF-Teaching/wiki/Troubleshooting-for-VSCode-configuration) which contains several  troubleshootings when configuring VSCode debugging environment.
+- Take a look at [this page](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Troubleshooting-for-VSCode-configuration) which contains several  troubleshootings when configuring VSCode debugging environment.
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/debug-new.png|width=400px]]
