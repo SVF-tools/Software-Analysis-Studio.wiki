@@ -96,12 +96,12 @@ Finally, move up a level.
 $ cd ..
 ```
 
-## 5 - Build SVF-Teaching
+## 5 - Build Teaching-Software-Analysis
 
-Grab the SVF-Teaching sources.
+Grab the Teaching-Software-Analysis sources.
 ```
 $ git clone https://github.com/SVF-tools/Teaching-Software-Analysis
-$ cd SVF-Teaching
+$ cd Teaching-Software-Analysis
 ```
 
 Configure. We use the `Debug` build type to make debugging your assignments easier.
