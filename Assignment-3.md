@@ -31,7 +31,7 @@ Make sure to [switch your program to `assign-3`](https://github.com/SVF-tools/Te
 #### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
 
 ## 3. Debugging and test cases.
-Please follow SVF APIs including [worklist operations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#worklist-operations),  [points-to sets operations](https://github.com/SVF-tools/SVF-Teaching/wiki/SVF-CPP-API#points-to-set-operations) (e.g., union/add operations), retrieving the attributes of [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in your Andersen's analysis implementation. 
+Please follow SVF APIs including [worklist operations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#worklist-operations),  [points-to sets operations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#points-to-set-operations) (e.g., union/add operations), retrieving the attributes of [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in your Andersen's analysis implementation. 
 
 We provide [three test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/Teaching-Software-Analysis/tree/main/Assignment-3/testcase). 
 
