@@ -1,6 +1,6 @@
 # 0. Prerequisite: 
 - [Install Docker](https://docs.docker.com/get-docker/)  
-     - To know more about Docker - 12 mins video to understand Docker:[Youtobe](https://www.youtube.com/watch?v=YFl2mCHdv24) [Bilibili](https://www.bilibili.com/video/BV12x411Y7D8?from=search&seid=9671876010358693359&spm_id_from=333.337.0.0)
+     - To know more about Docker - 12 mins video to understand Docker:[YouTube](https://www.youtube.com/watch?v=YFl2mCHdv24) [Bilibili](https://www.bilibili.com/video/BV12x411Y7D8?from=search&seid=9671876010358693359&spm_id_from=333.337.0.0)
      - *If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
      - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
