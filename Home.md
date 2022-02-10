@@ -10,7 +10,8 @@
 |5| [Control Dependence](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/slides/slides/Control-%20and%20Data-Dependence.pdf) | [SVF APIs](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API)|[Assignment-2](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-2)|
 |6| [Data Dependence](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/slides/slides/Data-Dependence.pdf)|[SVF APIs](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API) |[Assignment-3](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-3)|
 |7| [Information Flow Tracking](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/slides/slides/Information%20Flow%20Tracking.pdf)| |[Assignment-4](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-4)| ||
-|8| ... | ||
+|8| [Interprocedural Value-Flow Graph (optional)](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/slides/slides/Interprocedural-Value-Flow-Graph.pdf) | ||
+
 
 
 -----
