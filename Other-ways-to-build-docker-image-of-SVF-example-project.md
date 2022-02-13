@@ -1,7 +1,7 @@
 
 ### Method 1: Pull the image in docker hub
-1. Enter the command in cmd or terminal: `docker pull svftools/svf-teaching:latest`
-1. Create and Run a container of the image: `docker run -it svftools/svf-teaching:latest /bin/bash`
+1. Enter the command in cmd or terminal: `docker pull svftools/teaching-software-analysis:latest`
+1. Create and Run a container of the image: `docker run -it svftools/teaching-software-analysis:latest /bin/bash`
 
 ### Method 2: Build the dockerfile with VSCode extensions interface
 #### (1) Right or secondary click the docker file in VSCode interface hub and select `Build Image...`
