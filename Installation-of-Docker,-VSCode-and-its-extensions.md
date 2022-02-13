@@ -40,6 +40,8 @@
 -----
 ### 1.3 Load Docker container in VSCode 
 
+Right click the container item and select 'Attach to Visual Studio Code'
+
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/openContainer.jpg|width=400px]]
 
 #### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/Teaching-Software-Analysis`
