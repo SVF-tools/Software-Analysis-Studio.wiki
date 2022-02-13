@@ -32,7 +32,7 @@
 
 - Windows: `docker run -itd svftools/teaching-software-analysis:latest `
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/screen.png|width=400px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/pullDockerImage.png|width=400px]]
 
 
 #### For further reading and using Docker: [Build docker image of the Teaching-Software-Analysis project using Dockerfile](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
@@ -40,14 +40,10 @@
 -----
 ### 1.3 Load Docker container in VSCode 
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect2.png|width=400px]]
-
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect3.png|width=400px]]
-
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/start1.png|width=400px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/openContainer.jpg|width=400px]]
 
 #### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/Teaching-Software-Analysis`
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/openfile.png|width=400px]]
+[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/workingDirectory.png|width=400px]]
 
 -----
 ### 1.4 Install/Enable C/C++ extension in container
