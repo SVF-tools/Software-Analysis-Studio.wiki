@@ -5,7 +5,7 @@ If you have the error message in the following image. Please make sure your VSCo
 
 
 ## M1-chip Mac
-If you are using M1 chip Mac, you may not be able to debug using the default docker image. [This link](https://github.com/SVF-tools/SVF-Teaching/wiki/Building-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
+If you are using M1 chip Mac, you may not be able to debug using the default docker image. [This link](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
 
 You can also set up SVF-Teaching using [Google Computing Platform](https://github.com/SVF-tools/SVF-Teaching/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
 
