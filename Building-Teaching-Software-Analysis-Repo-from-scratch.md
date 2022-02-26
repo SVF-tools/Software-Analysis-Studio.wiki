@@ -30,8 +30,8 @@ Alternatively, install CMake according to the [CMake website](https://cmake.org/
 
 We will do everything in this directory.
 ```
-$ mkdir ses1b
-$ cd ses1b
+$ mkdir software-verification
+$ cd software-verification
 ```
 
 ## 3 - Build LLVM
@@ -75,7 +75,48 @@ $ export LLVM_DIR="$(pwd)/llvm-13"
 rm -r llvm.tar.xz llvm-13.0.0.src llvm-13-build
 ```
 
-## 4 - Build SVF
+## 4 - Build Z3
+
+Retrieve and extract the Z3 sources.
+```
+$ curl -L https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.8.14.tar.gz > z3.tar.gz
+$ tar -xvf z3.tar.gz
+```
+
+Create directories to install and build Z3 in.
+```
+$ mkdir z3
+$ mkdir z3-build
+$ cd z3-build
+```
+
+Configure.
+```
+$ cmake -DCMAKE_INSTALL_PREFIX="$(pwd)/../z3" -DZ3_BUILD_LIBZ3_SHARED=false ../z3-z3-4.8.14
+```
+
+Build and install. Choose the argument to `-j` as before.
+```
+$ make -j8
+$ make install
+```
+
+Move up a level.
+```
+$ cd ..
+```
+
+Export our Z3 directory like we did for LLVM.
+```
+$ export Z3_DIR="$(pwd)/z3"
+```
+
+(Optional.) Delete the sources and build to save disk space.
+```
+$ rm -r z3.tar.gz z3-build z3-z3-4.8.14
+```
+
+## 5 - Build SVF
 
 Grab the SVF sources.
 ```
@@ -88,7 +129,7 @@ Build. This should take a few minutes.
 $ ./build.sh
 ```
 
-Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
+Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Verification next).
 ```
 $ export SVF_DIR=$(pwd)
 ```
@@ -98,7 +139,8 @@ Finally, move up a level.
 $ cd ..
 ```
 
-## 5 - Build Teaching-Software-Analysis
+
+## 6 - Build Teaching-Software-Analysis
 
 Grab the Teaching-Software-Analysis sources.
 ```
@@ -118,14 +160,14 @@ $ make
 
 Congratulations! All built.
 
-## 6 - Running and debugging your assignments
+## 7 - Running and debugging your assignments
 
-If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the code graph program. To run the hello world program for example, you can
+If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the svfir program. To run the hello world program for example, you can
 ```
 $ ./bin/hello
 ```
 
-With your favourite text editor, you can modify the sources in directories like `Assignment-1` or `HelloWorld`, run `make` again, and then rerun your programs.
+With your favourite text editor, you can modify the sources in directories like `Assignment-1` or `HelloWorld`, run `make` again from the `Teaching-Software-Verification` directory, and then rerun your programs.
 
 To debug assignments, simply run your assignment with a debugger (like LLDB or GDB), for example:
 ```
@@ -137,13 +179,13 @@ Some resources on LLDB:
 * [A simpler tutorial](https://aaronbloomfield.github.io/pdr/tutorials/02-lldb/index.html)
 * [LLDB for GDB users (useful reference even for those new to either)](https://lldb.llvm.org/use/map.html)
 
-## 7 - Build and debug in VSCode on Apple M1 (optional)
+## 8 - Build and debug in VSCode on Apple M1 (optional)
 
 Install the **CodeLLDB** extension in VSCode. It looks like:
 
 [[https://i.imgur.com/RqAq0wx.png|width=500px]]
 
-Still in the same `Teaching-Software-Analysis` directory we created in Section 5, replace the contents of:
+Still in the same `Teaching-Software-Verification` directory we created in Section 5, replace the contents of:
 * `.vscode/launch.json` with:
 ```
 {
@@ -216,8 +258,12 @@ Still in the same `Teaching-Software-Analysis` directory we created in Section 5
     "version": 4
 }
 ```
+* `.vscode/settings.json` with:
+```
+```
+(i.e., make it empty.)
 
-Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
+Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
 
 **Note**: if an assertion is triggered, as is usually the case with failed test cases, the debugger will take you to some scary assembly (actually where the code stopped execution in some system library). Don't fret, you can still move around the call stack to someplace more familiar.
 
