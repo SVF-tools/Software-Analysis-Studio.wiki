@@ -7,7 +7,8 @@ If you have the error message in the following image. Please make sure your VSCo
 ## M1-chip Mac
 If you are using M1 chip Mac, you may not be able to debug using the default docker image. [This link](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
 
-You can also set up SVF-Teaching using [Google Computing Platform](https://github.com/SVF-tools/SVF-Teaching/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
+You can also set up Teaching-Software-Analysis
+ using [Google Computing Platform](https://github.com/SVF-tools/SVF-Teaching/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
 
 ## VSCode Error "Unable to open 'raise.c'"
 If everything else is working otherwise, you can ignore this. During source-level debugging, VSCode is looking for some source for some library code that is executed along with your program but while the compiled library is available, the source is not.
