@@ -18,8 +18,8 @@ We should be able to trust these system libraries and so we don't need to debug 
 ## Squiggly Lines
 1) In the settings, set the C_Cpp Intelli Sense Engine field to Default (search for C_Cpp.intelliSenseEngine).
 2) In the file .vscode/c_cpp_properties.json, change
-line 10 to
-"compilerPath": "/home/SVF-tools/SVF/llvm-12.0.0.obj/bin/clang++",
 line 13 to
-"intelliSenseMode": "linux-clang-x64"
+"compilerPath": "/usr/bin/g++",
+line 16 to
+"intelliSenseMode": "linux-gcc-x64"
 
