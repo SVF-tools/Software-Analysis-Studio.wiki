@@ -23,3 +23,7 @@ line 13 to
 line 16 to
 "intelliSenseMode": "linux-gcc-x64"
 
+
+## Update and reload the latest docker image 
+If you have any compilation errors when setting up your IDE, resolve it by reloading the latest docker image in your VSCode following this [page](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Update-to-the-latest-Docker-Image)
+
