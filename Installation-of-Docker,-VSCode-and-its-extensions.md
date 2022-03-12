@@ -15,14 +15,14 @@
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png|width=400px]]
 
-- Extension(2): Remote-Containers extension
+- Extension(2): Remote Containers extension
   - Search for `remote container` to filter results and select extension authored by Microsoft.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=400px]]
 
 ----
 ### 1.2 Pull the pre-built image in Docker hub
-#### Step1: Enter the command in cmd or terminal:  
+#### Step1: Enter the command in cmd or terminal (shortcut to open a terminal: Ctrl+`):  
 
 `docker pull svftools/teaching-software-analysis:latest`
 
