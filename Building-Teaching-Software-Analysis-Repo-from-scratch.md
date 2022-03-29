@@ -47,7 +47,7 @@ Build. This should take a few minutes (LLVM build may take over 10 mins).
 $ ./build.sh
 ```
 
-Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Verification next).
+Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
 ```
 $ . ./setup.sh
 ```
