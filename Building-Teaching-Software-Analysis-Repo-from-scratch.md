@@ -30,93 +30,11 @@ Alternatively, install CMake according to the [CMake website](https://cmake.org/
 
 We will do everything in this directory.
 ```
-$ mkdir software-verification
-$ cd software-verification
+$ mkdir svf-teaching
+$ cd svf-teaching
 ```
 
-## 3 - Build LLVM
-
-Retrieve the LLVM sources and extract them.
-```
-$ curl -L https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/llvm-13.0.0.src.tar.xz > llvm.tar.xz
-$ tar -xvf llvm.tar.xz
-```
-
-Create directories to install and build LLVM in.
-```
-$ mkdir llvm-13
-$ mkdir llvm-13-build
-$ cd llvm-13-build
-```
-
-Configure.
-```
-$ cmake -DCMAKE_INSTALL_PREFIX="$(pwd)/../llvm-13" ../llvm-13.0.0.src/
-```
-
-Build and install. 8 can be replaced with the number of available CPU cores on your machine. On an 8GB M1 MacBook Air, this should take about 20 minutes.
-```
-$ make -j8
-$ make install
-```
-
-Move up a level.
-```
-$ cd ..
-```
-
-Save the full path to our LLVM build in a variable (which will be used to build SVF and Teaching-Software-Verification later).
-```
-$ export LLVM_DIR="$(pwd)/llvm-13"
-```
-
-(Optional.) Delete the sources and the build (we're keeping the install) to save disk space. We've built what we need from them.
-```
-rm -r llvm.tar.xz llvm-13.0.0.src llvm-13-build
-```
-
-## 4 - Build Z3
-
-Retrieve and extract the Z3 sources.
-```
-$ curl -L https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.8.14.tar.gz > z3.tar.gz
-$ tar -xvf z3.tar.gz
-```
-
-Create directories to install and build Z3 in.
-```
-$ mkdir z3
-$ mkdir z3-build
-$ cd z3-build
-```
-
-Configure.
-```
-$ cmake -DCMAKE_INSTALL_PREFIX="$(pwd)/../z3" -DZ3_BUILD_LIBZ3_SHARED=false ../z3-z3-4.8.14
-```
-
-Build and install. Choose the argument to `-j` as before.
-```
-$ make -j8
-$ make install
-```
-
-Move up a level.
-```
-$ cd ..
-```
-
-Export our Z3 directory like we did for LLVM.
-```
-$ export Z3_DIR="$(pwd)/z3"
-```
-
-(Optional.) Delete the sources and build to save disk space.
-```
-$ rm -r z3.tar.gz z3-build z3-z3-4.8.14
-```
-
-## 5 - Build SVF
+# 3 - Build SVF, LLVM and Z3
 
 Grab the SVF sources.
 ```
@@ -124,14 +42,14 @@ $ git clone https://github.com/SVF-Tools/SVF.git
 $ cd SVF
 ```
 
-Build. This should take a few minutes.
+Build. This should take a few minutes (LLVM build may take over 10 mins).
 ```
 $ ./build.sh
 ```
 
 Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Verification next).
 ```
-$ export SVF_DIR=$(pwd)
+$ . ./setup.sh
 ```
 
 Finally, move up a level.
@@ -140,7 +58,7 @@ $ cd ..
 ```
 
 
-## 6 - Build Teaching-Software-Analysis
+## 4 - Build Teaching-Software-Analysis
 
 Grab the Teaching-Software-Analysis sources.
 ```
@@ -160,7 +78,7 @@ $ make
 
 Congratulations! All built.
 
-## 7 - Running and debugging your assignments
+## 5 - Running and debugging your assignments
 
 If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the svfir program. To run the hello world program for example, you can
 ```
@@ -179,7 +97,7 @@ Some resources on LLDB:
 * [A simpler tutorial](https://aaronbloomfield.github.io/pdr/tutorials/02-lldb/index.html)
 * [LLDB for GDB users (useful reference even for those new to either)](https://lldb.llvm.org/use/map.html)
 
-## 8 - Build and debug in VSCode on Apple M1 (optional)
+## 6 - Build and debug in VSCode on Apple M1 (optional)
 
 Install the **CodeLLDB** extension in VSCode. It looks like:
 
