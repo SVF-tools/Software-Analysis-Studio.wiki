@@ -9,7 +9,8 @@ These instructions are for UNIX-y systems like Linux or macOS. Windows Subsystem
 Install CMake through your package manager. Some possibilities (these commands may require use of `sudo`):
 * Debian and Ubuntu based systems
 ```
-$ apt-get install cmake
+$ sudo apt-get update
+$ sudo apt-get install -y cmake unzip
 ```
 
 * macOS using Homebrew
