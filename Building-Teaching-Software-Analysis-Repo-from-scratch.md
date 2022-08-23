@@ -10,7 +10,7 @@ Install CMake through your package manager. Some possibilities (these commands m
 * Debian and Ubuntu based systems
 ```
 $ sudo apt-get update
-$ sudo apt-get install -y cmake unzip
+$ sudo apt-get install -y cmake gcc g++ libtinfo-dev libz-dev zip wget
 ```
 
 * macOS using Homebrew
