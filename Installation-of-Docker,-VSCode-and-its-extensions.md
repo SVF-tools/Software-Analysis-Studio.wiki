@@ -16,7 +16,7 @@
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installdockerext.png|width=400px]]
 
 - Extension(2): Remote Containers extension
-  - Search for `remote container` to filter results and select extension authored by Microsoft.
+  - Search for `dev container` to filter results and select extension authored by Microsoft.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=400px]]
 
