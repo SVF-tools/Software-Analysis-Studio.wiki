@@ -18,7 +18,7 @@
 - Extension(2): Remote Containers extension
   - Search for `dev container` to filter results and select extension authored by Microsoft.
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/connect1.jpg|width=400px]]
+[[https://raw.githubusercontent.com/jumormt/images/main/devcontainer.png|width=400px]]
 
 ----
 ### 1.2 Pull the pre-built image in Docker hub
