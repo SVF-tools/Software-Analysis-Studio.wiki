@@ -21,9 +21,8 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/configVM.png|width=400px]]
 
-- Choose Ubuntu 18.04 LTS and at least 10GB disk volume
+- Choose Ubuntu 20.04 LTS and at least **10GB** disk volume
 
-[[https://github.com/charles32110/svfpic/blob/main/selectUbuntu.png|width=800px]]
 ----
 #### 4.Config in browser
 - Select **open in browser window** and remember the external IP which will be used in step 6
