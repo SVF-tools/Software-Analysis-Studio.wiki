@@ -4,8 +4,8 @@ If you have the error message in the following image. Please make sure your VSCo
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/44681631013851_.pic.jpg|width=600px]]
 
 
-## M1-chip Mac
-If you are using M1 chip Mac, you may not be able to debug using the default docker image. [This link](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
+## M1/M2-chip Mac
+If you are using M1 chip Mac, you may not be able to debug using the default docker image. [Building from scratch](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
 
 You can also set up Teaching-Software-Analysis
  using [Google Computing Platform](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
