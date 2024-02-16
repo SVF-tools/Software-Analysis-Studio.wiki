@@ -13,7 +13,7 @@ $ sudo apt-get update
 $ sudo apt-get install -y cmake gcc g++ libtinfo-dev libz-dev zip wget
 ```
 
-* macOS using Homebrew
+* macOS using [Homebrew](https://brew.sh/)
 ```
 $ brew install cmake
 ```
