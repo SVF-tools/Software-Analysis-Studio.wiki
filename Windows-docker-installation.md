@@ -30,7 +30,7 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 #### 2. Use the powershell on Windows
 - [Install powershell](https://docs.microsoft.com/en-us/powershell/)
 - Input the following in powershell: 
-`dish.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all/ norestart`
+`dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all/ norestart`
 - Or refer to [ms-official methods](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
 #### 3. Install Docker
 ##### 3.1 Install Docker with WSL2 on your Windows 
