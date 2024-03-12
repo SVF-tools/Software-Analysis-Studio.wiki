@@ -2,41 +2,34 @@ These are instructions for building LLVM, SVF, and the assignments (Teaching-Sof
 
 ## 0 - Pre-requisites
 
-These instructions are for UNIX-y systems like Linux or macOS. Windows Subsystem for Linux might do as well.
+These instructions are for UNIX systems like Linux or macOS. Windows Subsystem for Linux might do as well.
 
-## 1 - Install CMake
+## 1 - Install Packages
+
+### Ubuntu/Debian
 
 Install CMake through your package manager. Some possibilities (these commands may require use of `sudo`):
 * Debian and Ubuntu based systems
 ```
 $ sudo apt-get update
-$ sudo apt-get install -y cmake gcc g++ libtinfo-dev libz-dev zip wget
+$ sudo apt-get install -y cmake git gcc g++ libtinfo-dev libz-dev zip wget
 ```
 
-* macOS using [Homebrew](https://brew.sh/)
-```
-$ brew install cmake
-```
+### MacOS 
+* macOS using [Homebrew](https://brew.sh/). If you haven't installed Homebrew, run the following command in your terminal.
 
-* macOS using MacPorts
-```
-$ port install cmake
+```angular2html
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-If you run into an error about permissions, prefix the command with `sudo`, e.g. `sudo apt-get install cmake`.
-
-Alternatively, install CMake according to the [CMake website](https://cmake.org/install/) (make sure to update your `PATH` to include `cmake`).
-
-## 2 - Create a fresh directory
-
-We will do everything in this directory.
+If Homebrew is installed, run the following commands in your terminal.
 ```
-$ mkdir svf-teaching
-$ cd svf-teaching
+$ brew install cmake git
 ```
 
-# 3 - Build SVF, LLVM and Z3
+## 2 - Build SVF
 
+This part is applicable to both Ubuntu/Debian and MacOS.
 Grab the SVF sources.
 ```
 $ git clone https://github.com/SVF-Tools/SVF.git
@@ -45,22 +38,31 @@ $ cd SVF
 
 Build. This should take a few minutes (LLVM build may take over 10 mins).
 ```
-$ ./build.sh
+$ bash build.sh
 ```
 
 Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
 ```
-$ . ./setup.sh
+$ bash setup.sh
 ```
+
+
+If success, you may see the output in the end like this:
+```angular2html
+SVF_DIR=/Users/z5489735/2023/Teaching/SVF
+LLVM_DIR=/Users/z5489735/2023/Teaching/SVF/llvm-16.0.0.obj
+Z3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj
+```
+The `SVF_DIR`, `LLVM_DIR`, and `Z3_DIR` are the paths to the SVF source code, LLVM, and Z3 respectively. We will use these paths in the later step.
 
 Finally, move up a level.
 ```
 $ cd ..
 ```
 
+## 3 - Build Teaching-Software-Analysis
 
-## 4 - Build Teaching-Software-Analysis
-
+This part is applicable to both Ubuntu/Debian and MacOS. Grab the SVF sources.
 Grab the Teaching-Software-Analysis sources.
 ```
 $ git clone https://github.com/SVF-tools/Teaching-Software-Analysis
@@ -79,7 +81,9 @@ $ make
 
 Congratulations! All built.
 
-## 5 - Running and debugging your assignments
+## 4 - Running and debugging your assignments
+
+This part is applicable to both Ubuntu/Debian and MacOS. Grab the SVF sources.
 
 If you take a peak in the `bin` directory, you can see your assignments, the hello world program, and the svfir program. To run the hello world program for example, you can
 ```
@@ -93,30 +97,71 @@ To debug assignments, simply run your assignment with a debugger (like LLDB or G
 $ lldb ./bin/hello
 ```
 
+
 Some resources on LLDB:
 * [Tutorial](https://lldb.llvm.org/use/tutorial.html)
 * [A simpler tutorial](https://aaronbloomfield.github.io/pdr/tutorials/02-lldb/index.html)
 * [LLDB for GDB users (useful reference even for those new to either)](https://lldb.llvm.org/use/map.html)
 
-## 6 - Build and debug in VSCode on Apple M1 (optional)
+## 5. - Run with VSCode
 
-Install the **CodeLLDB** extension in VSCode. It looks like:
+VSCode is a source-code editor. This part is applicable to both Ubuntu/Debian and MacOS. Grab the SVF sources.
 
-[[https://i.imgur.com/RqAq0wx.png|width=500px]]
+### Install VSCode
 
-Still in the same `Teaching-Software-Verification` directory we created in Section 5, replace the contents of:
-* `.vscode/launch.json` with:
+  - Visual Studio Code is a source-code editor. It can be installed by downloading it from the official website `https://code.visualstudio.com/`.
+
+### Install VSCode Plugins C/C++
+
+  - Install the necessary extensions for C/C++ development in VSCode, like the Microsoft C/C++ extension for IntelliSense, debugging, and code browsing.
+
+![step6](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/94fff8b0-9e48-4639-95d5-0be71018e6e2)
+
+6. **Setup VSCode CMake build**
+    - Guide on how to set up the CMake build system within VSCode, including configuring tasks and launch JSON files for building and debugging.
+    - First, open the project under the project folder `Teaching-Software-Analysis`.
+    - Then, open the file `.vscode/tasks.json` and add the following content.
+
+The following is the default content.
+
+```json
+{
+    "tasks": [
+        {
+            "label": "C/C++: cpp build active file",
+            "type": "shell",
+            "command": "cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=/Users/z5489735/2023/Teaching/SVF -DLLVM_DIR=/Users/z5489735/2023/Teaching/SVF/llvm-16.0.0.obj -DZ3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj . && make",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Task generated by Debugger."
+        }
+    ],
+    "version": "2.0.0"
+}
 ```
+
+We need to change the `command` field according to the installation path of LLVM and Z3. The `SVF_DIR` should be the path of the SVF source code. The `LLVM_DIR` and `Z3_DIR` should be the installation path of LLVM and Z3 respectively.
+
+For example. If your `LLVM_DIR` is `/Users/z5489735/2023/Teaching/SVF/llvm-16.0.0.obj` and the `Z3_DIR` is `/Users/z5489735/2023/Teaching/SVF/z3.obj`, then the `command` field should be changed to `cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=/Users/z5489735/2023/SVF/ -DLLVM_DIR=/opt/homebrew/Cellar/llvm@16/16.0.6/ -DZ3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj . && make`.
+
+
+And for `launch.json`, we need to change the `gdb` to `lldb` as the follwoing.
+
+```json
 {
     "version": "0.2.0",
     "configurations": [
         {
             "name": "(lldb) Launch",
-            "type": "lldb",
+            "type": "cppdbg",
             "request": "launch",
-            // Please change to executable of your working assignment e.g. Assignment-1: assign-1
-            "program": "${workspaceFolder}/bin/assign-3",
-            "args": ["-stat=false"], // may input the test llvm bc file or other options may use
+            "program": "${workspaceFolder}/bin/hello",
+            "args": [], 
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
             "environment": [],
@@ -133,57 +178,9 @@ Still in the same `Teaching-Software-Verification` directory we created in Secti
     ]
 }
 ```
-* `.vscode/tasks.json` with:
-```
-{
-    "tasks": [
-        {
-            "label": "C/C++: cpp build active file",
-            "type": "shell",
-            "command": "make",
-            "options": {
-                "cwd": "${workspaceFolder}"
-            },
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "detail": "Task generated by Debugger."
-        }
-    ],
-    "version": "2.0.0"
-}
-```
-* `.vscode/c_cpp_properties.json` with:
-```
-{
-    "configurations": [
-        {
-            "name": "Linux",
-            "includePath": [
-                "${workspaceFolder}/../SVF/**",
-                "${workspaceFolder}/**"
-            ],
-            "defines": [],
-            "compilerPath": "/usr/bin/clang",
-            "cStandard": "gnu11",
-            "cppStandard": "gnu++14",
-            "intelliSenseMode": "macos-clang-arm64",
-            "macFrameworkPath": [
-                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
-            ]
-        }
-    ],
-    "version": 4
-}
-```
-* `.vscode/settings.json` with:
-```
-```
-(i.e., make it empty.)
 
-Now you can follow Section 2 from the [Docker/VSCode instructions](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Installation-of-Docker,-VSCode-and-its-extensions).
+Then Click `Run And Debug` and click the triangle button to start the build process.
+![step10](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/d1388cb7-782e-40d8-81aa-b3153a04dbd9)
 
-**Note**: if an assertion is triggered, as is usually the case with failed test cases, the debugger will take you to some scary assembly (actually where the code stopped execution in some system library). Don't fret, you can still move around the call stack to someplace more familiar.
-
-[[https://i.imgur.com/2WpwXA6.png|width=500px]]
+If success you can see the following output from the `DEBUG CONSOLE`.
+![step10-2](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/074d792a-f5b6-4651-a555-8dea2d07c3e0)
