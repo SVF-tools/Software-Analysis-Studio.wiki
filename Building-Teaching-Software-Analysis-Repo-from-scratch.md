@@ -62,7 +62,7 @@ $ cd ..
 
 ## 3 - Build Teaching-Software-Analysis
 
-This part is applicable to both Ubuntu/Debian and MacOS. Grab the SVF sources.
+This part is applicable to both Ubuntu/Debian and MacOS. 
 Grab the Teaching-Software-Analysis sources.
 ```
 $ git clone https://github.com/SVF-tools/Teaching-Software-Analysis
