@@ -22,7 +22,7 @@ CodeGraph/
 ```
 cd /home/SVF-tools/Teaching-Software-Analysis/CodeGraph
 clang -S -c -O0 -fno-discard-value-names -emit-llvm src/swap.c -o swap.ll
-opt -S -mem2reg swap.ll -o swap.ll
+opt -S -p=mem2reg swap.ll -o swap.ll
 ```
 
 #### Option 2:  Generate LLVM IR via `compile.sh`
