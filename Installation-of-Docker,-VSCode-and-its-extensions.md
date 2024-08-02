@@ -4,7 +4,6 @@
      - If you have installation problems on Windows. Please refer to [windows-docker-problem-solutions](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Windows-docker-installation)
 - [Install VSCode](https://code.visualstudio.com/download)
      - For further using and learning VSCode - [Learn to code with VSCode](https://code.visualstudio.com/learn)
-- If you are using M1/M2-chip machine and need debug/step-in your machine, please refer to [GCP](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)#problem-debugging-with-the-m1-chip-does-not-work) and [M1/M2-build](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Troubleshooting-for-VSCode-configuration#m1m2-chip-mac) then follow this wiki later.
 # 1. Working with VSCode in Docker containers
 
 ### 1.1 Install extensions in VSCode
@@ -24,13 +23,16 @@
 ### 1.2 Pull the pre-built image in Docker hub
 #### Step1: Enter the command in cmd or terminal (shortcut to open a terminal: Ctrl+`):  
 
-`docker pull svftools/teaching-software-analysis:latest`
+- Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker pull svftools/teaching-software-analysis:latest` 
+
+- Mac ARM (M1-M3 chips): `docker pull svftools/teaching-software-analysis:latest-aarch64` 
 
 #### Step2: Create and run a container of the image: 
 
-- Mac & Linux: `docker run -itd svftools/teaching-software-analysis:latest /bin/bash`
+- Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker run -itd svftools/teaching-software-analysis:latest /bin/bash`
 
-- Windows: `docker run -itd svftools/teaching-software-analysis:latest `
+- Mac ARM (M1-M3 chips): `docker run -itd svftools/teaching-software-analysis:latest-aarch64 /bin/bash`
+
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/pullDockerImage.png|width=400px]]
 
