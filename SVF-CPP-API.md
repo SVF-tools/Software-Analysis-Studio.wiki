@@ -15,9 +15,8 @@
 |------|------------------------------------------|
 |[ICFGNode::toString](https://github.com/SVF-tools/SVF/blob/671a1c62e0cfb1a835825a69ed7c9c88ea74e21c/include/Graphs/ICFGNode.h#L127)|return the content of this ICFGNode in the form of a string consisting of the nodeID, llvm instructions ...|
 |[SVF::ICFGNode::getSVFStmts]()|return a list of program statements residing in this ICFGNode|
-|[SVF::CallICFGNode::getCallSite]() | return the LLVM callsite | 
-|[SVF::RetICFGNode::getCallSite]()| return the LLVM callsite |
 |[SVF::CallICFGNode::getRetICFGNode]()| Given a CallICFGNode, return its corresponding RetICFGNode |
+|[SVF::RetICFGNode::getCallICFGNode]()| Given a RetICFGNode, return its corresponding CallICFGNode |
 |[SVF::RetICFGNode::getActualRet]()| Get the return variable (SVFVar) of this RetICFGNode |
 |[SVF::CallICFGNode::getActualParms]()| Get all the actual parameters of this CallICFGNode |
 
@@ -28,8 +27,6 @@
 |SVF::ICFGEdge::isIntraCFGEdge| return true if it is an intra-procedural edge|
 |SVF::ICFGEdge::isCallCFGEdge| return true if it is a call edge|
 |SVF::ICFGEdge::isRetCFGEdge | return true if it is a return edge|
-|SVF::CallCFGEdge::getCallSite| return its corresponding llvm call instruction|
-|SVF::RetCFGEdge::getCallSite| return its corresponding llvm call instruction|
 
 
 ## [Worklist operations]()
@@ -165,20 +162,5 @@ Two pointers (SVFVars) are aliases if their points-to sets share common object(s
            `NodeID: 15\nIntraICFGNode ID: 15   store i32 1, i32* %a, align 4 \{fun: main\}}`
 
 -----
-
-#### inline const Instruction* CallICFGNode::getCallSite() const
-- return the LLVM call instruction 
-
-    For example, 
-    
-    Assuming that `CallICFGNode*` `v` is `%call = call i32 (...) @sink()`, you can use `v->getCallSite() ` to fetch its LLVM call instruction.
-
-#### inline const Instruction* RetICFGNode::getCallSite() const
-- return the LLVM call instruction, similar as that of `CallICFGNode`.
-
------
-
-#### inline const Instruction* RetCFGEdge::getCallSite
-- return its corresponding llvm call instruction 
 
 
