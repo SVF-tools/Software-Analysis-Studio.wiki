@@ -13,8 +13,6 @@ $tree Assignment-4
 ```
 ## 1. Get the latest Assignment-4 code template
 
-[[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/Update.png|width=600px]]
-
 Make sure to [switch your program to `assign-4`](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
 
 ## 2. Assignment 4 task
