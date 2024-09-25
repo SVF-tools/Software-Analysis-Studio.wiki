@@ -12,10 +12,6 @@ $tree Assignment-4
         |-- test1.c
 ```
 ## 1. Get the latest Assignment-4 code template
-#### * Before coding, please type `cd $HOME/Teaching-Software-Analysis` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
-
-
-##### If `git pull` fails due to the conflict with your local changes, type `git stash` to store your current code in a temporal branch and type `git pull ` again. If you want to retrieve your code back, type `git stash pop`.
 
 [[https://raw.githubusercontent.com/SVF-tools/Teaching-Software-Analysis/images/Update.png|width=600px]]
 
