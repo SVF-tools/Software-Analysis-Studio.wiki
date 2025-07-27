@@ -1,36 +1,102 @@
 ## Assignment-3 folder layout
+```text
+Assignment-3
+|-- CPP
+|   |-- Assignment-3.cpp
+|   |-- Assignment-3.h
+|   |-- CMakeLists.txt
+|   `-- test.cpp
+|-- Python
+|   |-- AndersenPTA.py
+|   |-- Assignment1.py
+|   |-- Main.py
+|   |-- Test.py
+`-- Tests
+    |-- SrcSnk.txt
+    `-- testcases
+        |-- icfg
+        |   |-- test1.c
+        |   |-- test1.ll
+        |   |-- test2.c
+        |   `-- test2.ll
+        |-- pta
+        |   |-- test1.c
+        |   |-- test1.ll
+        |   |-- test2.c
+        |   |-- test2.ll
+        |   |-- test3.c
+        |   |-- test3.ll
+        |   |-- test4.c
+        |   `-- test4.ll
+        `-- taint
+            |-- test1.c
+            |-- test1.ll
+            |-- test2.c
+            `-- test2.ll
+
+
 ```
-$tree Assignment-3
-|-- Assignment-3.cpp
-|-- Assignment-3.h
-|-- CMakeLists.txt
-|-- Test3.cpp
-`-- testcase
-    |-- bc
-    |   |-- CI-global.ll
-    |   `-- CI-local.ll
-    `-- src
-        |-- CI-global.c
-        `-- CI-local.c
-```
-## 1. Get the latest assignment-3 code template
+### Before You Start
 
-Make sure to [switch your program to `assign-3`](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+Each assignment (Assignment 1, 2, and 3) is provided in two versions: one in C++ and one in Python.  
+You only need to complete **one** version — feel free to choose the language you’re more comfortable with (though C++ is recommended for you to understand/debug into SVF).
 
-## 2. Assignment 3 task
-1. Implement the `solveWorklist` method of class `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-3/Assignment-3.cpp)
-2. Pass the test without any assertion by [`Test3.cpp`](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-3/Test3.cpp)
-3. Submit `Assignment-3.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are publicly available. Here, we only provided limited test cases in `Test3.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+For C++ examples, **Visual Studio Code (VSCode)** is used as the example IDE. For configuration details, please refer to [`this section`](Configure-IDE).  
 
-#### *You will be working on `Assignment-3.cpp` only and there is **NO** need to modify other files under the Assignment-3 folder
 
-## 3. Debugging and test cases.
-Please follow SVF APIs including [worklist operations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#worklist-operations),  [points-to sets operations](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#points-to-set-operations) (e.g., union/add operations), retrieving the attributes of [ConstraintGraph, ConstraintNode and ConstraintEdge](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API#constraintgraph-constraintnode-and-constraintedge) in your Andersen's analysis implementation. 
+## 1. Get the latest Assignment-3 code template
+#### * Before coding, please type `cd $HOME/Software-Security-Analysis` and `git pull` in your terminal to make sure you always have the latest version of the code template before each assignment.
 
-We provide [three test cases with their corresponding LLVM bc files](https://github.com/SVF-tools/Teaching-Software-Analysis/tree/main/Assignment-3/testcase). 
+If `git pull` fails due to the conflict with your local changes, type `git stash` to store your current code in a temporary branch and type `git pull ` again. If you want to retrieve your code, type `git stash pop`.
 
-You are encouraged to write more test cases by writing your own C programs. Similar to our test cases, a C program you write will need to use `MAYALIAS` or `NOALIAS` methods to indicate the ground truth or oracle of a correct analysis (see [here](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-3/testcase/src/CI-local.c#L6)). Once after executing Andersen's analysis, SVF will automatically check the points-to results from Andersen against the ground truth you provided (via `MAYALIAS` or `NOALIAS`).
+[[https://github.com/SVF-tools/Software-Security-Analysis/blob/slides/images/GitPull.png|width=600px]]
+
+## 2. Assignment 3 coding task
+
+#### - Implement the following methods of class `ICFGTraversal` and `AndersenPTA` in [`Assignment-3.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-3/CPP/Assignment-3.cpp) by using some SVF APIs[`For C++`](SVF-CPP-API)
 
 
 
- 
+|Function|Description|Marks|
+|-|-|-|
+|`readSrcSnkFromFile`|Identify sources and sinks by parsing APIs in `SrcSnk.txt` for reachability analysis|20%|
+|`reachability`|Context-sensitive reachability analysis on the ICFG|30%|
+|`solveWorklist`|Field-sensitive inclusion-based points-to analysis (Andersen's analysis)|30%|
+|`aliasCheck`|Check aliases of the two variables at source and sink. Two variables <br> are aliases if their points-to sets have at least one overlapping element. |20%|
+
+#### - Tainted Information Flow:
+Given a _tainted_ source `v1@src` (variable `v1` at program point `src`), we say that a sink `v2@snk` is also _tainted_ if both the following conditions satisfy: (1) `src` reaches `snk` on the ICFG via context-sensitive reachability analysis, and (2) pts(`v1`) ∩ pts(`v2`) ≠ ∅ inferred by Andersen's field-sensitive analysis. Note that in this assignment, `v1` is the `return value`(you can see API for C++ [here](SVF-CPP-API#icfgnode) or Python [here](Pysvf-API#ICFGNode)) when calling a source function, and `v2` is any `argument`(C++ API [here](SVF-CPP-API#icfgnode) or Python API [here](Pysvf-API#ICFGNode)) of the sink function.
+
+#### - Tips for implementing `reachability` and `solve_worklist`.
+The implementation of `reachability` differs from the one in Lab-Exercise-1 in that the paths collected need to be feasible in terms of context sensitivity (calls and returns ICFGNodes must match on each program path). The implementation of `solve_worklist` also differs from the one in Lab-Exercise-1 by following an additional field-sensitive rule, which distinguishes fields of each struct but is array-insensitive (treating all elements of an array as one object). Please refer to  C++ API [here](SVF-CPP-API#svfconstraintgraphgetgepobjvar)  or Python API [here](Pysvf-API#ConstraintGraphgetGepObjVar) to obtain a field object (`getGepObjVar`) given a struct object and a field index. The constraint solving stops until a fixed point is reached (i.e., no new COPY edges are added and the points-to sets are unchanged). No particular order when resolving edges is needed when performing the constraint solving.
+
+|C-like form|Constraint form|Solving rule|Explaination|
+|-|-|-|-|
+|p = &o|p <--ADDR-- o   |  pts(p) = pts(p) ∪ {o} | add `o` into `p`'s points-to set|
+|q = p|q <--COPY-- p   |  pts(q) = pts(q) ∪ pts(p) | union `p`'s points-to set into `q`'s one|
+|q = *p| q <--LOAD-- p   |  for each o ∈ pts(p) : add q <--COPY-- o | for each `o` in `p`'s points-to set, add a COPY edge from `o` to `q` (if it is not on the graph)|
+|*p = q| p <--STORE-- q  |  for each o ∈ pts(p) : add o <--COPY-- q | for each `o` in `p`'s points-to set, add a COPY edge from `q` to `o` (if it is not on the graph)|
+|q = &p->fld | q <--GEP, fld-- p    |  for each o ∈ pts(p) : pts(q) = pts(q) ∪ {o.fld} | for each `o` in `p`'s points-to set, add `o`'s field object `o.fld` into `q`'s points-to set
+
+#### - How to Test Your Implementation (Sanity Checks)
+For C++ testing methods, refer to [this section](Assignment-3-CPP#running-tests).  
+For Python testing methods, refer to [this section](Assignment-3-Python#running-tests).  
+
+
+
+#### - Debugging Tips for ICFG (How to Visualize Your `.ll` File)
+For C++ visualization methods, refer to [this section](Assignment-3-CPP#--debugging-tips-for-icfg).  
+For Python visualization methods, refer to [this section](Assignment-3-Python#-workflow-convert-cc-to-svg-for-icfg-visualization).  
+
+
+#### - Upload Instructions
+For C++, see the upload instructions [here](Assignment-3-CPP#submitting-your-work).  
+For Python, see the upload instructions [here](Assignment-3-Python#submitting-your-work).  
+
+
+---
+
+## 3. Configuration & Debugging
+
+For C++ configuration and debugging, refer to [this section](Assignment-3-CPP#3-configuration--debugging).  
+For Python configuration and debugging, refer to [this section](Assignment-3-Python#3-configuration--debugging).  
