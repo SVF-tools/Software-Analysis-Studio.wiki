@@ -1,16 +1,20 @@
 
 ## Contents
-|#|Slides|Exercise/Reading|Assignment|
-|-|------|------------------------------------------|--------|
-|0|Configure Programming Environment using VSCode and Docker|[Configure IDE](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions)| |
-|1|Introduction to Software Analysis|  | |
-|2|C++ Programming Practice and Graph Algorithms| |[Assignment-1](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-1)| |
-|3|LLVM Compiler and Intermediate Representation| | |
-|4|Graph Representation of Code| [CodeGraphs](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/CodeGraphs)| |
-|5| Control Dependence| [SVF APIs](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API)|[Assignment-2](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-2)|
-|6| Data Dependence|[SVF APIs](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/SVF-CPP-API) |[Assignment-3](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-3)|
-|7| Information Flow Tracking| |[Assignment-4](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-4)| ||
-|8| Interprocedural Value-Flow Graph (optional) | ||
+| Week | Content | Assignment |
+|------|---------|------------|
+| Week 1  | Introduction to software analysis and verification | [Assignment-1 (15%)](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-1) |
+| Week 2  | LLVM IR and graph representation of code            | - |
+| Week 3  | Control flow analysis                                | [Assignment-2 (15%)](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-2) |
+| Week 4  | Data flow analysis                                   | - |
+| Week 5  | Information flow tracking                            | [Assignment-3 (35%)](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-3) |
+| Week 6  | Software vulnerability and assertion-based verification | - |
+| Week 7  | Code Verification and Predicate Logic                | - |
+| Week 8  | Z3                                                   | - |
+| Week 9  | Static Symbolic Execution                            | [Assignment-4 (35%)](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Assignment-4) |
+| Week 10 | Student presentation for A3                          | - |
+| Week 11 | Advanced topic (Industry + research landscape)       | - |
+| Week 12 | Student presentation for A4                          | - |
+
 
 
 
