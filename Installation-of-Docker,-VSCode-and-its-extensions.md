@@ -34,7 +34,7 @@
 - Mac ARM (M1-M3 chips): `docker run -itd svftools/software-analysis-studio:latest-arm64 /bin/bash`
 
 
-[[https://raw.githubusercontent.com/SVF-tools/software-analysis-studio/images/pullDockerImage.png|width=400px]]
+<img width="868" height="370" alt="image" src="https://github.com/user-attachments/assets/65d2c36e-aa20-4288-afeb-4e2531a7e647" />
 
 
 #### For further reading and using Docker: [Build docker image of the software-analysis-studio project using Dockerfile](https://github.com/SVF-tools/software-analysis-studio/wiki/Other-ways-to-build-docker-image-of-SVF-example-project) 
