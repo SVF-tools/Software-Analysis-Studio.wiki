@@ -21,7 +21,7 @@ $tree Assignment-1
 You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/assign-1"` in
 launch.json in order to run and debug
 
-[[https://raw.githubusercontent.com/charles32110/svfpic/main/launch1.png|width=800px]]
+<img width="589" height="381" alt="image" src="https://github.com/user-attachments/assets/a8b9b658-14f8-445e-a5cb-cf872b78f178" />
 
 
 ### 3. Debug your code
