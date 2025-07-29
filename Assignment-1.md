@@ -18,7 +18,7 @@ $tree Assignment-1
 
 ## 2. Configuration && debugging 
 ### 1. [launch.json](https://github.com/SVF-tools/Teaching-Software-Analysis/edit/main/.vscode/launch.json)
-You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/assign-1"` in
+You need to set the `"program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/ass1"` and arg as "${workspaceFolder}/Assignment-1/test-exes/test1.graph.txt" in
 launch.json in order to run and debug
 
 <img width="589" height="381" alt="image" src="https://github.com/user-attachments/assets/a8b9b658-14f8-445e-a5cb-cf872b78f178" />
