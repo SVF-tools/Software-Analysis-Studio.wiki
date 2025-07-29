@@ -14,7 +14,8 @@ CodeGraph/
 ## 1. Get the latest code template
 #### * Before coding, please type `cd $HOME/Software-Analysis-Studio` and `git pull` in your terminal to make sure you always have the latest version of the code template.
 
-[[https://raw.githubusercontent.com/SVF-tools/Software-Analysis-Studio/images/Update.png|width=600px]]
+<img width="423" height="85" alt="image" src="https://github.com/user-attachments/assets/3e5b2623-1ee2-4a63-ab38-601e9688ba9d" />
+
 
 ## 2. LLVM IR Generation
 #### * Use `control + ~` to call out command line
