@@ -1,4 +1,4 @@
-These are instructions for building LLVM, SVF, and the assignments (Teaching-Software-Analysis) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker, the image, or VSCode (M1 Macs currently do).
+These are instructions for building LLVM, SVF, and the assignments (Software-Analysis-Studio) from scratch. This is useful if you like to work with your own editor or terminal or have trouble with Docker, the image, or VSCode (M1 Macs currently do).
 
 ## 0 - Pre-requisites
 
@@ -41,7 +41,7 @@ Build. This should take a few minutes (LLVM build may take over 10 mins).
 $ bash build.sh
 ```
 
-Save the full path to our SVF build in a variable (which will be used to build Teaching-Software-Analysis next).
+Save the full path to our SVF build in a variable (which will be used to build Software-Analysis-Studio next).
 ```
 $ bash setup.sh
 ```
@@ -60,13 +60,13 @@ Finally, move up a level.
 $ cd ..
 ```
 
-## 3 - Build Teaching-Software-Analysis
+## 3 - Build Software-Analysis-Studio
 
 This part is applicable to both Ubuntu/Debian and MacOS. 
-Grab the Teaching-Software-Analysis sources.
+Grab the Software-Analysis-Studio sources.
 ```
-$ git clone https://github.com/SVF-tools/Teaching-Software-Analysis
-$ cd Teaching-Software-Analysis
+$ git clone https://github.com/SVF-tools/Software-Analysis-Studio
+$ cd Software-Analysis-Studio
 ```
 
 Configure. We use the `Debug` build type to make debugging your assignments easier.
@@ -115,11 +115,11 @@ VSCode is a source-code editor. This part is applicable to both Ubuntu/Debian an
 
   - Install the necessary extensions for C/C++ development in VSCode, like the Microsoft C/C++ extension for IntelliSense, debugging, and code browsing.
 
-![step6](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/94fff8b0-9e48-4639-95d5-0be71018e6e2)
+![step6](https://github.com/SVF-tools/Software-Analysis-Studio/assets/23625746/94fff8b0-9e48-4639-95d5-0be71018e6e2)
 
 6. **Setup VSCode CMake build**
     - Guide on how to set up the CMake build system within VSCode, including configuring tasks and launch JSON files for building and debugging.
-    - First, open the project under the project folder `Teaching-Software-Analysis`.
+    - First, open the project under the project folder `Software-Analysis-Studio`.
     - Then, open the file `.vscode/tasks.json` and add the following content.
 
 The following is the default content.
@@ -180,7 +180,7 @@ And for `launch.json`, we need to change the `gdb` to `lldb` as the follwoing.
 ```
 
 Then Click `Run And Debug` and click the triangle button to start the build process.
-![step10](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/d1388cb7-782e-40d8-81aa-b3153a04dbd9)
+![step10](https://github.com/SVF-tools/Software-Analysis-Studio/assets/23625746/d1388cb7-782e-40d8-81aa-b3153a04dbd9)
 
 If success you can see the following output from the `DEBUG CONSOLE`.
-![step10-2](https://github.com/SVF-tools/Teaching-Software-Analysis/assets/23625746/074d792a-f5b6-4651-a555-8dea2d07c3e0)
+![step10-2](https://github.com/SVF-tools/Software-Analysis-Studio/assets/23625746/074d792a-f5b6-4651-a555-8dea2d07c3e0)

@@ -5,10 +5,10 @@ If you have the error message in the following image. Please make sure your VSCo
 
 
 ## M1/M2-chip Mac
-If you are using M1 chip Mac, you may not be able to debug using the default docker image. [Building from scratch](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
+If you are using M1 chip Mac, you may not be able to debug using the default docker image. [Building from scratch](https://github.com/SVF-tools/software-analysis-studio/wiki/Building-software-analysis-studio-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
 
-You can also set up Teaching-Software-Analysis
- using [Google Computing Platform](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
+You can also set up software-analysis-studio
+ using [Google Computing Platform](https://github.com/SVF-tools/software-analysis-studio/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
 
 ## No rule to make target `.../MacOSX11.0.sdk/usr/lib/libcurses.tbd`
 - Download [MacOSX11.3.sdk](https://github.com/phracker/MacOSX-SDKs/tree/master/MacOSX11.3.sdk) and put it under the directory `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`
