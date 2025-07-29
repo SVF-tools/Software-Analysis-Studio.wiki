@@ -18,7 +18,7 @@ $tree Assignment-2
 ```
 ## 1. Get the latest assignment-2 code template
 
-Make sure to [switch your program to `assign-2`](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+Make sure to [switch your program to `ass2`](https://github.com/SVF-tools/Teaching-Software-Analysis/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
 
 ## 2. Assignment 2 task
 1. Implement `DFS` methods of class `ICFGTraversal` in [`Assignment-2.cpp`](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-2/Assignment-2.cpp)
