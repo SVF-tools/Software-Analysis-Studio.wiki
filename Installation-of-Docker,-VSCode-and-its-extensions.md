@@ -25,13 +25,13 @@
 
 - Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker pull svftools/software-analysis-studio:latest` 
 
-- Mac ARM (M1-M3 chips): `docker pull svftools/software-analysis-studio:latest-aarch64` 
+- Mac ARM (M1-M3 chips): `docker pull svftools/software-analysis-studio:latest-arm64` 
 
 #### Step2: Create and run a container of the image: 
 
 - Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker run -itd svftools/software-analysis-studio:latest /bin/bash`
 
-- Mac ARM (M1-M3 chips): `docker run -itd svftools/software-analysis-studio:latest-aarch64 /bin/bash`
+- Mac ARM (M1-M3 chips): `docker run -itd svftools/software-analysis-studio:latest-arm64 /bin/bash`
 
 
 [[https://raw.githubusercontent.com/SVF-tools/software-analysis-studio/images/pullDockerImage.png|width=400px]]
