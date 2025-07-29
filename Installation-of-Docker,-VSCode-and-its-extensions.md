@@ -44,7 +44,8 @@
 
 Right click the container item and select 'Attach to Visual Studio Code'
 
-[[https://raw.githubusercontent.com/SVF-tools/software-analysis-studio/images/openContainer.jpg|width=400px]]
+<img width="791" height="559" alt="image" src="https://github.com/user-attachments/assets/b54d6921-b21f-4b2f-898f-299a367c6e3e" />
+
 
 #### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/software-analysis-studio`
 [[https://raw.githubusercontent.com/SVF-tools/software-analysis-studio/images/workingDirectory.png|width=400px]]
