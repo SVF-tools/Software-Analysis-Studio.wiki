@@ -72,4 +72,4 @@ Right click the container item and select 'Attach to Visual Studio Code'
 
 ## 2.1 Switching programs
 
-When working on different assignments, change the `"program"` field in [`launch.json`](https://github.com/SVF-tools/software-analysis-studio/blob/main/.vscode/launch.json) (line 9). Values can be `assign-1` for Assignment 1, `assign-2` for Assignment 2, `assign-3` for Assignment 3, `assign-4` for Assignment 4, `hello` for the hello world program, and `codegraph` for the code graph project.
+The default [`launch.json`](https://github.com/SVF-tools/software-analysis-studio/blob/main/.vscode/launch.json) configuration runs `${workspaceFolder}/bin/hello`. When working on an assignment, change `"program"` to the corresponding executable (`ass1`, `ass2`, `ass3`, or `ass4`) and update `"args"` as described on that assignment's Wiki page. Use `codegraph` for the CodeGraph project.
