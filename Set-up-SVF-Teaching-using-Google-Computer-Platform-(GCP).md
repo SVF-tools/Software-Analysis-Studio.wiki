@@ -55,4 +55,4 @@
 
 [[https://github.com/charles32110/svfpic/blob/main/M1login.png|width=400px]]
 ----
-#### Now you should be all set with the GCP virtual machine, then you can follow the [Configure IDE](https://github.com/SVF-tools/SVF-Teaching/wiki/Installation-of-Docker,-VSCode-and-its-extensions) in the same way to debug.
+#### Now you should be all set with the GCP virtual machine. Follow [Configure IDE](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/Installation-of-Docker,-VSCode-and-its-extensions) to configure debugging.

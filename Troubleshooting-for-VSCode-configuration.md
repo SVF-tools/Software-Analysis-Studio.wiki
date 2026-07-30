@@ -1,14 +1,13 @@
 ## Wrong Working Directory
-If you have the error message in the following image. Please make sure your VSCode is working under the correct folder. Click “File” -> “Folder”  then switch to  "/home/SVF-tools/SVF-Teaching/ “ as your current working directory.
+If you have the error message in the following image, make sure VSCode is working under the correct folder. Click `File` -> `Open Folder...`, then open `/home/SVF-tools/Software-Analysis-Studio`.
 
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/44681631013851_.pic.jpg|width=600px]]
 
 
-## M1/M2-chip Mac
-If you are using M1 chip Mac, you may not be able to debug using the default docker image. [Building from scratch](https://github.com/SVF-tools/software-analysis-studio/wiki/Building-software-analysis-studio-Repo-from-scratch) is useful for those on systems not fully supported right now (M1 Mac is probably the most common) or those who want to use their own tooling rather than VSCode.
+## Apple silicon Macs
+Apple silicon is supported by the ARM64 image. Pull `svftools/software-analysis-studio:latest-arm64` and create the container with the GDB permissions shown on the [installation page](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/Installation-of-Docker,-VSCode-and-its-extensions#12-pull-the-pre-built-image-in-docker-hub).
 
-You can also set up software-analysis-studio
- using [Google Computing Platform](https://github.com/SVF-tools/software-analysis-studio/wiki/Set-up-SVF-Teaching-using-Google-Computer-Platform-(GCP)).
+You can also [build from scratch](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/Building-Teaching-Software-Analysis-Repo-from-scratch) if you prefer to use your own tools instead of Docker and VSCode.
 
 ## No rule to make target `.../MacOSX11.0.sdk/usr/lib/libcurses.tbd`
 - Download [MacOSX11.3.sdk](https://github.com/phracker/MacOSX-SDKs/tree/master/MacOSX11.3.sdk) and put it under the directory `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`
@@ -24,13 +23,18 @@ We should be able to trust these system libraries and so we don't need to debug 
 
 ## Squiggly Lines
 1) In the settings, set the C_Cpp Intelli Sense Engine field to Default (search for C_Cpp.intelliSenseEngine).
-2) In the file .vscode/c_cpp_properties.json, change
-line 13 to
-"compilerPath": "/usr/bin/g++",
-line 16 to
-"intelliSenseMode": "linux-gcc-x64"
+2) In `.vscode/c_cpp_properties.json`, set `"compilerPath": "/usr/bin/g++"` and remove any fixed `intelliSenseMode` value so the extension can detect the container architecture automatically.
 
 
 ## Update and reload the latest docker image 
-If you have any compilation errors when setting up your IDE, resolve it by reloading the latest docker image in your VSCode following this [page](https://github.com/SVF-tools/Teaching-Software-Verification/wiki/Update-to-the-latest-Docker-Image)
+Pull the appropriate image for your machine:
 
+```sh
+# x86_64
+docker pull svftools/software-analysis-studio:latest
+
+# Apple silicon / ARM64
+docker pull svftools/software-analysis-studio:latest-arm64
+```
+
+Pulling an image does not update an existing container. Back up any files stored only inside the old container, remove that container, and create a new one using the commands on the [installation page](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/Installation-of-Docker,-VSCode-and-its-extensions#12-pull-the-pre-built-image-in-docker-hub).

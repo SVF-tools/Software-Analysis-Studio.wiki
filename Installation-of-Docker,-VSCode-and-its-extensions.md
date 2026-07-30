@@ -50,19 +50,19 @@ Right click the container item and select 'Attach to Visual Studio Code'
 <img width="791" height="559" alt="image" src="https://github.com/user-attachments/assets/b54d6921-b21f-4b2f-898f-299a367c6e3e" />
 
 
-#### If you can't see the working directory, please select `file -> open (folder)... ` then enter the `/home/SVF-tools/software-analysis-studio`
+#### If you can't see the working directory, please select `file -> open (folder)... ` then enter `/home/SVF-tools/Software-Analysis-Studio`
 [[https://raw.githubusercontent.com/SVF-tools/software-analysis-studio/images/workingDirectory.png|width=400px]]
 
 -----
 ### 1.4 Install/Enable C/C++ extension in container
 #### - To install the extension, open the Extensions view (MAC: ⇧⌘X, Windows: Ctrl+Shift+X, Linux: Ctrl+Shift+X)
-#### - Search for `C/C++ ` and select Docker extension authored by Microsoft.
+#### - Search for `C/C++` and select the C/C++ extension authored by Microsoft.
 [[https://raw.githubusercontent.com/charles32110/svfpic/main/installC:C++Ext.png|width=400px]]
 
 ----
 # 2. Run and debug your program
 - VSCode's built-in debugger helps your editing, compilation and debugging.
-- SVF-Teaching has prepared configurations in [`launch.json`](https://github.com/SVF-tools/SVF-Teaching/edit/main/.vscode/launch.json) to  debug [hello.cpp](https://github.com/SVF-tools/SVF-Teaching/blob/main/HelloWorld/hello.cpp)
+- Software-Analysis-Studio provides a [`launch.json`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/.vscode/launch.json) configuration to debug [`hello.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/HelloWorld/hello.cpp).
 - Take a look at [this page](https://github.com/SVF-tools/software-analysis-studio/wiki/Troubleshooting-for-VSCode-configuration) which contains several  troubleshootings when configuring VSCode debugging environment.
 - More information [VSCode-debugging](https://code.visualstudio.com/docs/editor/debugging)
 

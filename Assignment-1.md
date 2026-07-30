@@ -3,21 +3,25 @@
 $tree Assignment-1
 ├── Assignment-1.cpp
 ├── Assignment-1.h
-├── Test1.cpp
 ├── CMakeLists.txt
+└── test-exes
+    ├── Test.cpp
+    ├── test1.graph.txt
+    ├── test2.graph.txt
+    └── test3.graph.txt
 ```
 
 ## 1. Assignment 1 coding task
 
-- Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-1/Assignment-1.cpp). 
-- Pass the test without any assertion by [`Test1.cpp`](https://github.com/SVF-tools/Teaching-Software-Analysis/blob/main/Assignment-1/Test1.cpp)
-- Submit `Assignment-1.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Unfortunately, our internal tests are not publicly available. Here, we only provided one test case in `Test1.cpp`. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+- Implement methods `printPath` and `DFS` of class `GraphTraversal` in [`Assignment-1.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-1/Assignment-1.cpp).
+- Pass the tests without any assertion using [`test-exes/Test.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-1/test-exes/Test.cpp).
+- Submit `Assignment-1.cpp` to canvas. Your implementation will be evaluated against our 10 internal tests. You will get the full marks if your code can pass them all. Our internal tests are not publicly available. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
 
 
 #### *You will be working on `Assignment-1.cpp` only and there is **NO** need to modify other files under the Assignment-1 folder
 
 ## 2. Configuration && debugging 
-### 1. [launch.json](https://github.com/SVF-tools/Teaching-Software-Analysis/edit/main/.vscode/launch.json)
+### 1. [launch.json](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/.vscode/launch.json)
 You need to set the "program" to be the executable file of Assignment 1, i.e., "${workspaceFolder}/bin/ass1" and arg as "${workspaceFolder}/Assignment-1/test-exes/test1.graph.txt" in
 launch.json in order to run and debug
 
@@ -53,4 +57,3 @@ launch.json in order to run and debug
 - https://www.learncpp.com
 - https://www.programiz.com/cpp-programming 
 - https://www.tutorialspoint.com/cplusplus/
-

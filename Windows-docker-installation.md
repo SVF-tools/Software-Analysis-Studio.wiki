@@ -40,9 +40,9 @@ Diagnostic id: 90B3DB52-FDE9-4770-AF95-0F87C69FE58D/20200517174003
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/wsl_2.png)
 ##### 3.3 After installation of Docker desktop, restart your PC
 
-#### 4. Enter `docker -v` to check the docker's version then `docker pull svftools/svf-teaching:latest` 
+#### 4. Enter `docker -v` to check Docker's version, then run `docker pull svftools/software-analysis-studio:latest`
 ![](https://raw.githubusercontent.com/charles32110/svfpic/main/dockercmd.png)
 
-#### Then run the docker container `docker run -itd svftools/svf-teaching:latest`
+#### Then create the container with the permissions required by GDB: `docker run -itd --cap-add=SYS_PTRACE --security-opt seccomp=unconfined svftools/software-analysis-studio:latest /bin/bash`
 
 ### Solution 2: [Stack-over-flow](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows)
