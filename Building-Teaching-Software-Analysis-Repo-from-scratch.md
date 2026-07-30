@@ -38,12 +38,12 @@ $ cd SVF
 
 Build. This should take a few minutes (LLVM build may take over 10 mins).
 ```
-$ bash build.sh
+$ bash build.sh debug
 ```
 
 Save the full path to our SVF build in a variable (which will be used to build Software-Analysis-Studio next).
 ```
-$ bash setup.sh
+$ bash setup.sh debug
 ```
 
 
@@ -130,7 +130,7 @@ The following is the default content.
         {
             "label": "C/C++: cpp build active file",
             "type": "shell",
-            "command": "cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=/Users/z5489735/2023/Teaching/SVF -DLLVM_DIR=/Users/z5489735/2023/Teaching/SVF/llvm-16.0.0.obj -DZ3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj . && make",
+            "command": "cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=../SVF/Debug-build/lib/cmake/SVF -DLLVM_DIR=../SVF/llvm-21.1.0.obj/lib/cmake/llvm -DZ3_DIR=../SVF/z3.obj . && make -j8",
             "options": {
                 "cwd": "${workspaceFolder}"
             },
@@ -147,7 +147,7 @@ The following is the default content.
 
 We need to change the `command` field according to the installation path of LLVM and Z3. The `SVF_DIR` should be the path of the SVF source code. The `LLVM_DIR` and `Z3_DIR` should be the installation path of LLVM and Z3 respectively.
 
-For example. If your `LLVM_DIR` is `/Users/z5489735/2023/Teaching/SVF/llvm-16.0.0.obj` and the `Z3_DIR` is `/Users/z5489735/2023/Teaching/SVF/z3.obj`, then the `command` field should be changed to `cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=/Users/z5489735/2023/SVF/ -DLLVM_DIR=/opt/homebrew/Cellar/llvm@16/16.0.6/ -DZ3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj . && make`.
+For example. If your `LLVM_DIR` is `/Users/z5489735/2023/Teaching/SVF/llvm-21.0.0.obj` and the `Z3_DIR` is `/Users/z5489735/2023/Teaching/SVF/z3.obj`, then the `command` field should be changed to `cmake -DCMAKE_BUILD_TYPE=Debug -DSVF_DIR=/Users/z5489735/2023/SVF/ -DLLVM_DIR=/opt/homebrew/Cellar/llvm@21/21.0.0/ -DZ3_DIR=/Users/z5489735/2023/Teaching/SVF/z3.obj . && make`.
 
 
 And for `launch.json`, we need to change the `gdb` to `lldb` as the follwoing.
