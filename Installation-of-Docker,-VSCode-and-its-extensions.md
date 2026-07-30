@@ -29,10 +29,13 @@
 
 #### Step2: Create and run a container of the image: 
 
-- Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker run -itd svftools/software-analysis-studio:latest /bin/bash`
+GDB requires the `SYS_PTRACE` capability and an unrestricted seccomp profile. These options must be supplied when the container is created.
 
-- Mac ARM (M1-M3 chips): `docker run -itd svftools/software-analysis-studio:latest-arm64 /bin/bash`
+- Mac X86_64, Windows X86_64, Ubuntu Linux x86_64: `docker run -itd --cap-add=SYS_PTRACE --security-opt seccomp=unconfined svftools/software-analysis-studio:latest /bin/bash`
 
+- Mac ARM (M1-M3 chips): `docker run -itd --cap-add=SYS_PTRACE --security-opt seccomp=unconfined svftools/software-analysis-studio:latest-arm64 /bin/bash`
+
+The permissions of an existing container cannot be changed. If you previously created the container without these options, remove it and create a new one using the command above.
 
 <img width="868" height="370" alt="image" src="https://github.com/user-attachments/assets/65d2c36e-aa20-4288-afeb-4e2531a7e647" />
 
@@ -70,4 +73,3 @@ Right click the container item and select 'Attach to Visual Studio Code'
 ## 2.1 Switching programs
 
 When working on different assignments, change the `"program"` field in [`launch.json`](https://github.com/SVF-tools/software-analysis-studio/blob/main/.vscode/launch.json) (line 9). Values can be `assign-1` for Assignment 1, `assign-2` for Assignment 2, `assign-3` for Assignment 3, `assign-4` for Assignment 4, `hello` for the hello world program, and `codegraph` for the code graph project.
-

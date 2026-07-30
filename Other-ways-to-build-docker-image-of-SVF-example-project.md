@@ -1,7 +1,7 @@
 
 ### Method 1: Pull the image in docker hub
 1. Enter the command in cmd or terminal: `docker pull svftools/software-analysis-studio:latest`
-1. Create and Run a container of the image: `docker run -it svftools/software-analysis-studio:latest /bin/bash`
+1. Create and run a container with the permissions required by GDB: `docker run -it --cap-add=SYS_PTRACE --security-opt seccomp=unconfined svftools/software-analysis-studio:latest /bin/bash`
 
 ### Method 2: Build the dockerfile with VSCode extensions interface
 #### (1) Right or secondary click the docker file in VSCode interface hub and select `Build Image...`
