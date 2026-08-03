@@ -42,14 +42,14 @@ The executable accepts LLVM bitcode (`.ll`) as input. The matching `.c` files ar
 
 Implement the TODOs in [`Assignment-4.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/Assignment-4.cpp):
 
-| Method | Requirement |
+| Method | Description |
 | --- | --- |
-| `SSE::reachability` | Traverse context-sensitive ICFG paths from the `GlobalICFGNode` to each assertion. Match calls with returns and visit a loop or recursive expansion only once per active path so the traversal terminates. |
-| `SSE::collectAndTranslatePath` | Record each completed path, translate it, check its assertion when feasible, and reset the solver and translation context before processing the next path. |
-| `SSE::handleCall` | Translate actual-to-formal parameter assignments and update `callingCtx`. |
-| `SSE::handleRet` | Translate the return-to-receiver assignment, when present, and restore `callingCtx`. |
-| `SSE::handleBranch` | Add the selected branch condition to Z3 and return whether that branch remains feasible. |
-| `SSE::handleNonBranch` | Translate `AddrStmt`, `CopyStmt`, `LoadStmt`, `StoreStmt`, `GepStmt`, and integer `CmpStmt` operations into Z3 constraints. |
+| `SVF::SSE::reachability(const ICFGEdge*, const ICFGNode*)` | Traverse context-sensitive ICFG paths from the `GlobalICFGNode` to each assertion. Match calls with returns and visit a loop or recursive expansion only once per active path so the traversal terminates. |
+| `SVF::SSE::collectAndTranslatePath()` | Record each completed path, translate it, check its assertion when feasible, and reset the solver and translation context before processing the next path. |
+| `SVF::SSE::handleCall(const CallCFGEdge*)` | Translate actual-to-formal parameter assignments and update `callingCtx`. |
+| `SVF::SSE::handleRet(const RetCFGEdge*)` | Translate the return-to-receiver assignment, when present, and restore `callingCtx`. |
+| `SVF::SSE::handleBranch(const IntraCFGEdge*)` | Add the selected branch condition to Z3 and return whether that branch remains feasible. |
+| `SVF::SSE::handleNonBranch(const IntraCFGEdge*)` | Translate `AddrStmt`, `CopyStmt`, `LoadStmt`, `StoreStmt`, `GepStmt`, and integer `CmpStmt` operations into Z3 constraints. |
 
 `BinaryOPStmt`, `SelectStmt`, `PhiStmt`, path dispatch in `translatePath`, and assertion checking are already provided. Do not reimplement them.
 
