@@ -1,37 +1,96 @@
-## Assignment-4 folder layout
-```
-$tree Assignment-4
+# Assignment 4: Static Symbolic Execution
+
+Assignment 4 implements an assertion-based verifier. It traverses every context-sensitive ICFG path from the program entry to a call of `assert`, `svf_assert`, or `sink`, translates the path into Z3 constraints, discards infeasible paths, and checks whether the assertion can fail.
+
+## Folder layout
+
+```text
+Assignment-4
 |-- Assignment-4.cpp
 |-- Assignment-4.h
 |-- CMakeLists.txt
+|-- Tests
+|   `-- testcases
+|       `-- sse
+|           |-- test1.c
+|           |-- test1.ll
+|           |-- test2.c
+|           |-- test2.ll
+|           |-- test3.c
+|           |-- test3.ll
+|           |-- test4.c
+|           `-- test4.ll
 |-- Z3Mgr.cpp
 |-- Z3Mgr.h
 |-- Z3SSEMgr.cpp
 |-- Z3SSEMgr.h
 `-- test-sse.cpp
 ```
-## 1. Get the latest Assignment-4 code template
 
-Make sure to [switch your program to `ass4`](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) before coding.
+## 1. Configure Assignment 4
 
-## 2. Assignment 4 task
-1. Implement `readSrcSnkFromFile`, `printICFGPath` and `aliasCheck` of class `TaintGraphTraversal` in [`Assignment-4.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/Assignment-4.cpp).
-2. Pass the tests without any assertion using [`test-sse.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/test-sse.cpp).
-3. Submit `Assignment-4.cpp` to canvas. Your implementation will be evaluated against our internal tests, which are not publicly available. You are encouraged to add more test cases by yourself to validate the correctness of your implementation.
+Make sure you have the latest code, then [switch the VS Code launch target](Installation-of-Docker,-VSCode-and-its-extensions#21-switching-programs) to:
 
-SVF APIs to help with your implementation [SVF CPP API](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/SVF-CPP-API).
+```json
+"program": "${workspaceFolder}/bin/ass4",
+"args": ["${workspaceFolder}/Assignment-4/Tests/testcases/sse/test1.ll"]
+```
 
+The executable accepts LLVM bitcode (`.ll`) as input. The matching `.c` files are provided to make each test easier to understand.
 
-#### *You will be working on `Assignment-4.cpp` only and there is **NO** need to modify other files under the Assignment-4 folder
+## 2. Task
 
-## 3. Debugging and test cases.
-The public test driver is [`test-sse.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/test-sse.cpp).
+Implement the TODOs in [`Assignment-4.cpp`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/Assignment-4.cpp):
 
-Make sure your implementations of [Assignment-2.cpp](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-2/Assignment-2.cpp) and [Assignment-3.cpp](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-3/Assignment-3.cpp) are in place. Class `TaintGraphTraversal` is a child class of `ICFGTraversal` and uses the DFS method implemented in Assignment 2 for control-flow traversal. Andersen's analysis implemented in Assignment 3 is also used for checking aliases between two pointers.
+| Method | Requirement |
+| --- | --- |
+| `SSE::reachability` | Traverse context-sensitive ICFG paths from the `GlobalICFGNode` to each assertion. Match calls with returns and visit a loop or recursive expansion only once per active path so the traversal terminates. |
+| `SSE::collectAndTranslatePath` | Record each completed path, translate it, check its assertion when feasible, and reset the solver and translation context before processing the next path. |
+| `SSE::handleCall` | Translate actual-to-formal parameter assignments and update `callingCtx`. |
+| `SSE::handleRet` | Translate the return-to-receiver assignment, when present, and restore `callingCtx`. |
+| `SSE::handleBranch` | Add the selected branch condition to Z3 and return whether that branch remains feasible. |
+| `SSE::handleNonBranch` | Translate `AddrStmt`, `CopyStmt`, `LoadStmt`, `StoreStmt`, `GepStmt`, and integer `CmpStmt` operations into Z3 constraints. |
 
-* `readSrcSnkFromFile`: general C++ file reading [link1](https://www.tutorialspoint.com/cplusplus/cpp\_files\_streams.htm),
-    [link2](https://www.cplusplus.com/doc/tutorial/files/),
-    [link3](https://linuxhint.com/cplusplus_read_write/) or
-    [link4](https://opensource.com/article/21/3/ccc-input-output).
-* `printICFGPath` : similar to `printICFGPath` in Assignments 2 and 3.
-* `aliasCheck`: please follow the SVF APIs [link1](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/SVF-CPP-API#icfgnode), [link2](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/SVF-CPP-API#alias-relations), and [link3](https://github.com/SVF-tools/Software-Analysis-Studio/wiki/SVF-CPP-API#svfutil)
+`BinaryOPStmt`, `SelectStmt`, `PhiStmt`, path dispatch in `translatePath`, and assertion checking are already provided. Do not reimplement them.
+
+For `CmpStmt`, handle the integer predicates listed in the source comments: `ICMP_EQ`, `ICMP_NE`, unsigned and signed `<`, `<=`, `>`, and `>=`. This assignment assumes integer arithmetic does not overflow.
+
+You only need to modify `Assignment-4.cpp`. Your submission will also be evaluated with non-public tests, so add your own small `.c` and `.ll` cases when checking edge conditions.
+
+Useful references:
+
+- [Z3 API used by Assignment 4](Z3-API)
+- [SVF C++ API](SVF-CPP-API)
+- [`Assignment-4.h`](https://github.com/SVF-tools/Software-Analysis-Studio/blob/main/Assignment-4/Assignment-4.h), which provides the solver, path, and calling-context helpers
+
+## 3. Build and test
+
+Build Assignment 4 from the repository root:
+
+```bash
+cmake .
+make ass4 -j8
+```
+
+Run all public Assignment 4 tests:
+
+```bash
+ctest -R '^ass4-cpp/' -VV
+```
+
+Run one test directly:
+
+```bash
+./bin/ass4 Assignment-4/Tests/testcases/sse/test1.ll
+```
+
+The public tests exercise the following features:
+
+| Test | Main features |
+| --- | --- |
+| `test1` | Arrays, GEP, interprocedural calls, loads, and stores |
+| `test2` | Division, remainder, branches, and Phi statements |
+| `test3` | Interprocedural pointer updates and return handling |
+| `test4` | Branch feasibility and comparison constraints |
+
+A correct implementation verifies every reachable assertion without triggering a C++ assertion and exits successfully.
