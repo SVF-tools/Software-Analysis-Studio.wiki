@@ -2,6 +2,8 @@
 
 Assignment 4 implements an assertion-based verifier. It traverses every context-sensitive ICFG path from the program entry to a call of `assert`, `svf_assert`, or `sink`, translates the path into Z3 constraints, discards infeasible paths, and checks whether the assertion can fail.
 
+Before starting, complete the ungraded [Lab Z3](Lab-Z3) warm-up to practise writing the corresponding Z3 expressions by hand.
+
 ## Folder layout
 
 ```text
